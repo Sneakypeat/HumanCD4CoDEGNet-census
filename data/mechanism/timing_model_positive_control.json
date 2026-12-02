@@ -1,0 +1,86 @@
+{
+ "_what": "mechanism plan step 0b: timing-model positive and negative controls; no census outcome read",
+ "estimator_version": "v3_wls_joint_expression_strata_permutation_p",
+ "v1_result": "FAILED C1 (NULL true-slope FPR 0.100 > 0.075); see timing_model_positive_control_v1.json",
+ "v2_result": "FAILED C1 (NULL true-slope FPR 0.090); model p anti-conservative throughout; see _v2.json",
+ "n_perm": 500,
+ "seed": 20261023,
+ "k_backgrounds": 150,
+ "eligible_backgrounds": 6432,
+ "genes": 10095,
+ "q_grid": [
+  0.5,
+  1.0,
+  2.0,
+  3.0,
+  5.0
+ ],
+ "census_fdr": 0.1,
+ "criteria": {
+  "C1_null_fpr_max": 0.075,
+  "C2_or_range": [
+   0.8,
+   1.25
+  ],
+  "C2_p2_range": [
+   0.45,
+   0.55
+  ],
+  "C3_sign_recovery_min": 0.95,
+  "C3_or_min": 2.0,
+  "C3_p2_min": 0.8,
+  "gate_q": 3.0
+ },
+ "verdict": {
+  "C1_calibration": false,
+  "C2_negative_control": true,
+  "C3_positive_control": true,
+  "PASS": false
+ },
+ "gate_rows": {
+  "C1_null": {
+   "scenario": "NULL",
+   "q": 0.0,
+   "control": "true_slopes",
+   "estimator": "wls_perm",
+   "n_regulators": 150,
+   "census_edges": 1518,
+   "reversals": 32,
+   "p_lt_05_share": 0.09,
+   "P1_odds_ratio": 0.7869502897858285,
+   "P2_rest_sign_match": 0.375,
+   "sign_recovery_rest": NaN,
+   "sign_recovery_48": NaN
+  },
+  "C2_negative": {
+   "scenario": "H1a",
+   "q": 3.0,
+   "control": "permuted_slopes",
+   "estimator": "wls_perm",
+   "n_regulators": 150,
+   "census_edges": 68135,
+   "reversals": 59139,
+   "p_lt_05_share": 0.05,
+   "P1_odds_ratio": 1.0034853751959023,
+   "P2_rest_sign_match": 0.5011075601548893,
+   "sign_recovery_rest": 0.5,
+   "sign_recovery_48": 0.47333333333333333
+  },
+  "C3_positive": {
+   "scenario": "H1a",
+   "q": 3.0,
+   "control": "true_slopes",
+   "estimator": "wls_perm",
+   "n_regulators": 150,
+   "census_edges": 68135,
+   "reversals": 59139,
+   "p_lt_05_share": 1.0,
+   "P1_odds_ratio": 348.63132578281466,
+   "P2_rest_sign_match": 0.9970746884458648,
+   "sign_recovery_rest": 1.0,
+   "sign_recovery_48": 1.0
+  }
+ },
+ "features_sha256_source": "results_data/mechanism/gse140244_trajectory_features_manifest.json",
+ "runtime_s": 618
+}

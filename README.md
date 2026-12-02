@@ -7,6 +7,8 @@ A regulator can raise a target's expression in one cellular state and lower it i
 ## Data Availability
 The released census is provided as a signed, directed graph in `data/census/census_master_edges.csv.gz`. It carries the per-state log2 fold change, standard error and adjusted p-value of every edge.
 
+Supplementary Tables S1 to S7 are in [`docs/tables/`](docs/tables/). S4 Table gives, for each of the 4,379 reversals, whether both guides could be evaluated and agree in sign and whether the donor- and guide-aware mixed model supports the reversal; it is built from `data/revision/high_magnitude_support_edges.csv.gz`.
+
 The extended methods are provided in
 [`docs/Extended_Protocol_M1-M21.pdf`](docs/Extended_Protocol_M1-M21.pdf), and the
 extended results in [`docs/Extended_Analysis_R1-R7.pdf`](docs/Extended_Analysis_R1-R7.pdf).
@@ -62,7 +64,20 @@ python scripts/figureS1.py
 python scripts/figureS2.py
 python scripts/figureS3.py
 python scripts/figureS5.py
+python scripts/figureS6.py
+python scripts/figureS7.py
+python scripts/revision/fig_replication_support.py    # Supplementary Figure S8
+python scripts/revision/fig_b8_alt_normalisation.py   # Supplementary Figure S9
+python scripts/revision/fig_null_model_workflow.py    # Supplementary Figure S10
 ```
+
+**Revision analyses:** the analyses added during peer review are in
+[`scripts/revision/`](scripts/revision/), with their outputs in `data/revision/`. Its
+[README](scripts/revision/README.md) lists each script and whether it runs from the
+committed data or needs the source atlas or a cluster. The mechanism tests M22 to M24
+(Supplementary Figure S6) are in `scripts/mechanism/` and the comparison of state and donor
+variation in regulator maps (Supplementary Figure S7) is in `scripts/donor_stability/`, with
+outputs in `data/mechanism/` and `data/donor_stability/`.
 
 Supplementary Figure S4 is rendered by [`scripts/figureS4.py`](scripts/figureS4.py)
 from the network-adjusted enrichment run in
@@ -74,13 +89,31 @@ Point the renderer at a completed run with `CODEG_ENRICHMENT_DIR`. The cluster c
 the full-atlas audit and its 20,000-permutation coherence test is documented in
 `scripts/hpc/rna_content_normalisation.sbatch`.
 
-## Pre-registration
+## Design records
 
-Each analysis whose design had to be fixed before the outcome data were joined has its
-pre-registration committed under [`docs/prereg/`](docs/prereg/), covering the cell-cycle
-axis test, the reversal-burden GSEA, the co-target module structure, the
-orientation-versus-function matching and the pathway-coherence test. The extended
-protocol (M1-M21) and extended results (R1-R7) are in [`docs/`](docs/).
+Dated design specifications are committed under [`docs/prereg/`](docs/prereg/). We call an
+analysis internally prespecified when its universe, statistic and decision rule were written
+in a dated specification before the statistic was computed. These specifications were kept
+with the analysis record and were not deposited in a public registry beforehand, so they
+document the order of work but do not amount to registration. Supplementary Note 4 of the
+paper lists which analyses are internally prespecified and which are exploratory; every
+analysis added in revision is exploratory.
+
+| Record | Analysis | Status in the paper |
+|---|---|---|
+| `PRESPEC_module_cotarget_structure.md` | Co-target structure among reversal-bearing regulators | internally prespecified |
+| `GSE140244_TARGET_GATING_FROZEN_SPEC_2026-08-14.md` | Target activation trajectories in GSE140244 | internally prespecified |
+| `PRESPEC_mechanism_M22_M24.md` (+ `.sha256`) | Mechanism tests M22 to M24, primary statistics | internally prespecified |
+| `SONG_GSE249595_EXTERNAL_VALIDATION_FROZEN_DESIGN_2026-09-01.md` | Song GSE249595 Jurkat comparison | internally prespecified; reported descriptively, as the specification requires when fewer than ten regulators are measurable |
+| `PRESPEC_gsea_reversal_burden.md` | Network-adjusted KEGG and GO rank enrichment | specified before running; exploratory after a post hoc method correction |
+| `SIGNED_KEGG_TRANSITION_MAP_EXPLORATORY_DESIGN_2026-08-25.md` | Signed KEGG overlap | exploratory design |
+| `PREREG_QUALITATIVE_INTERACTION_MODEL_2026-08-14.md` | Donor-aware interaction model | stopped before it was fitted; the mixed model reported in the paper is a different, exploratory model |
+| `PRESPEC_mechanism_step1_regulator_side.md` (+ `.sha256`) | Regulator-side closure, step 1 of the mechanism plan | specification for `scripts/mechanism/regulator_side_closure.py` |
+
+The specifications for the cell-cycle axis test, the orientation-versus-function matching
+and the pathway-coherence test are also in `docs/prereg/`. The `.sha256` files are the seals
+that the mechanism scripts check before they run. The extended protocol (M1-M21) and
+extended results (R1-R7) are in [`docs/`](docs/).
 
 ## Compute
 

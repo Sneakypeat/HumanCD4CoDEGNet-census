@@ -1,0 +1,30 @@
+{
+ "_what": "guide-agreement and mixed-model support flags for the high-magnitude candidate subsets; additional support, not independent validation",
+ "all_reversals": {
+  "n": 4379,
+  "guide_evaluable": 3595,
+  "guide_both_agree": 3283,
+  "mm_supported": 4067,
+  "mm_not_supported_no_fit": 22,
+  "mm_not_supported_fit_did_not_pass": 290,
+  "both_checks_supported": 3166
+ },
+ "weaker_endpoint_gt_0.5": {
+  "n": 532,
+  "guide_evaluable": 315,
+  "guide_both_agree": 260,
+  "mm_supported": 462,
+  "mm_not_supported_no_fit": 4,
+  "mm_not_supported_fit_did_not_pass": 66,
+  "both_checks_supported": 249
+ },
+ "weaker_endpoint_gt_1.0": {
+  "n": 100,
+  "guide_evaluable": 55,
+  "guide_both_agree": 40,
+  "mm_supported": 75,
+  "mm_not_supported_no_fit": 0,
+  "mm_not_supported_fit_did_not_pass": 25,
+  "both_checks_supported": 36
+ }
+}

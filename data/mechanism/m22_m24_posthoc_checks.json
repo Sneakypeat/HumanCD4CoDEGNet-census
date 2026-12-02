@@ -1,0 +1,60 @@
+{
+ "_what": "POST-HOC descriptive checks; not pre-specified; no decision rests on them",
+ "m23_all": {
+  "P1": 0.018262416246141507,
+  "P2": 0.6338028169014085
+ },
+ "m23_without_CCNC": {
+  "P1": 0.015117718268673787,
+  "P2": 0.6283382789317508
+ },
+ "m23_without_top5": {
+  "dropped": [
+   "CCNC",
+   "TADA2B",
+   "ARNT",
+   "SGF29",
+   "AHR"
+  ],
+  "P1": 0.012099762656794522,
+  "P2": 0.6185819070904646
+ },
+ "m23_sign_accuracy_by_edge_kind": {
+  "reversal": {
+   "n": 4331,
+   "rest_sign_accuracy": 0.5841607019164166,
+   "stim48_sign_accuracy": 0.6160240129300393,
+   "both_signs_accuracy": 0.36804433156314936
+  },
+  "stable": {
+   "n": 78146,
+   "rest_sign_accuracy": 0.5804647710695365,
+   "stim48_sign_accuracy": 0.5818467995802729,
+   "both_signs_accuracy": 0.3586875847772119
+  }
+ },
+ "m24_coactivators_vs_all_other_regulators": {
+  "coactivators": {
+   "edges": 10702,
+   "reversals": 1054,
+   "TATA_or": 1.2777084624354653,
+   "no_CGI_or": 1.6697374435739296,
+   "burst_diff": 0.33398414311059965,
+   "pct_no_CGI_rev_vs_stable": [
+    17.4573055028463,
+    12.075041459369817
+   ]
+  },
+  "all_other_regulators": {
+   "edges": 60786,
+   "reversals": 2769,
+   "TATA_or": 1.3564925320489776,
+   "no_CGI_or": 1.0313774112367402,
+   "burst_diff": 0.5783065113760016,
+   "pct_no_CGI_rev_vs_stable": [
+    14.373420007222823,
+    14.230311805160555
+   ]
+  }
+ }
+}

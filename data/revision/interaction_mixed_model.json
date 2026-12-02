@@ -1,0 +1,51 @@
+{
+  "_what": "per-edge NB mixed model of the perturbation-by-activation interaction",
+  "model": "guide units of the regulator; y ~ 1 + S + offset(log(lib) + log(control rate, same donor and lane)) + (1|guide) + (0+S|guide) + (1|donor) + (0+S|donor); nbinom2, dispformula ~ log(n_cells)",
+  "batch_structure": "every lane carries one activation state; lane crossed with donor within state; state main effect not separable from lane",
+  "glmmTMB_version": "1.1.14",
+  "minutes": 10.1044854521751,
+  "reversals": {
+    "n_tested": 4379,
+    "n_estimable": 4357,
+    "n_all_four_variances_free": 3964,
+    "n_poisson_boundary": 181,
+    "q05_right_sign": 4067,
+    "q05_right_sign_frac_of_tested": 0.9287508563599,
+    "q05_wrong_sign": 0,
+    "q05_t3_right_sign": 0,
+    "model_opposite_signs": 4318,
+    "model_opposite_and_both_endpoints_p05": 2465,
+    "spearman_rest_vs_census": 0.968470285947523,
+    "spearman_stim_vs_census": 0.967934995035029,
+    "spearman_inter_vs_census_diff": 0.988668227605245
+  },
+  "stable_matched": {
+    "n_tested": 4376,
+    "n_estimable": 4350,
+    "n_all_four_variances_free": 3883,
+    "n_poisson_boundary": 227,
+    "q05_right_sign": 692,
+    "q05_right_sign_frac_of_tested": 0.158135283363803,
+    "q05_wrong_sign": 8,
+    "q05_t3_right_sign": 0,
+    "model_opposite_signs": 11,
+    "model_opposite_and_both_endpoints_p05": 0,
+    "spearman_rest_vs_census": 0.977263317033883,
+    "spearman_stim_vs_census": 0.976008560989241,
+    "spearman_inter_vs_census_diff": 0.892422462075802
+  },
+  "variance_at_zero_counts": {
+    "d0": 569,
+    "dS": 641,
+    "g0": 737,
+    "gS": 794
+  },
+  "family_counts": {
+    "nbinom2": 8347,
+    "poisson": 408
+  },
+  "status_counts": {
+    "not_estimable": 48,
+    "ok": 8707
+  }
+}

@@ -1,0 +1,7 @@
+step,reversals_n,reversals_share,reversals_ci95,matched_stable_edges_n,matched_stable_edges_share,matched_stable_edges_ci95
+called in the discovery pair,7995,1.0,,7995,1.0,
+measured at both endpoints in the held-out pair,7995,1.0,,7995,1.0,
+significant at one endpoint or more,2665,0.3333,0.229-0.424,3520,0.4403,0.329-0.536
+significant at both endpoints (testable),446,0.0558,0.020-0.093,1443,0.1805,0.108-0.252
+"both signs recur, among testable",,0.9126,0.832-0.937,,0.9986,0.996-1.000
+"both signs recur, no significance required",,0.5585,0.484-0.619,,0.7468,0.679-0.798

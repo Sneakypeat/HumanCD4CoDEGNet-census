@@ -1,0 +1,235 @@
+{
+ "_what": "R3.2: reversal probability vs knockdown, guide efficiency, baseline expression",
+ "diagnostics": {
+  "ontarget_effect_size_vs_lfc_spearman": 0.22052757880138207,
+  "ontarget_effect_size_vs_zscore_spearman": 1.0,
+  "ontarget_effect_size_equals_zscore_max_abs_diff": 7.105427357601002e-15
+ },
+ "checks": {
+  "n_regulators": 617,
+  "n_with_pooled_kd": 617,
+  "n_with_both_guides": 410,
+  "kd_pooled_median_log2": 2.5651518185041873,
+  "kd_pooled_vs_mean_guide_spearman": 0.9262071878677373,
+  "baseline_two_estimates_spearman": 0.999910185071073,
+  "n_baseline_census_target": 591,
+  "self_rows_in_census": 555
+ },
+ "covariate_spearman_matrix": {
+  "kd_pooled": {
+   "kd_pooled": 1.0,
+   "kd_weaker_guide": 0.917,
+   "guide_discordance": -0.003,
+   "log10_baseline_Rest": -0.176,
+   "log10_baseline_census_target": -0.19
+  },
+  "kd_weaker_guide": {
+   "kd_pooled": 0.917,
+   "kd_weaker_guide": 1.0,
+   "guide_discordance": -0.216,
+   "log10_baseline_Rest": -0.066,
+   "log10_baseline_census_target": -0.087
+  },
+  "guide_discordance": {
+   "kd_pooled": -0.003,
+   "kd_weaker_guide": -0.216,
+   "guide_discordance": 1.0,
+   "log10_baseline_Rest": -0.079,
+   "log10_baseline_census_target": -0.071
+  },
+  "log10_baseline_Rest": {
+   "kd_pooled": -0.176,
+   "kd_weaker_guide": -0.066,
+   "guide_discordance": -0.079,
+   "log10_baseline_Rest": 1.0,
+   "log10_baseline_census_target": 1.0
+  },
+  "log10_baseline_census_target": {
+   "kd_pooled": -0.19,
+   "kd_weaker_guide": -0.087,
+   "guide_discordance": -0.071,
+   "log10_baseline_Rest": 1.0,
+   "log10_baseline_census_target": 1.0
+  }
+ },
+ "glm_each_alone": {
+  "kd_pooled": {
+   "n_regulators": 617,
+   "dispersion": 9.600828324646393,
+   "terms": {
+    "kd_pooled": {
+     "or_per_sd": 1.0868280376498174,
+     "ci95": [
+      0.9721312647994582,
+      1.215057293384575
+     ],
+     "p": 0.1433986030373976
+    }
+   }
+  },
+  "kd_weaker_guide": {
+   "n_regulators": 410,
+   "dispersion": 12.434463043162882,
+   "terms": {
+    "kd_weaker_guide": {
+     "or_per_sd": 1.2398641928292309,
+     "ci95": [
+      1.0683986227348212,
+      1.4388479954467632
+     ],
+     "p": 0.004637622642269376
+    }
+   }
+  },
+  "guide_discordance": {
+   "n_regulators": 410,
+   "dispersion": 13.397594836457303,
+   "terms": {
+    "guide_discordance": {
+     "or_per_sd": 0.9851103779577398,
+     "ci95": [
+      0.8224237043773658,
+      1.1799787039148344
+     ],
+     "p": 0.8705995853012553
+    }
+   }
+  },
+  "log10_baseline_Rest": {
+   "n_regulators": 617,
+   "dispersion": 9.544218429140724,
+   "terms": {
+    "log10_baseline_Rest": {
+     "or_per_sd": 1.1650012957028608,
+     "ci95": [
+      1.0276578114899402,
+      1.3207003380060722
+     ],
+     "p": 0.017021575916365272
+    }
+   }
+  },
+  "log10_baseline_census_target": {
+   "n_regulators": 591,
+   "dispersion": 9.766442718541171,
+   "terms": {
+    "log10_baseline_census_target": {
+     "or_per_sd": 1.1599265210832086,
+     "ci95": [
+      1.0275045443376096,
+      1.309414680184737
+     ],
+     "p": 0.016455340495108724
+    }
+   }
+  }
+ },
+ "glm_joint": {
+  "n_regulators": 410,
+  "dispersion": 12.693111781663093,
+  "terms": {
+   "kd_pooled": {
+    "or_per_sd": 0.5648075044147471,
+    "ci95": [
+     0.3613081971758825,
+     0.8829235526254167
+    ],
+    "p": 0.012202479873113266
+   },
+   "kd_weaker_guide": {
+    "or_per_sd": 2.1682866850553983,
+    "ci95": [
+     1.3706622146429124,
+     3.4300698584686398
+    ],
+    "p": 0.000941866011176479
+   },
+   "log10_baseline_Rest": {
+    "or_per_sd": 1.2139071842183513,
+    "ci95": [
+     1.0268471587477666,
+     1.4350438031049686
+    ],
+    "p": 0.02319285450762535
+   }
+  }
+ },
+ "partial_spearman_vs_rev_frac": {
+  "kd_pooled": {
+   "n": 617,
+   "partial_rho": 0.07279908386804343,
+   "p": 0.07075868637183544
+  },
+  "kd_weaker_guide": {
+   "n": 410,
+   "partial_rho": 0.1187504424888022,
+   "p": 0.016141955418945652
+  },
+  "guide_discordance": {
+   "n": 410,
+   "partial_rho": 0.05948445905981124,
+   "p": 0.22941945952772738
+  },
+  "log10_baseline_Rest": {
+   "n": 617,
+   "partial_rho": 0.052678709631010234,
+   "p": 0.1912921913183663
+  },
+  "log10_baseline_census_target": {
+   "n": 591,
+   "partial_rho": 0.06919552342573405,
+   "p": 0.09283468020666673
+  }
+ },
+ "gee_edge_level_joint": {
+  "n_edges": 67050,
+  "n_regulators": 410,
+  "terms": {
+   "kd_pooled": {
+    "or_per_sd": 1.044764765420626,
+    "ci95": [
+     0.574611289269898,
+     1.8996031498986379
+    ],
+    "p": 0.8858446901564929
+   },
+   "kd_weaker_guide": {
+    "or_per_sd": 1.3122093016329124,
+    "ci95": [
+     0.744735690059446,
+     2.3120863875269513
+    ],
+    "p": 0.34713215793659846
+   },
+   "log10_baseline_Rest": {
+    "or_per_sd": 1.2206174257191218,
+    "ci95": [
+     0.9741677178525551,
+     1.529415184536715
+    ],
+    "p": 0.08318153181966839
+   }
+  }
+ },
+ "exploratory_kd_change_between_states": {
+  "glm": {
+   "n_regulators": 617,
+   "dispersion": 9.592657220040694,
+   "terms": {
+    "kd_change_stim_minus_rest": {
+     "or_per_sd": 1.1537319811071196,
+     "ci95": [
+      1.0346603235847713,
+      1.2865067441820195
+     ],
+     "p": 0.010080785888678832
+    }
+   }
+  },
+  "partial_spearman": {
+   "n": 617,
+   "partial_rho": -0.07581803541745412,
+   "p": 0.05981270090177573
+  }
+ }
+}

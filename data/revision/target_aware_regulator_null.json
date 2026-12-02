@@ -1,0 +1,208 @@
+{
+ "_what": "per-regulator reversal enrichment under a target-aware bipartite null",
+ "_null": "logit P(rev) = leave-one-regulator-out shrunk target propensity + out-degree decile effect; reversal labels redrawn per edge, regulator reversal count free",
+ "n_simulations": 20000,
+ "prior": {
+  "prior_strength_pseudo_edges": 7.538725931343986,
+  "global_rate": 0.0524500233563703,
+  "n_targets": 9554,
+  "n_targets_ge5_edges": 6203,
+  "target_rate_min": 0.0,
+  "target_rate_max": 0.9
+ },
+ "calibration": {
+  "expected_total_reversals": 4379.000000000042,
+  "observed_total_reversals": 4379,
+  "target_margin_correlation": 0.9576086278104202
+ },
+ "decile_effect_logodds": {
+  "d0": -0.031423300326284015,
+  "d1": -0.5873276123527895,
+  "d2": 0.009845946561642317,
+  "d3": -0.4352751445536066,
+  "d4": -0.6483293915403583,
+  "d5": -0.4553173449762151,
+  "d6": -0.24764264136214362,
+  "d7": -0.21021921192364668,
+  "d8": -0.28422721016135627,
+  "d9": 0.2645663354876644
+ },
+ "published": {
+  "n_enriched": 49,
+  "n_depleted": 42
+ },
+ "target_aware": {
+  "n_enriched": 40,
+  "n_depleted": 35
+ },
+ "survivors": {
+  "enriched_surviving": 37,
+  "enriched_lost": [
+   "ACTR8",
+   "ATP5PO",
+   "BRK1",
+   "CARD11",
+   "EIF3J",
+   "EIF4G2",
+   "RASAL3",
+   "RB1CC1",
+   "SUGT1",
+   "TSC1",
+   "WAPL",
+   "ZAP70"
+  ],
+  "depleted_surviving": 33,
+  "depleted_lost": [
+   "BRPF1",
+   "CDK13",
+   "EHMT2",
+   "KMT5B",
+   "MMAB",
+   "NFKB2",
+   "SENP5",
+   "UBE2L3",
+   "UFL1"
+  ],
+  "new_under_target_aware": [
+   "ATP2A2",
+   "DHX36",
+   "DOP1B",
+   "PARP14",
+   "SGF29"
+  ]
+ },
+ "focal_regulators": {
+  "CCNC": {
+   "n_both": 1304,
+   "n_inv": 288,
+   "expected": 80.327,
+   "z": 24.987247790834996,
+   "p_target_aware": 9.99950002499875e-05,
+   "q_target_aware": 0.0014689741703391023,
+   "published_q": 7.066746749503964e-80,
+   "survives": true
+  },
+  "TADA2B": {
+   "n_both": 3058,
+   "n_inv": 268,
+   "expected": 177.90295,
+   "z": 7.218593515798485,
+   "p_target_aware": 9.99950002499875e-05,
+   "q_target_aware": 0.0014689741703391023,
+   "published_q": 2.2546517569250366e-07,
+   "survives": true
+  },
+  "SGF29": {
+   "n_both": 2218,
+   "n_inv": 166,
+   "expected": 128.4455,
+   "z": 3.5473517860596817,
+   "p_target_aware": 0.0007999600019999,
+   "q_target_aware": 0.008365683410744717,
+   "published_q": 0.0637766417574128,
+   "survives": true
+  },
+  "ARNT": {
+   "n_both": 922,
+   "n_inv": 177,
+   "expected": 62.2095,
+   "z": 15.689830046284484,
+   "p_target_aware": 9.99950002499875e-05,
+   "q_target_aware": 0.0014689741703391023,
+   "published_q": 1.2533602904124322e-39,
+   "survives": true
+  },
+  "AHR": {
+   "n_both": 727,
+   "n_inv": 165,
+   "expected": 46.44245,
+   "z": 18.545300211551737,
+   "p_target_aware": 9.99950002499875e-05,
+   "q_target_aware": 0.0014689741703391023,
+   "published_q": 1.158840957094828e-46,
+   "survives": true
+  },
+  "MED12": {
+   "n_both": 1008,
+   "n_inv": 53,
+   "expected": 56.51065,
+   "z": -0.49264730531925627,
+   "p_target_aware": 0.688265586720664,
+   "q_target_aware": 1.0,
+   "published_q": 0.6476737156502141,
+   "survives": false
+  },
+  "NCKAP1L": {
+   "n_both": 244,
+   "n_inv": 91,
+   "expected": 11.0855,
+   "z": 25.242940451257102,
+   "p_target_aware": 9.99950002499875e-05,
+   "q_target_aware": 0.0014689741703391023,
+   "published_q": 3.313430788815729e-62,
+   "survives": true
+  }
+ },
+ "complexes": {
+  "SAGA HAT": {
+   "n_members_present": 6,
+   "n_edges": 11159,
+   "observed_reversals": 911.0,
+   "expected": 642.1042,
+   "sd": 23.77830130056891,
+   "p_two_sided": 9.99950002499875e-05,
+   "n_shared_targets": 2623,
+   "q_two_sided": 0.00011999400029998499
+  },
+  "Mediator / CDK8": {
+   "n_members_present": 5,
+   "n_edges": 3808,
+   "observed_reversals": 454.0,
+   "expected": 234.117,
+   "sd": 14.294835714914873,
+   "p_two_sided": 9.99950002499875e-05,
+   "n_shared_targets": 783,
+   "q_two_sided": 0.00011999400029998499
+  },
+  "bHLH-PAS TF": {
+   "n_members_present": 2,
+   "n_edges": 1649,
+   "observed_reversals": 342.0,
+   "expected": 108.65195,
+   "sd": 9.720742555962069,
+   "p_two_sided": 9.99950002499875e-05,
+   "n_shared_targets": 288,
+   "q_two_sided": 0.00011999400029998499
+  },
+  "CBP / p300": {
+   "n_members_present": 2,
+   "n_edges": 467,
+   "observed_reversals": 59.0,
+   "expected": 27.43155,
+   "sd": 4.943494361716741,
+   "p_two_sided": 9.99950002499875e-05,
+   "n_shared_targets": 1,
+   "q_two_sided": 0.00011999400029998499
+  },
+  "PAF1C": {
+   "n_members_present": 1,
+   "n_edges": 952,
+   "observed_reversals": 59.0,
+   "expected": 70.89575,
+   "sd": 7.7892243219897646,
+   "p_two_sided": 0.1385930703464827,
+   "n_shared_targets": 0,
+   "q_two_sided": 0.1385930703464827
+  },
+  "cytoskeletal": {
+   "n_members_present": 3,
+   "n_edges": 717,
+   "observed_reversals": 202.0,
+   "expected": 45.87275,
+   "sd": 6.356215659602463,
+   "p_two_sided": 9.99950002499875e-05,
+   "n_shared_targets": 44,
+   "q_two_sided": 0.00011999400029998499
+  }
+ }
+}

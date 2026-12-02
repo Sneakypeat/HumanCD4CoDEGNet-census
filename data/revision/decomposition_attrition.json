@@ -1,0 +1,288 @@
+{
+ "_what": "B1(ii) attrition of the single-cell decomposition subset (R3.7)",
+ "waterfall": {
+  "census_reversals": 4379,
+  "metadata_support_3plus_donors": 3000,
+  "continuous_components_estimated": 1910,
+  "raw_rate_compatible_retained": 1899
+ },
+ "groups": {
+  "retained": {
+   "n": 1899,
+   "regulators": 101,
+   "targets": 1321,
+   "median_min_abs_log2fc": [
+    0.1814,
+    1899
+   ],
+   "median_abs_log2fc_rest": [
+    0.2179,
+    1899
+   ],
+   "median_abs_log2fc_48h": [
+    0.2054,
+    1899
+   ],
+   "median_baseMean_geo": [
+    91.2264,
+    1899
+   ],
+   "median_abs_interaction_z": [
+    4.3263,
+    1899
+   ],
+   "share_gained_on_activation": 0.4355,
+   "share_min_abs_log2fc_gt_0.5": 0.0132,
+   "share_min_abs_log2fc_gt_1.0": 0.0005,
+   "median_paired_donors": 3.0,
+   "median_case_detection": [
+    0.6577,
+    1899
+   ],
+   "median_reference_detection": [
+    0.6582,
+    1899
+   ],
+   "top5_regulator_share": 0.4128
+  },
+  "all excluded": {
+   "n": 2480,
+   "regulators": 294,
+   "targets": 1749,
+   "median_min_abs_log2fc": [
+    0.3178,
+    2480
+   ],
+   "median_abs_log2fc_rest": [
+    0.3946,
+    2480
+   ],
+   "median_abs_log2fc_48h": [
+    0.3687,
+    2480
+   ],
+   "median_baseMean_geo": [
+    57.6253,
+    2478
+   ],
+   "median_abs_interaction_z": [
+    4.3342,
+    2480
+   ],
+   "share_gained_on_activation": 0.5056,
+   "share_min_abs_log2fc_gt_0.5": 0.2044,
+   "share_min_abs_log2fc_gt_1.0": 0.0399,
+   "median_paired_donors": 2.0,
+   "median_case_detection": [
+    0.3565,
+    1101
+   ],
+   "median_reference_detection": [
+    0.4151,
+    1027
+   ],
+   "top5_regulator_share": 0.1806
+  },
+  "excluded: fewer than 3 donors with cells in both states": {
+   "n": 1379,
+   "regulators": 175,
+   "targets": 1021,
+   "median_min_abs_log2fc": [
+    0.3411,
+    1379
+   ],
+   "median_abs_log2fc_rest": [
+    0.4235,
+    1379
+   ],
+   "median_abs_log2fc_48h": [
+    0.3927,
+    1379
+   ],
+   "median_baseMean_geo": [
+    94.9018,
+    1377
+   ],
+   "median_abs_interaction_z": [
+    4.3965,
+    1379
+   ],
+   "share_gained_on_activation": 0.5388,
+   "share_min_abs_log2fc_gt_0.5": 0.2328,
+   "share_min_abs_log2fc_gt_1.0": 0.0471,
+   "median_paired_donors": 1.0,
+   "median_case_detection": [
+    null,
+    0
+   ],
+   "median_reference_detection": [
+    null,
+    0
+   ],
+   "top5_regulator_share": 0.2277
+  },
+  "excluded: too few target-positive perturbed cells": {
+   "n": 1090,
+   "regulators": 119,
+   "targets": 919,
+   "median_min_abs_log2fc": [
+    0.2935,
+    1090
+   ],
+   "median_abs_log2fc_rest": [
+    0.3672,
+    1090
+   ],
+   "median_abs_log2fc_48h": [
+    0.3369,
+    1090
+   ],
+   "median_baseMean_geo": [
+    32.5181,
+    1090
+   ],
+   "median_abs_interaction_z": [
+    4.2456,
+    1090
+   ],
+   "share_gained_on_activation": 0.4651,
+   "share_min_abs_log2fc_gt_0.5": 0.1706,
+   "share_min_abs_log2fc_gt_1.0": 0.0312,
+   "median_paired_donors": 3.0,
+   "median_case_detection": [
+    0.3596,
+    1090
+   ],
+   "median_reference_detection": [
+    0.4155,
+    1016
+   ],
+   "top5_regulator_share": 0.3725
+  },
+  "excluded: raw UMI-rate check disagrees": {
+   "n": 11,
+   "regulators": 6,
+   "targets": 10,
+   "median_min_abs_log2fc": [
+    0.2727,
+    11
+   ],
+   "median_abs_log2fc_rest": [
+    0.35,
+    11
+   ],
+   "median_abs_log2fc_48h": [
+    0.3484,
+    11
+   ],
+   "median_baseMean_geo": [
+    20.7285,
+    11
+   ],
+   "median_abs_interaction_z": [
+    4.392,
+    11
+   ],
+   "share_gained_on_activation": 0.3636,
+   "share_min_abs_log2fc_gt_0.5": 0.0,
+   "share_min_abs_log2fc_gt_1.0": 0.0,
+   "median_paired_donors": 4.0,
+   "median_case_detection": [
+    0.2063,
+    11
+   ],
+   "median_reference_detection": [
+    0.248,
+    11
+   ],
+   "top5_regulator_share": 0.9091
+  }
+ },
+ "retained_vs_excluded_tests": {
+  "minmag": {
+   "retained_median": 0.1814128915248182,
+   "excluded_median": 0.31776507191569386,
+   "n_retained": 1899,
+   "n_excluded": 2480,
+   "common_language_effect": 0.1732,
+   "mannwhitney_p": 1.1665885072740046e-301
+  },
+  "abs_rest": {
+   "retained_median": 0.217886665179079,
+   "excluded_median": 0.394622246287042,
+   "n_retained": 1899,
+   "n_excluded": 2480,
+   "common_language_effect": 0.194,
+   "mannwhitney_p": 9.316936826599192e-265
+  },
+  "abs_stim": {
+   "retained_median": 0.2053981014084332,
+   "excluded_median": 0.36866151863178886,
+   "n_retained": 1899,
+   "n_excluded": 2480,
+   "common_language_effect": 0.2056,
+   "mannwhitney_p": 2.971395239613453e-245
+  },
+  "basemean_geo": {
+   "retained_median": 91.2264181788382,
+   "excluded_median": 57.62525316032827,
+   "n_retained": 1899,
+   "n_excluded": 2478,
+   "common_language_effect": 0.6299,
+   "mannwhitney_p": 3.1795025682096836e-49
+  },
+  "abs_delta_z": {
+   "retained_median": 4.32632,
+   "excluded_median": 4.334185,
+   "n_retained": 1899,
+   "n_excluded": 2480,
+   "common_language_effect": 0.4959,
+   "mannwhitney_p": 0.6453662959462805
+  },
+  "case_detection_vs_positive_intensity_excluded": {
+   "retained_median": 0.6576745774287178,
+   "excluded_median": 0.3595744680851064,
+   "common_language_effect": 0.8141,
+   "mannwhitney_p": 2.686232911732259e-180
+  },
+  "direction_chi2_p": 4.730917340158312e-06
+ },
+ "retention_by_min_abs_log2fc": {
+  "<=0.25": {
+   "n": 2251,
+   "retained": 1500,
+   "share": 0.6664
+  },
+  "0.25-0.5": {
+   "n": 1596,
+   "retained": 374,
+   "share": 0.2343
+  },
+  "0.5-1.0": {
+   "n": 432,
+   "retained": 24,
+   "share": 0.0556
+  },
+  ">1.0": {
+   "n": 100,
+   "retained": 1,
+   "share": 0.01
+  },
+  "core >0.5": {
+   "n": 532,
+   "retained": 25,
+   "share": 0.047
+  },
+  "core >1.0": {
+   "n": 100,
+   "retained": 1,
+   "share": 0.01
+  }
+ },
+ "regulators": {
+  "with_reversals": 324,
+  "with_any_retained": 101,
+  "with_none_retained": 223,
+  "reversals_in_regulators_with_none_retained": 1603
+ }
+}

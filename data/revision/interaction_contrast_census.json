@@ -1,0 +1,78 @@
+{
+ "_what": "interaction-level contrast (Stim48 minus Rest) for every census trans edge",
+ "_independence": "Rest and Stim48hr coefficients come from disjoint cells; Var(delta) = se_Rest^2 + se_Stim48^2",
+ "n_trans_edges": 83489,
+ "n_reversals": 4379,
+ "bh_over": "all 83,489 trans edges",
+ "interaction_significant": {
+  "q<0.01": {
+   "all_edges": 6296,
+   "reversals": 4215,
+   "reversals_pct": 96.25485270609728,
+   "stable": 2081,
+   "stable_pct": 2.6305144735178865
+  },
+  "q<0.05": {
+   "all_edges": 8185,
+   "reversals": 4378,
+   "reversals_pct": 99.97716373601278,
+   "stable": 3807,
+   "stable_pct": 4.812286689419795
+  },
+  "q<0.1": {
+   "all_edges": 9660,
+   "reversals": 4379,
+   "reversals_pct": 100.0,
+   "stable": 5281,
+   "stable_pct": 6.675515105549234
+  }
+ },
+ "reversals_by_min_abs_lfc": {
+  "min|lfc|>=0.0": {
+   "reversals": 4379,
+   "also_interaction_q<0.05": 4378
+  },
+  "min|lfc|>=0.25": {
+   "reversals": 2128,
+   "also_interaction_q<0.05": 2127
+  },
+  "min|lfc|>=0.5": {
+   "reversals": 532,
+   "also_interaction_q<0.05": 531
+  },
+  "min|lfc|>=1.0": {
+   "reversals": 100,
+   "also_interaction_q<0.05": 100
+  }
+ },
+ "per_state_threshold_sweep": {
+  "per_state_adjp<0.01": {
+   "both_significant": 26943,
+   "opposite_sign": 415,
+   "rate_pct": 1.5402887577478381,
+   "opposite_sign_and_interaction_q<0.05": 415
+  },
+  "per_state_adjp<0.05": {
+   "both_significant": 54861,
+   "opposite_sign": 1896,
+   "rate_pct": 3.456006999507847,
+   "opposite_sign_and_interaction_q<0.05": 1896
+  },
+  "per_state_adjp<0.1": {
+   "both_significant": 83489,
+   "opposite_sign": 4379,
+   "rate_pct": 5.24500233563703,
+   "opposite_sign_and_interaction_q<0.05": 4378
+  }
+ },
+ "direction_balance": {
+  "all_reversals": {
+   "lost_on_activation": 2298,
+   "gained_on_activation": 2081
+  },
+  "interaction_supported": {
+   "lost_on_activation": 2297,
+   "gained_on_activation": 2081
+  }
+ }
+}

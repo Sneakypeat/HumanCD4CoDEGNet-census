@@ -1,0 +1,64 @@
+{
+ "_what": "independent recount of the B9 mixed-model headline",
+ "by_kind": {
+  "rev": {
+   "n": 4379,
+   "estimable": 4357,
+   "q05_right_sign": 4067,
+   "q05_right_sign_pct_of_tested": 92.87508563598995
+  },
+  "stable": {
+   "n": 4376,
+   "estimable": 4350,
+   "q05_right_sign": 692,
+   "q05_right_sign_pct_of_tested": 15.813528336380257
+  }
+ },
+ "vs_census_contrast": {
+  "spearman_interaction_all": 0.9814767280639133,
+  "spearman_z_all": 0.9534961187100764,
+  "sign_agreement_reversals": 0.999770484278173,
+  "reversals_census_q05": 4356,
+  "reversals_both_q05_same_sign": 4066,
+  "median_ratio_se_mixed_over_census": 0.9097648138926385
+ },
+ "reversals_by_min_endpoint_magnitude": {
+  ">0.0": {
+   "n": 4379,
+   "pass": 4067
+  },
+  ">0.25": {
+   "n": 2128,
+   "pass": 1937
+  },
+  ">0.5": {
+   "n": 532,
+   "pass": 462
+  },
+  ">1.0": {
+   "n": 100,
+   "pass": 75
+  }
+ },
+ "design": {
+  "guides_per_regulator": {
+   "1": 3,
+   "2": 321
+  },
+  "edges_with_all_four_donors": 8604,
+  "median_cells_per_edge": 1546.0,
+  "median_units_per_edge": 293.0
+ },
+ "t3_reference": {
+  "rev": {
+   "nominal_p05_right_sign": 3592,
+   "bh_q05_right_sign": 0,
+   "min_p_t3": 4.34647121260227e-05
+  },
+  "stable": {
+   "nominal_p05_right_sign": 330,
+   "bh_q05_right_sign": 0,
+   "min_p_t3": 0.0010057088101737
+  }
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "_what": "B2: cluster-bootstrap prevalence intervals and effect-size-difference sweep",
+ "seed": 20261124,
+ "n_boot_one_way": 20000,
+ "n_boot_two_way": 10000,
+ "n_edges": 83489,
+ "n_regulators": 617,
+ "n_targets": 9554,
+ "donors": "not resampled: census statistics are pooled over the four donors",
+ "prevalence": {
+  "catalogue_4379": {
+   "reversals": 4379,
+   "prevalence_pct": 5.24500233563703,
+   "edge_binomial_95_pct": [
+    5.0937802068920615,
+    5.396224464381998
+   ],
+   "regulator_cluster_95_pct": [
+    4.405370724017412,
+    6.151206120144067
+   ],
+   "regulator_cluster_sd_pct": 0.4465651253540842,
+   "regulator_cluster_robust_se_pct": 0.4498178572457246,
+   "regulator_design_effect": 33.99028710579586,
+   "target_cluster_95_pct": [
+    5.024692424554464,
+    5.4715001866408715
+   ],
+   "two_way_regulator_target_95_pct": [
+    4.354560487394064,
+    6.184280804473394
+   ]
+  },
+  "core_min_abs_lfc_gt_0.5": {
+   "reversals": 532,
+   "prevalence_pct": 0.6372096922947933,
+   "edge_binomial_95_pct": [
+    0.583234460301459,
+    0.6911849242881277
+   ],
+   "regulator_cluster_95_pct": [
+    0.5375689993444912,
+    0.7463093453582897
+   ],
+   "regulator_cluster_sd_pct": 0.0529534075949374,
+   "regulator_cluster_robust_se_pct": 0.05276797231514094,
+   "regulator_design_effect": 3.671672354960791,
+   "target_cluster_95_pct": [
+    0.5633867830781872,
+    0.7144763678073821
+   ],
+   "two_way_regulator_target_95_pct": [
+    0.5046504741104754,
+    0.7816533186435132
+   ]
+  },
+  "core_min_abs_lfc_gt_1.0": {
+   "reversals": 100,
+   "prevalence_pct": 0.11977625795014912,
+   "edge_binomial_95_pct": [
+    0.0963141750293355,
+    0.14323834087096277
+   ],
+   "regulator_cluster_95_pct": [
+    0.09109010139687468,
+    0.1504867352694224
+   ],
+   "regulator_cluster_sd_pct": 0.015095618646222995,
+   "regulator_cluster_robust_se_pct": 0.01505239657574444,
+   "regulator_design_effect": 1.5812127796748554,
+   "target_cluster_95_pct": [
+    0.09128127460391683,
+    0.15149350435076958
+   ],
+   "two_way_regulator_target_95_pct": [
+    0.07635342929874486,
+    0.1720819560872195
+   ]
+  }
+ },
+ "delta_sweep": {
+  "per_state_adjp<0.1": {
+   "|delta|>=0.0": {
+    "both_significant_edges": 83489,
+    "reversals": 4379,
+    "rate_pct_of_both_significant": 5.24500233563703,
+    "edges_with_|delta|>=d": 83489,
+    "reversal_share_of_those_pct": 5.24500233563703,
+    "reversals_also_interaction_q<0.05": 4378
+   },
+   "|delta|>=0.25": {
+    "both_significant_edges": 83489,
+    "reversals": 4273,
+    "rate_pct_of_both_significant": 5.118039502209872,
+    "edges_with_|delta|>=d": 24951,
+    "reversal_share_of_those_pct": 17.125566109574766,
+    "reversals_also_interaction_q<0.05": 4272
+   },
+   "|delta|>=0.5": {
+    "both_significant_edges": 83489,
+    "reversals": 2777,
+    "rate_pct_of_both_significant": 3.3261866832756413,
+    "edges_with_|delta|>=d": 11055,
+    "reversal_share_of_those_pct": 25.119855269109,
+    "reversals_also_interaction_q<0.05": 2776
+   },
+   "|delta|>=0.75": {
+    "both_significant_edges": 83489,
+    "reversals": 1552,
+    "rate_pct_of_both_significant": 1.8589275233863143,
+    "edges_with_|delta|>=d": 5640,
+    "reversal_share_of_those_pct": 27.5177304964539,
+    "reversals_also_interaction_q<0.05": 1551
+   },
+   "|delta|>=1.0": {
+    "both_significant_edges": 83489,
+    "reversals": 908,
+    "rate_pct_of_both_significant": 1.087568422187354,
+    "edges_with_|delta|>=d": 3113,
+    "reversal_share_of_those_pct": 29.16800513973659,
+    "reversals_also_interaction_q<0.05": 907
+   },
+   "|delta|>=1.5": {
+    "both_significant_edges": 83489,
+    "reversals": 358,
+    "rate_pct_of_both_significant": 0.4287990034615339,
+    "edges_with_|delta|>=d": 1103,
+    "reversal_share_of_those_pct": 32.45693563009973,
+    "reversals_also_interaction_q<0.05": 357
+   },
+   "|delta|>=2.0": {
+    "both_significant_edges": 83489,
+    "reversals": 201,
+    "rate_pct_of_both_significant": 0.24075027847979974,
+    "edges_with_|delta|>=d": 485,
+    "reversal_share_of_those_pct": 41.44329896907217,
+    "reversals_also_interaction_q<0.05": 201
+   }
+  },
+  "per_state_adjp<0.05": {
+   "|delta|>=0.0": {
+    "both_significant_edges": 54861,
+    "reversals": 1896,
+    "rate_pct_of_both_significant": 3.456006999507847,
+    "edges_with_|delta|>=d": 54861,
+    "reversal_share_of_those_pct": 3.456006999507847,
+    "reversals_also_interaction_q<0.05": 1896
+   },
+   "|delta|>=0.25": {
+    "both_significant_edges": 54861,
+    "reversals": 1870,
+    "rate_pct_of_both_significant": 3.4086144984597437,
+    "edges_with_|delta|>=d": 16527,
+    "reversal_share_of_those_pct": 11.31481817631754,
+    "reversals_also_interaction_q<0.05": 1870
+   },
+   "|delta|>=0.5": {
+    "both_significant_edges": 54861,
+    "reversals": 1302,
+    "rate_pct_of_both_significant": 2.3732706294088697,
+    "edges_with_|delta|>=d": 7276,
+    "reversal_share_of_those_pct": 17.894447498625617,
+    "reversals_also_interaction_q<0.05": 1302
+   },
+   "|delta|>=0.75": {
+    "both_significant_edges": 54861,
+    "reversals": 746,
+    "rate_pct_of_both_significant": 1.3598002223801973,
+    "edges_with_|delta|>=d": 3783,
+    "reversal_share_of_those_pct": 19.7197991012424,
+    "reversals_also_interaction_q<0.05": 746
+   },
+   "|delta|>=1.0": {
+    "both_significant_edges": 54861,
+    "reversals": 450,
+    "rate_pct_of_both_significant": 0.8202548258325586,
+    "edges_with_|delta|>=d": 2107,
+    "reversal_share_of_those_pct": 21.357380161366873,
+    "reversals_also_interaction_q<0.05": 450
+   },
+   "|delta|>=1.5": {
+    "both_significant_edges": 54861,
+    "reversals": 182,
+    "rate_pct_of_both_significant": 0.3317475073367237,
+    "edges_with_|delta|>=d": 746,
+    "reversal_share_of_those_pct": 24.396782841823057,
+    "reversals_also_interaction_q<0.05": 182
+   },
+   "|delta|>=2.0": {
+    "both_significant_edges": 54861,
+    "reversals": 99,
+    "rate_pct_of_both_significant": 0.18045606168316292,
+    "edges_with_|delta|>=d": 323,
+    "reversal_share_of_those_pct": 30.65015479876161,
+    "reversals_also_interaction_q<0.05": 99
+   }
+  },
+  "per_state_adjp<0.01": {
+   "|delta|>=0.0": {
+    "both_significant_edges": 26943,
+    "reversals": 415,
+    "rate_pct_of_both_significant": 1.5402887577478381,
+    "edges_with_|delta|>=d": 26943,
+    "reversal_share_of_those_pct": 1.5402887577478381,
+    "reversals_also_interaction_q<0.05": 415
+   },
+   "|delta|>=0.25": {
+    "both_significant_edges": 26943,
+    "reversals": 414,
+    "rate_pct_of_both_significant": 1.536577218572542,
+    "edges_with_|delta|>=d": 8372,
+    "reversal_share_of_those_pct": 4.945054945054945,
+    "reversals_also_interaction_q<0.05": 414
+   },
+   "|delta|>=0.5": {
+    "both_significant_edges": 26943,
+    "reversals": 320,
+    "rate_pct_of_both_significant": 1.1876925360947186,
+    "edges_with_|delta|>=d": 3692,
+    "reversal_share_of_those_pct": 8.66738894907909,
+    "reversals_also_interaction_q<0.05": 320
+   },
+   "|delta|>=0.75": {
+    "both_significant_edges": 26943,
+    "reversals": 183,
+    "rate_pct_of_both_significant": 0.6792116690791671,
+    "edges_with_|delta|>=d": 1942,
+    "reversal_share_of_those_pct": 9.423274974253347,
+    "reversals_also_interaction_q<0.05": 183
+   },
+   "|delta|>=1.0": {
+    "both_significant_edges": 26943,
+    "reversals": 120,
+    "rate_pct_of_both_significant": 0.4453847010355194,
+    "edges_with_|delta|>=d": 1125,
+    "reversal_share_of_those_pct": 10.666666666666666,
+    "reversals_also_interaction_q<0.05": 120
+   },
+   "|delta|>=1.5": {
+    "both_significant_edges": 26943,
+    "reversals": 47,
+    "rate_pct_of_both_significant": 0.17444234123891178,
+    "edges_with_|delta|>=d": 407,
+    "reversal_share_of_those_pct": 11.547911547911548,
+    "reversals_also_interaction_q<0.05": 47
+   },
+   "|delta|>=2.0": {
+    "both_significant_edges": 26943,
+    "reversals": 32,
+    "rate_pct_of_both_significant": 0.11876925360947185,
+    "edges_with_|delta|>=d": 177,
+    "reversal_share_of_those_pct": 18.07909604519774,
+    "reversals_also_interaction_q<0.05": 32
+   }
+  }
+ },
+ "delta_sweep_note": "for a reversal, |delta| = |lfc_Rest| + |lfc_Stim48|, so the min |lfc| > 0.5 core implies |delta| > 1.0"
+}

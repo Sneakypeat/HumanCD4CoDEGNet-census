@@ -1,0 +1,107 @@
+{
+ "_what": "M24 extension: tier-1 all-regulator tests and tier-2 co-activator interaction",
+ "seed": 20261024,
+ "B_perm": 10000,
+ "B_sets": 10000,
+ "B_boot": 2000,
+ "tier1": {
+  "all_regulators": {
+   "edges": 71488,
+   "reversals": 3823,
+   "TATA": {
+    "observed": 1.338979887993496,
+    "null_median": 0.9994527448670709,
+    "p_two_sided": 0.00019998000199980003
+   },
+   "no_CGI": {
+    "observed": 1.1636734678813971,
+    "null_median": 1.000937363951523,
+    "p_two_sided": 0.0015998400159984002
+   },
+   "burst": {
+    "observed": 0.5001236660115221,
+    "null_median": 0.056175144139419375,
+    "p_two_sided": 0.00019998000199980003
+   },
+   "share_TATA_rev_vs_stable_pct": [
+    11.901647920481299,
+    8.732727407078993
+   ],
+   "burst_rev_vs_stable_mean": [
+    1.4273340586359082,
+    0.9272103926243861
+   ]
+  },
+  "non_coactivator_regulators": {
+   "edges": 60786,
+   "reversals": 2769,
+   "TATA": {
+    "observed": 1.3648245458668629,
+    "null_median": 0.9984359515952438,
+    "p_two_sided": 0.00019998000199980003
+   },
+   "no_CGI": {
+    "observed": 1.022320470710352,
+    "null_median": 1.0014667804221182,
+    "p_two_sided": 0.714928507149285
+   },
+   "burst": {
+    "observed": 0.5783065113760016,
+    "null_median": 0.09577269454355952,
+    "p_two_sided": 0.00019998000199980003
+   },
+   "share_TATA_rev_vs_stable_pct": [
+    12.639942217407008,
+    8.862919489115258
+   ],
+   "burst_rev_vs_stable_mean": [
+    1.5171101142638226,
+    0.9388036028878209
+   ]
+  }
+ },
+ "tier2_interaction": {
+  "pool_size": 35,
+  "pool_min_reversals": 30,
+  "TATA": {
+   "or_coactivators": 1.2657726162337966,
+   "or_other_regulators": 1.3648245458668629,
+   "interaction_or": 0.9274251551724886,
+   "ci95_coactivators": [
+    0.9702343944021222,
+    1.5839135458657074
+   ],
+   "ci95_other_regulators": [
+    1.1590238078412833,
+    1.5950140383232518
+   ],
+   "ci95_interaction": [
+    0.6864199483416821,
+    1.2377031923194637
+   ],
+   "p_one_sided_greater": 0.3488651134886511,
+   "p_two_sided": 0.6977302269773022,
+   "null_median_interaction": 0.8518053231799767
+  },
+  "no_CGI": {
+   "or_coactivators": 1.6294163535987292,
+   "or_other_regulators": 1.0223204707103521,
+   "interaction_or": 1.5938410706640167,
+   "ci95_coactivators": [
+    1.303315627108797,
+    1.9559241220735546
+   ],
+   "ci95_other_regulators": [
+    0.867945213886312,
+    1.2022507016777657
+   ],
+   "ci95_interaction": [
+    1.2140199574666821,
+    2.0125178942846365
+   ],
+   "p_one_sided_greater": 0.015198480151984802,
+   "p_two_sided": 0.030396960303969604,
+   "null_median_interaction": 0.9900283298166983
+  }
+ }
+}

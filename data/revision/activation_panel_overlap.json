@@ -1,0 +1,117 @@
+{
+ "_what": "R2.3 activation-axis Methods facts: panel, overlap, sign-change threshold",
+ "panel": {
+  "n_genes": 5793,
+  "md5": "c44466a55018a00f30661ee39beabe34",
+  "built_by": "cluster scripts/atlas_state_panel.py, gate job 395235, 2026-07-17",
+  "reproduced": "2026-11-24, job 3116827, same builder (md5 e1f49238) and July census on the restored raw atlas: byte-identical panel, identical gate numbers",
+  "construction": {
+   "start": "all 18,130 genes in the raw atlas var space",
+   "excluded_census_union": 9579,
+   "census_used_for_exclusion": {
+    "sha256": "b2c0fc1bf9dd0e8df7ea46073da87ecf1925ae7ec07d2391d959f1f2b65ed969",
+    "n_edges": 83397,
+    "kind_counts": {
+     "stable": 79030,
+     "rev": 4367
+    },
+    "n_targets": 9553,
+    "n_regulators": 614
+   },
+   "excluded_perturbed_union": 12717,
+   "excluded_mitochondrial": 12,
+   "excluded_puror_transgene": true,
+   "n_excluded_total": 12337,
+   "expression_filter_on_panel": "none; expression is required of markers inside the score",
+   "split_half_cliffs_delta": 0.8641804323471616
+  }
+ },
+ "overlap_with_current_census": {
+  "census_targets": 9554,
+  "panel_in_census_targets": 0,
+  "reversal_targets": 2577,
+  "panel_in_reversal_targets": 0,
+  "census_regulators": 617,
+  "panel_in_census_regulators": 0
+ },
+ "score_markers": {
+  "rule": "fold-specific: |mean log1p(CP10K) Stim48hr - Rest| >= 0.15 and training mean >= 0.05 in non-targeting cells of the three training donors",
+  "n_per_fit": {
+   "D1|Rest": 12,
+   "D1|Stim48hr": 12,
+   "D2|Rest": 14,
+   "D2|Stim48hr": 14,
+   "D3|Rest": 15,
+   "D3|Stim48hr": 15,
+   "D4|Rest": 12,
+   "D4|Stim48hr": 12
+  },
+  "n_union": 15,
+  "union": [
+   "AK6 (ENSG00000085231)",
+   "ARHGAP4 (ENSG00000089820)",
+   "BFSP1 (ENSG00000125864)",
+   "BUB3 (ENSG00000154473)",
+   "CEBPZOS (ENSG00000218739)",
+   "CHAF1B (ENSG00000159259)",
+   "DHFR (ENSG00000228716)",
+   "KCTD7 (ENSG00000243335)",
+   "MAT2A (ENSG00000168906)",
+   "MFAP1 (ENSG00000140259)",
+   "MTLN (ENSG00000175701)",
+   "POLR2H (ENSG00000163882)",
+   "RPF2 (ENSG00000197498)",
+   "SF3B4 (ENSG00000143368)",
+   "WDR45 (ENSG00000196998)"
+  ],
+  "markers_in_census_targets": 0,
+  "markers_in_reversal_targets": 0,
+  "markers_in_census_regulators": 0,
+  "tertile_cuts_per_held_out_donor_state": {
+   "D1|Rest": [
+    -0.3767960116823881,
+    -0.13373764988967682
+   ],
+   "D1|Stim48hr": [
+    0.22341810962359218,
+    0.45831074139658406
+   ],
+   "D2|Rest": [
+    -0.3689161536650831,
+    -0.12647170863101914
+   ],
+   "D2|Stim48hr": [
+    0.044449173703847634,
+    0.28010370917984745
+   ],
+   "D3|Rest": [
+    -0.3005644515267563,
+    -0.0587528359110254
+   ],
+   "D3|Stim48hr": [
+    0.13138457672461135,
+    0.34828118018401666
+   ],
+   "D4|Rest": [
+    -0.3812760380719405,
+    -0.12890510657743987
+   ],
+   "D4|Stim48hr": [
+    0.14159646495223296,
+    0.3830160433999587
+   ]
+  }
+ },
+ "sign_change_threshold": {
+  "definition": "for each edge, the magnitude of its weaker endpoint, min(|log2FC Rest|, |log2FC Stim48hr|); composition is evaluated at that same (binding) endpoint",
+  "composition_statistic": "mean over donor-guide units (>= 10 cells in every sub-state) of the absolute Shapley between-sub-state component, K = 3",
+  "n_reversals_scored": 4102,
+  "median_weaker_endpoint": 0.23836458382890913,
+  "median_composition": 0.0168582173064351,
+  "median_ratio_endpoint_over_composition": 14.139370699529472,
+  "n_composition_exceeds_threshold": 0,
+  "composition_over_threshold_max": 0.5147705972218797,
+  "composition_over_threshold_q99": 0.2963894196242914,
+  "n_composition_over_half_threshold": 2
+ }
+}

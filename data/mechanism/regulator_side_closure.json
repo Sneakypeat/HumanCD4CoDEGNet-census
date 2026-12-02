@@ -1,0 +1,70 @@
+{
+ "_what": "mechanism plan step 1: regulator-side closure (pre-specified)",
+ "prespec": "PRESPEC_mechanism_step1_regulator_side.md",
+ "prespec_sha256": "97a840787a61101ddd1775c6a37686b5b3837e52b5db4dcebd0e7f7d41a8fc75",
+ "seed": 20261023,
+ "n_perm": 20000,
+ "n_boot": 2000,
+ "min_edges": 10,
+ "n_regulators": 547,
+ "n_regulators_with_reversal": 307,
+ "primary": {
+  "E1": {
+   "n_regulators": 547,
+   "dropped_missing": 0,
+   "rho_abs": 0.11699914971269831,
+   "perm_p": 0.00679966001699915,
+   "ci95": [
+    0.03404527115301371,
+    0.2008284655046022
+   ],
+   "holm_p": 0.0135993200339983,
+   "reopens_regulator_side": true
+  },
+  "E2": {
+   "n_regulators": 547,
+   "dropped_missing": 0,
+   "rho_abs": 0.041934086961782725,
+   "perm_p": 0.32633368331583423,
+   "ci95": [
+    -0.03855858765113434,
+    0.12828813765354843
+   ],
+   "holm_p": 0.32633368331583423,
+   "reopens_regulator_side": false
+  }
+ },
+ "secondary_descriptive": {
+  "E1": {
+   "n": 547,
+   "rho_signed": 0.08089426378437445,
+   "rho_abs": 0.11699914971269833,
+   "partial_rho_abs_given_log_edges": 0.12376844960284522
+  },
+  "E2": {
+   "n": 547,
+   "rho_signed": 0.08454234195769587,
+   "rho_abs": 0.04193408696178272,
+   "partial_rho_abs_given_log_edges": 0.03692493902527631
+  },
+  "E1_guide_kd_frac_change": {
+   "n": 547,
+   "rho_signed": -0.01351646397545945,
+   "rho_abs": 0.026018955607755564,
+   "partial_rho_abs_given_log_edges": 0.04220447388046211
+  },
+  "quasibinomial_glm": {
+   "n": 547,
+   "dispersion": 10.658517728355543,
+   "odds_ratio_per_sd": {
+    "abs_E1_z": 0.9838341581841983,
+    "abs_E2_z": 1.1006765717698872
+   },
+   "p": {
+    "abs_E1_z": 0.7916383198009107,
+    "abs_E2_z": 0.10162556355350932
+   }
+  }
+ },
+ "decision": "regulator side REOPENED for E1"
+}

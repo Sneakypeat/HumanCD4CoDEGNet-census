@@ -1,0 +1,6 @@
+group	n	regulators	median_min_abs_log2FC	median_abs_log2FC_rest	median_abs_log2FC_48h	median_baseMean	median_abs_interaction_z	share_gained	share_core_gt_0.5	median_case_detection	median_reference_detection	top5_regulator_share
+retained	1899	101	0.1814	0.2179	0.2054	91.2264	4.3263	0.4355	0.0132	0.6577	0.6582	0.4128
+all excluded	2480	294	0.3178	0.3946	0.3687	57.6253	4.3342	0.5056	0.2044	0.3565	0.4151	0.1806
+excluded: fewer than 3 donors with cells in both states	1379	175	0.3411	0.4235	0.3927	94.9018	4.3965	0.5388	0.2328			0.2277
+excluded: too few target-positive perturbed cells	1090	119	0.2935	0.3672	0.3369	32.5181	4.2456	0.4651	0.1706	0.3596	0.4155	0.3725
+excluded: raw UMI-rate check disagrees	11	6	0.2727	0.35	0.3484	20.7285	4.392	0.3636	0.0	0.2063	0.248	0.9091

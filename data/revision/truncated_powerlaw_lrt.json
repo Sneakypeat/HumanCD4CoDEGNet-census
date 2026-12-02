@@ -1,0 +1,109 @@
+{
+ "_what": "B7: parametric-bootstrap LRT, pure vs exponentially truncated power law",
+ "seed": 20261124,
+ "fitter": "scripts/degree_distribution_test.py (imported, unchanged)",
+ "regulator": {
+  "label": "regulator out-degree",
+  "n": 617,
+  "xmin": 188,
+  "n_tail": 115,
+  "alpha_power_law": 2.26311996037381,
+  "cutoff_alpha": 1.6142757057333261,
+  "cutoff_lambda": 0.0007212858318616964,
+  "cutoff_alpha_at_lower_bound": false,
+  "lr_observed": 6.811341325094418,
+  "delta_aicc_power_law_minus_cutoff": 4.739596698040032,
+  "gof_p_published": 0.1902,
+  "p_asymptotic_chibar2": 0.004529034937882594,
+  "p_bootstrap_conditional_xmin": {
+   "replicates": 1000,
+   "valid": 1000,
+   "failed": 0,
+   "optimiser_below_boundary_set_to_0": 0,
+   "exceedances": 9,
+   "p": 0.00999000999000999,
+   "null_lr_quantiles": {
+    "0.5": 0.20517688869301764,
+    "0.9": 2.3483882826334597,
+    "0.95": 3.223513540488066,
+    "0.99": 6.244997030711671
+   },
+   "null_share_lr_zero": 0.0
+  },
+  "p_bootstrap_end_to_end": {
+   "replicates": 200,
+   "valid": 200,
+   "failed": 0,
+   "optimiser_below_boundary_set_to_0": 0,
+   "exceedances": 9,
+   "p": 0.04975124378109453,
+   "null_lr_quantiles": {
+    "0.5": 0.250808357374126,
+    "0.9": 2.1464197209295204,
+    "0.95": 4.918229622613319,
+    "0.99": 31.177466021195716
+   },
+   "null_share_lr_zero": 0.0
+  }
+ },
+ "target": {
+  "label": "target in-degree",
+  "n": 9554,
+  "xmin": 31,
+  "n_tail": 183,
+  "alpha_power_law": 6.97330160525813,
+  "cutoff_alpha": 4.323492459706565e-13,
+  "cutoff_lambda": 0.16789903541278273,
+  "cutoff_alpha_at_lower_bound": true,
+  "lr_observed": 5.286709802112,
+  "delta_aicc_power_law_minus_cutoff": 3.2421425829589907,
+  "gof_p_published": 0.0414,
+  "p_asymptotic_chibar2": 0.010744391060188716,
+  "p_bootstrap_conditional_xmin": {
+   "replicates": 500,
+   "valid": 500,
+   "failed": 0,
+   "optimiser_below_boundary_set_to_0": 0,
+   "exceedances": 4,
+   "p": 0.00998003992015968,
+   "null_lr_quantiles": {
+    "0.5": 0.08564165118195888,
+    "0.9": 1.7671933729152105,
+    "0.95": 3.2616726952332376,
+    "0.99": 4.884210770731912
+   },
+   "null_share_lr_zero": 0.386
+  },
+  "p_bootstrap_end_to_end": null
+ },
+ "reversal": {
+  "label": "reversals per regulator",
+  "n": 324,
+  "xmin": 8,
+  "n_tail": 110,
+  "alpha_power_law": 1.9593919826903476,
+  "cutoff_alpha": 1.6609975212989219,
+  "cutoff_lambda": 0.004105367717463836,
+  "cutoff_alpha_at_lower_bound": false,
+  "lr_observed": 4.954108448802685,
+  "delta_aicc_power_law_minus_cutoff": 2.878995953129447,
+  "gof_p_published": 0.0196,
+  "p_asymptotic_chibar2": 0.013014371424096987,
+  "p_bootstrap_conditional_xmin": {
+   "replicates": 500,
+   "valid": 500,
+   "failed": 0,
+   "optimiser_below_boundary_set_to_0": 0,
+   "exceedances": 10,
+   "p": 0.021956087824351298,
+   "null_lr_quantiles": {
+    "0.5": 0.1838030334770906,
+    "0.9": 2.1986960573829037,
+    "0.95": 3.029575692607759,
+    "0.99": 5.613687321114604
+   },
+   "null_share_lr_zero": 0.0
+  },
+  "p_bootstrap_end_to_end": null
+ }
+}

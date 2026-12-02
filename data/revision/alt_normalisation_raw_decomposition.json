@@ -1,0 +1,111 @@
+{
+ "_what": "RAW arm of B8 decomposed into CP10K plus one total-RNA term per regulator per state",
+ "offset_vs_shift": {
+  "n": 73,
+  "slope": 0.962202397232205,
+  "intercept": 0.007584314767400818,
+  "r": 0.9972056841485457,
+  "median_abs_residual": 0.011912651169414147
+ },
+ "shift_by_stratum": {
+  "focal": {
+   "median_abs_shift": 0.10543070445347424,
+   "min_abs_shift": 0.003214920464065898,
+   "max_abs_shift": 0.40289507966830085
+  },
+  "random": {
+   "median_abs_shift": 0.14844138631362483,
+   "min_abs_shift": 0.022509888985011627,
+   "max_abs_shift": 0.4660587669708438
+  },
+  "rna_shift": {
+   "median_abs_shift": 0.5721888574834983,
+   "min_abs_shift": 0.17647135507518663,
+   "max_abs_shift": 1.0602756419059673
+  }
+ },
+ "edges": {
+  "all": {
+   "n_rev": 1650,
+   "cp10k_opposite": 0.9521212121212121,
+   "raw_opposite": 0.8012121212121213,
+   "raw_minus_shift_opposite": 0.9745454545454545,
+   "predicted_raw_opposite": 0.7830303030303031,
+   "prediction_matches_raw_per_edge": 0.943030303030303
+  },
+  "focal": {
+   "n_rev": 1190,
+   "cp10k_opposite": 0.9445378151260504,
+   "raw_opposite": 0.8495798319327731,
+   "raw_minus_shift_opposite": 0.9697478991596639,
+   "predicted_raw_opposite": 0.8327731092436975,
+   "prediction_matches_raw_per_edge": 0.9445378151260504
+  },
+  "random": {
+   "n_rev": 308,
+   "cp10k_opposite": 0.9902597402597403,
+   "raw_opposite": 0.9253246753246753,
+   "raw_minus_shift_opposite": 1.0,
+   "predicted_raw_opposite": 0.8896103896103896,
+   "prediction_matches_raw_per_edge": 0.9448051948051948
+  },
+  "rna_shift": {
+   "n_rev": 152,
+   "cp10k_opposite": 0.9342105263157895,
+   "raw_opposite": 0.17105263157894737,
+   "raw_minus_shift_opposite": 0.9605263157894737,
+   "predicted_raw_opposite": 0.17763157894736842,
+   "prediction_matches_raw_per_edge": 0.9276315789473685
+  }
+ },
+ "published_model_validation": {
+  "predicted_opposite": 0.8115151515151515,
+  "observed_raw_opposite": 0.8012121212121213,
+  "per_edge_agreement": 0.9484848484848485
+ },
+ "census": {
+  "n_reversals_with_shift": 4379,
+  "n_reversals_total": 4379,
+  "predicted_opposite_in_absolute_counts": 0.7974423384334323,
+  "n_predicted_opposite": 3492,
+  "regulators_with_reversals": 324,
+  "by_regulator_shift_quartile": {
+   "Q1": {
+    "regulators": 81,
+    "reversals": 1114,
+    "abs_shift_range": [
+     0.009525516571943964,
+     0.10697125687766151
+    ],
+    "predicted_opposite": 0.9649910233393177
+   },
+   "Q2": {
+    "regulators": 81,
+    "reversals": 1391,
+    "abs_shift_range": [
+     0.10833267091578594,
+     0.17031694754026244
+    ],
+    "predicted_opposite": 0.8526240115025162
+   },
+   "Q3": {
+    "regulators": 81,
+    "reversals": 1041,
+    "abs_shift_range": [
+     0.17127768933847357,
+     0.27855365201608395
+    ],
+    "predicted_opposite": 0.7675312199807877
+   },
+   "Q4": {
+    "regulators": 81,
+    "reversals": 833,
+    "abs_shift_range": [
+     0.2788019750005787,
+     0.6521036004110359
+    ],
+    "predicted_opposite": 0.5186074429771909
+   }
+  }
+ }
+}

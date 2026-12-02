@@ -1,0 +1,189 @@
+{
+ "_what": "does each perturbation's effect on activation explain its reversal burden?",
+ "_prediction": "blunting predicts a NEGATIVE correlation of activation score with burden and with the lost-on-activation share; a positive or null correlation does not support it",
+ "_estimator_warning": "reversal rates below come from the sufficient-statistic estimator, not the published pipeline; only pooled-vs-within-sub-state contrasts are interpretable, never the absolute rates",
+ "activated_substate_index": 2,
+ "least_activated_substate_index": 0,
+ "_substate_definition": "tertiles of a cross-fitted activation score, cut on each donor-and-condition's own non-targeting cells; controls are 1/3 per sub-state by construction (asserted)",
+ "_score_definition": "(o_high - o_low) for the perturbation minus the same for controls",
+ "n_regulators_scored": 617,
+ "activation_score_distribution": {
+  "Stim48hr": {
+   "mean": -0.07828037494597684,
+   "sd": 0.1307097773763744,
+   "min": -0.58053244030235,
+   "max": 0.28348518988793897
+  },
+  "Rest": {
+   "mean": -0.009585405552805489,
+   "sd": 0.09073940104487781
+  }
+ },
+ "association": {
+  "act_score_Stim48hr__burden": {
+   "_y": "reversal burden",
+   "spearman_rho": -0.19720985868774796,
+   "p": 7.924209388252033e-07,
+   "n": 617,
+   "partial_on_out_degree_rho": -0.18674530133122563,
+   "partial_p": 3.0061823032622088e-06,
+   "partial_n": 617,
+   "supports_blunting": true
+  },
+  "act_score_Stim48hr__frac_lost": {
+   "_y": "lost-on-activation share",
+   "spearman_rho": 0.11587268670823657,
+   "p": 0.03709888408492009,
+   "n": 324,
+   "partial_on_out_degree_rho": 0.11675913014293857,
+   "partial_p": 0.035664513286005686,
+   "partial_n": 324,
+   "supports_blunting": false
+  },
+  "act_score_Rest__burden": {
+   "_y": "reversal burden",
+   "spearman_rho": -0.024580635689925138,
+   "p": 0.5422432491106597,
+   "n": 617,
+   "partial_on_out_degree_rho": -0.03106091230690559,
+   "partial_p": 0.4412059661844102,
+   "partial_n": 617,
+   "supports_blunting": false
+  },
+  "act_score_Rest__frac_lost": {
+   "_y": "lost-on-activation share",
+   "spearman_rho": 0.15382838526443174,
+   "p": 0.005524530683373794,
+   "n": 324,
+   "partial_on_out_degree_rho": 0.15423955726723665,
+   "partial_p": 0.005398346828598571,
+   "partial_n": 324,
+   "supports_blunting": false
+  }
+ },
+ "census_edges_pooled": {
+  "rev": {
+   "n_estimable": 4138,
+   "sign_pattern_kept": 3995,
+   "fraction_kept": 0.9654422426292895,
+   "kept_and_both_significant": 1766
+  },
+  "stable": {
+   "n_estimable": 72598,
+   "sign_pattern_kept": 71409,
+   "fraction_kept": 0.9836221383509187,
+   "kept_and_both_significant": 43140
+  }
+ },
+ "pooled_all_substates": {
+  "z": 2.016420289755535,
+  "tested": 4503233,
+  "both_significant": 228557,
+  "reversing": 46867,
+  "reversal_rate": 0.205056069164366
+ },
+ "within_substate": {
+  "k0": {
+   "is_activated_substate": false,
+   "same_z_gate": {
+    "z": 2.016420289755535,
+    "tested": 3375639,
+    "both_significant": 112457,
+    "reversing": 30484,
+    "reversal_rate": 0.27107249882177187
+   },
+   "size_matched_gate": {
+    "z": 1.6172987686925353,
+    "tested": 3375639,
+    "both_significant": 228558,
+    "reversing": 70395,
+    "reversal_rate": 0.307996219777912
+   },
+   "pooled_reversals_still_reversing_here": 5238,
+   "pooled_reversals_total": 46867,
+   "retention_fraction": 0.11176307423133548,
+   "census_edges": {
+    "rev": {
+     "n_estimable": 3623,
+     "sign_pattern_kept": 2989,
+     "fraction_kept": 0.8250069003588186,
+     "kept_and_both_significant": 659
+    },
+    "stable": {
+     "n_estimable": 62728,
+     "sign_pattern_kept": 55982,
+     "fraction_kept": 0.8924563193470221,
+     "kept_and_both_significant": 19317
+    }
+   }
+  },
+  "k1": {
+   "is_activated_substate": false,
+   "same_z_gate": {
+    "z": 2.016420289755535,
+    "tested": 3491637,
+    "both_significant": 117481,
+    "reversing": 31460,
+    "reversal_rate": 0.26778798273763416
+   },
+   "size_matched_gate": {
+    "z": 1.638653028935778,
+    "tested": 3491637,
+    "both_significant": 228557,
+    "reversing": 69350,
+    "reversal_rate": 0.3034254037286104
+   },
+   "pooled_reversals_still_reversing_here": 4493,
+   "pooled_reversals_total": 46867,
+   "retention_fraction": 0.09586702797277402,
+   "census_edges": {
+    "rev": {
+     "n_estimable": 3715,
+     "sign_pattern_kept": 3270,
+     "fraction_kept": 0.8802153432032301,
+     "kept_and_both_significant": 835
+    },
+    "stable": {
+     "n_estimable": 62712,
+     "sign_pattern_kept": 57575,
+     "fraction_kept": 0.9180858527873453,
+     "kept_and_both_significant": 21460
+    }
+   }
+  },
+  "k2": {
+   "is_activated_substate": true,
+   "same_z_gate": {
+    "z": 2.016420289755535,
+    "tested": 3396794,
+    "both_significant": 112597,
+    "reversing": 29593,
+    "reversal_rate": 0.26282227768057764
+   },
+   "size_matched_gate": {
+    "z": 1.6190837596184338,
+    "tested": 3396794,
+    "both_significant": 228558,
+    "reversing": 68658,
+    "reversal_rate": 0.3003963982883994
+   },
+   "pooled_reversals_still_reversing_here": 3863,
+   "pooled_reversals_total": 46867,
+   "retention_fraction": 0.08242473382123883,
+   "census_edges": {
+    "rev": {
+     "n_estimable": 3666,
+     "sign_pattern_kept": 3301,
+     "fraction_kept": 0.9004364429896344,
+     "kept_and_both_significant": 830
+    },
+    "stable": {
+     "n_estimable": 61318,
+     "sign_pattern_kept": 56299,
+     "fraction_kept": 0.9181480152646857,
+     "kept_and_both_significant": 20970
+    }
+   }
+  }
+ }
+}

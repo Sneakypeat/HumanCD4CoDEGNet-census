@@ -1,0 +1,183 @@
+{
+ "_what": "M22 direct TF binding, pre-specified",
+ "prespec_sha256": "aca032c5e552d848ab6f7bb76c16188e9d8420ecdd94286db34a942e6e061449",
+ "seed": 20261024,
+ "gate": [
+  {
+   "tf": "STAT5B",
+   "antigen": "STAT5B",
+   "primary_experiments": 12,
+   "responders": 1923,
+   "bound_genes": 3402,
+   "bound_share_responders": 0.421736869474779,
+   "bound_share_others": 0.3100023929169658,
+   "odds_ratio": 1.6232993150057338,
+   "p_one_sided": 1.3728642645283954e-20,
+   "passed": true
+  },
+  {
+   "tf": "STAT3",
+   "antigen": "STAT3",
+   "primary_experiments": 16,
+   "responders": 2259,
+   "bound_genes": 1569,
+   "bound_share_responders": 0.20805666223992916,
+   "bound_share_others": 0.13699825479930192,
+   "odds_ratio": 1.6549472537410146,
+   "p_one_sided": 5.274879181515355e-16,
+   "passed": true
+  },
+  {
+   "tf": "GATA3",
+   "antigen": "GATA3",
+   "primary_experiments": 3,
+   "responders": 1840,
+   "bound_genes": 3378,
+   "bound_share_responders": 0.40652173913043477,
+   "bound_share_others": 0.3115744580026063,
+   "odds_ratio": 1.5134709397066812,
+   "p_one_sided": 5.468194737002957e-15,
+   "passed": true
+  },
+  {
+   "tf": "BATF",
+   "antigen": "BATF",
+   "primary_experiments": 16,
+   "responders": 881,
+   "bound_genes": 8360,
+   "bound_share_responders": 0.8479001135073779,
+   "bound_share_others": 0.8098936170212766,
+   "odds_ratio": 1.3085325376271146,
+   "p_one_sided": 0.0027394251260948244,
+   "passed": true
+  },
+  {
+   "tf": "CBFB",
+   "antigen": "RUNX1",
+   "primary_experiments": 3,
+   "responders": 1796,
+   "bound_genes": 1138,
+   "bound_share_responders": 0.13028953229398663,
+   "bound_share_others": 0.10654095462581026,
+   "odds_ratio": 1.2562986527370175,
+   "p_one_sided": 0.002355343779844654,
+   "passed": true
+  }
+ ],
+ "passing_tfs": [
+  "STAT5B",
+  "STAT3",
+  "GATA3",
+  "BATF",
+  "CBFB"
+ ],
+ "min_passing_required": 3,
+ "census_edges_per_tf": {
+  "BATF": {
+   "reversals": 12,
+   "edges": 81
+  },
+  "CBFB": {
+   "reversals": 34,
+   "edges": 212
+  },
+  "GATA3": {
+   "reversals": 13,
+   "edges": 299
+  },
+  "STAT3": {
+   "reversals": 38,
+   "edges": 257
+  },
+  "STAT5B": {
+   "reversals": 42,
+   "edges": 270
+  }
+ },
+ "primary": {
+  "edges": 1119,
+  "reversals": 139,
+  "bound_share_reversal": 0.3597122302158273,
+  "bound_share_stable": 0.39387755102040817,
+  "mh_or": 0.8033068576319237,
+  "null_median": 1.0054883946293534,
+  "perm_p_two_sided": 0.33496650334966505,
+  "bootstrap_ci95": [
+   0.43826254269314124,
+   1.4679867648429918
+  ],
+  "loro_range": [
+   0.6196279928678758,
+   1.2655840627219532
+  ],
+  "decision": "reversal edges are not more often bound than stable edges"
+ },
+ "secondary_descriptive": {
+  "bound_primary_1kb": {
+   "edges": 1119,
+   "reversals": 139,
+   "bound_share_reversal": 0.23741007194244604,
+   "bound_share_stable": 0.26326530612244897,
+   "mh_or": 0.7616778939917214
+  },
+  "bound_primary_10kb": {
+   "edges": 1119,
+   "reversals": 139,
+   "bound_share_reversal": 0.43884892086330934,
+   "bound_share_stable": 0.4673469387755102,
+   "mh_or": 0.8786283584403441
+  },
+  "bound_tier2_5kb": {
+   "edges": 1119,
+   "reversals": 139,
+   "bound_share_reversal": 0.6834532374100719,
+   "bound_share_stable": 0.6479591836734694,
+   "mh_or": 1.1528208427771947
+  },
+  "bound_primary_ge2_5kb": {
+   "edges": 1119,
+   "reversals": 139,
+   "bound_share_reversal": 0.23741007194244604,
+   "bound_share_stable": 0.2724489795918367,
+   "mh_or": 0.7039602637524482
+  }
+ },
+ "per_tf_descriptive": {
+  "STAT5B": {
+   "reversals": 42,
+   "stable": 228,
+   "bound_rev": 16,
+   "bound_stable": 131,
+   "or_haldane": 0.46165435110122677
+  },
+  "STAT3": {
+   "reversals": 38,
+   "stable": 219,
+   "bound_rev": 12,
+   "bound_stable": 46,
+   "or_haldane": 1.7599918847636438
+  },
+  "GATA3": {
+   "reversals": 13,
+   "stable": 286,
+   "bound_rev": 6,
+   "bound_stable": 131,
+   "or_haldane": 1.0248415716096324
+  },
+  "BATF": {
+   "reversals": 12,
+   "stable": 69,
+   "bound_rev": 10,
+   "bound_stable": 54,
+   "or_haldane": 1.1944954128440366
+  },
+  "CBFB": {
+   "reversals": 34,
+   "stable": 178,
+   "bound_rev": 6,
+   "bound_stable": 24,
+   "or_haldane": 1.4382384532760473
+  }
+ },
+ "decision": "reversal edges are not more often bound than stable edges"
+}

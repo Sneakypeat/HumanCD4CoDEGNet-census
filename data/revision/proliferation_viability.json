@@ -1,0 +1,460 @@
+{
+ "_what": "reversal burden against viability (recovery) and depth-matched proliferation",
+ "min_cells_per_donor_state": 20,
+ "control_cell_sanity": {
+  "Rest": {
+   "frac_nonG1": 0.46804824372828346,
+   "umi_ratio_nonG1_over_G1": 1.8930476825608535
+  },
+  "Stim48hr": {
+   "frac_nonG1": 0.9116952146766888,
+   "umi_ratio_nonG1_over_G1": 2.257312177403938
+  }
+ },
+ "scores_reproduce_160k_sample": {
+  "n_cells_matched": 14571,
+  "spearman_S": 0.994538272719637,
+  "spearman_G2M": 0.9935223684264143,
+  "phase_agreement": 0.979822935968705
+ },
+ "control_cell_sanity_prior_sample": {
+  "Rest": {
+   "frac_nonG1": 0.4735,
+   "umi_ratio_nonG1_over_G1": 1.892
+  },
+  "Stim48hr": {
+   "frac_nonG1": 0.9117,
+   "umi_ratio_nonG1_over_G1": 2.261
+  }
+ },
+ "n_regulators": 617,
+ "n_with_recovery": 607,
+ "n_with_prolif_Stim48hr": 608,
+ "regulators_that_are_signature_genes": [
+  "CDCA3"
+ ],
+ "distribution": {
+  "recovery": {
+   "median": -0.1937095931698115,
+   "q05": -1.0040546937906683,
+   "q95": 0.38826547401640255
+  },
+  "prolif_Stim48hr": {
+   "median": -0.012613974094153647,
+   "q05": -0.09608670130266897,
+   "q95": 0.029345467117644148
+  },
+  "prolif_Rest": {
+   "median": -0.013296854172798633,
+   "q05": -0.10767759792399755,
+   "q95": 0.0759770144076814
+  },
+  "depth_shift_Rest": {
+   "median": -0.08301920686729254,
+   "q05": -0.3782539753131201,
+   "q95": 0.25318667007669277
+  },
+  "depth_shift_Stim48hr": {
+   "median": -0.10117940990264718,
+   "q05": -0.48818225169725776,
+   "q95": 0.14651656756305562
+  }
+ },
+ "null_ntc_guides": {
+  "recovery": {
+   "n_guides": 953,
+   "sd": 0.36392148664432944,
+   "q025": -0.5579734035645242,
+   "q975": 0.9452110604497599
+  },
+  "prolif_Stim48hr": {
+   "n_guides": 967,
+   "sd": 0.022527570978486212,
+   "q025": -0.05034379209502468,
+   "q975": 0.03807374967088799
+  }
+ },
+ "regulators_beyond_null_95": {
+  "recovery_low": 124,
+  "prolif_Stim48hr_low": 101
+ },
+ "positive_controls": {
+  "CD3E": {
+   "prolif_Stim48hr": -0.43459266068628266,
+   "recovery": -1.321618253418698,
+   "in_census_regulators": false
+  },
+  "CD3D": {
+   "prolif_Stim48hr": -0.36504464185548147,
+   "recovery": -0.7399885695145058,
+   "in_census_regulators": false
+  },
+  "CD3G": {
+   "prolif_Stim48hr": -0.2909097183197298,
+   "recovery": -0.7494322784894533,
+   "in_census_regulators": false
+  },
+  "CD247": {
+   "prolif_Stim48hr": -0.09091511112968853,
+   "recovery": -0.3534444083072489,
+   "in_census_regulators": false
+  },
+  "ZAP70": {
+   "prolif_Stim48hr": -0.6881765260574328,
+   "recovery": -1.4615151772597765,
+   "in_census_regulators": true
+  },
+  "LCP2": {
+   "prolif_Stim48hr": -0.4589567763493324,
+   "recovery": -1.5802422015061004,
+   "in_census_regulators": false
+  },
+  "LAT": {
+   "prolif_Stim48hr": -0.18523607663996522,
+   "recovery": -0.6174159250262413,
+   "in_census_regulators": false
+  },
+  "VAV1": {
+   "prolif_Stim48hr": -0.12611575071071637,
+   "recovery": -0.1482812901660704,
+   "in_census_regulators": true
+  },
+  "PLCG1": {
+   "prolif_Stim48hr": -0.29524818119236884,
+   "recovery": -0.7421544434106444,
+   "in_census_regulators": false
+  },
+  "CD28": {
+   "prolif_Stim48hr": -0.014296483197565796,
+   "recovery": -0.4597383777142877,
+   "in_census_regulators": false
+  },
+  "IL2RA": {
+   "prolif_Stim48hr": 0.0031272968041358706,
+   "recovery": 0.5617771964061132,
+   "in_census_regulators": false
+  },
+  "IL2RB": {
+   "prolif_Stim48hr": -0.03604221137520969,
+   "recovery": NaN,
+   "in_census_regulators": false
+  },
+  "JAK1": {
+   "prolif_Stim48hr": null,
+   "recovery": NaN,
+   "in_census_regulators": false
+  },
+  "JAK3": {
+   "prolif_Stim48hr": null,
+   "recovery": NaN,
+   "in_census_regulators": false
+  },
+  "STAT5B": {
+   "prolif_Stim48hr": -0.002219681605170498,
+   "recovery": -0.023655401100110593,
+   "in_census_regulators": true
+  },
+  "MYC": {
+   "prolif_Stim48hr": -0.01135021451275727,
+   "recovery": -0.02395726400224077,
+   "in_census_regulators": false
+  },
+  "CDK6": {
+   "prolif_Stim48hr": -0.030224746346915438,
+   "recovery": 0.0586783699492015,
+   "in_census_regulators": false
+  },
+  "CCND3": {
+   "prolif_Stim48hr": -0.06876914211132543,
+   "recovery": -0.08880442320011138,
+   "in_census_regulators": false
+  },
+  "CCND2": {
+   "prolif_Stim48hr": -0.029435856719076087,
+   "recovery": -0.15647291009922654,
+   "in_census_regulators": false
+  },
+  "MTOR": {
+   "prolif_Stim48hr": 0.005134864520142779,
+   "recovery": NaN,
+   "in_census_regulators": false
+  },
+  "RPTOR": {
+   "prolif_Stim48hr": -0.030716988552466407,
+   "recovery": -0.32289950679041857,
+   "in_census_regulators": false
+  }
+ },
+ "positive_control_check": {
+  "median_prolif_Stim48hr": -0.06876914211132543,
+  "fraction_below_null_median": 0.8421052631578947,
+  "median_recovery": -0.3534444083072489,
+  "regulator_median_prolif_Stim48hr": -0.012613974094153647
+ },
+ "association_with_burden": {
+  "recovery": {
+   "spearman": {
+    "rho": -0.21047178847362266,
+    "p": 1.663146847316624e-07,
+    "n": 607
+   },
+   "partial_out_degree": {
+    "rho": -0.1681325477644597,
+    "p": 3.134339786527247e-05,
+    "n": 607
+   },
+   "partial_out_degree_and_activation": {
+    "rho": -0.12154937593427989,
+    "p": 0.0027032275094386595,
+    "n": 607
+   },
+   "spearman_with_activation_score": {
+    "rho": 0.30006005018611104,
+    "p": 4.280953544010717e-14,
+    "n": 607
+   }
+  },
+  "prolif_Stim48hr": {
+   "spearman": {
+    "rho": -0.16242420504198302,
+    "p": 5.733815488487477e-05,
+    "n": 608
+   },
+   "partial_out_degree": {
+    "rho": -0.16966779468493717,
+    "p": 2.6047169651349016e-05,
+    "n": 608
+   },
+   "partial_out_degree_and_activation": {
+    "rho": -0.12287947983009413,
+    "p": 0.0024038053362596947,
+    "n": 608
+   },
+   "spearman_with_activation_score": {
+    "rho": 0.28612710837481137,
+    "p": 6.403870251804073e-13,
+    "n": 608
+   }
+  },
+  "prolif_Rest": {
+   "spearman": {
+    "rho": -0.07393002706409252,
+    "p": 0.06670180093887428,
+    "n": 616
+   },
+   "partial_out_degree": {
+    "rho": -0.06113813702470006,
+    "p": 0.12958390129373595,
+    "n": 616
+   },
+   "partial_out_degree_and_activation": {
+    "rho": -0.060495037728499006,
+    "p": 0.13367358989896996,
+    "n": 616
+   },
+   "spearman_with_activation_score": {
+    "rho": 0.012295590719909807,
+    "p": 0.7607011243456583,
+    "n": 616
+   }
+  },
+  "prolif_cc_Stim48hr": {
+   "spearman": {
+    "rho": 0.01573966721776995,
+    "p": 0.6985129340620454,
+    "n": 608
+   },
+   "partial_out_degree": {
+    "rho": 0.022488721521691162,
+    "p": 0.579956659744074,
+    "n": 608
+   },
+   "partial_out_degree_and_activation": {
+    "rho": 0.0045211824804992536,
+    "p": 0.9114157910080147,
+    "n": 608
+   },
+   "spearman_with_activation_score": {
+    "rho": -0.09433419585434642,
+    "p": 0.019993842682776458,
+    "n": 608
+   }
+  }
+ },
+ "reversals_by_viability_class": {
+  "within_null_range_both": {
+   "n_regulators": 419,
+   "n_reversals": 2973,
+   "n_edges": 53655,
+   "pooled_reversal_rate": 0.055409561084707855,
+   "median_burden": 0.0
+  },
+  "below_null_on_either": {
+   "n_regulators": 188,
+   "n_reversals": 1380,
+   "n_edges": 29489,
+   "pooled_reversal_rate": 0.046797110787073146,
+   "median_burden": 0.032681134654818866
+  },
+  "not_scored": {
+   "n_regulators": 10,
+   "n_reversals": 26,
+   "n_edges": 345,
+   "pooled_reversal_rate": 0.07536231884057971,
+   "median_burden": 0.07512562814070352
+  }
+ },
+ "positive_controls_continuous_index_Stim48hr": {
+  "CD3E": -0.17546762442246072,
+  "CD3D": -0.2275556161541284,
+  "CD3G": -0.11549461469595972,
+  "CD247": -0.02678877160823287,
+  "ZAP70": -0.36574930525327237,
+  "LCP2": -0.2562601728488778,
+  "LAT": -0.03517755912220966,
+  "VAV1": 0.007918987790711698,
+  "PLCG1": -0.12969941308472344,
+  "CD28": 0.04044913628754902,
+  "IL2RA": 0.025743227177048217,
+  "IL2RB": 0.044139032070112605,
+  "STAT5B": 0.10144902492659325,
+  "MYC": -0.020320721331351505,
+  "CDK6": -0.039827466267458894,
+  "CCND3": -0.06756901156367143,
+  "CCND2": -0.011571202857193291,
+  "MTOR": -0.023108023394506905,
+  "RPTOR": 0.004057913535076035
+ },
+ "null_ntc_guides_continuous_index_Stim48hr": {
+  "q025": -0.05569928923747606,
+  "q975": 0.05120640010065897
+ },
+ "joint_model_rank_ols": {
+  "n_regulators": 607,
+  "_model": "rank(burden) ~ ranks of covariates, standardised; OLS, HC3",
+  "per_sd_rank_coef": {
+   "log10_out_degree": {
+    "coef": 0.32945288434937114,
+    "ci": [
+     0.25528283104992144,
+     0.40362293764882085
+    ],
+    "p": 3.1511245939785744e-18
+   },
+   "act_score_Stim48hr": {
+    "coef": -0.11774889556509123,
+    "ci": [
+     -0.20373699652148644,
+     -0.03176079460869602
+    ],
+    "p": 0.007276853837849777
+   },
+   "recovery": {
+    "coef": -0.10041675476696868,
+    "ci": [
+     -0.18299987402262285,
+     -0.01783363551131452
+    ],
+    "p": 0.017162227399866076
+   },
+   "prolif_Stim48hr": {
+    "coef": -0.09067789799754013,
+    "ci": [
+     -0.17712983344545008,
+     -0.004225962549630188
+    ],
+    "p": 0.03980455833266345
+   },
+   "prolif_Rest": {
+    "coef": -0.021617941024768723,
+    "ci": [
+     -0.10480848009308538,
+     0.06157259804354793
+    ],
+    "p": 0.6105297907282474
+   }
+  },
+  "r2_base": 0.1565126895935366,
+  "r2_full": 0.17781907657525442,
+  "r2_added": 0.02130638698171783,
+  "base_columns": [
+   "log10_out_degree",
+   "act_score_Stim48hr"
+  ],
+  "dropped_constant": []
+ },
+ "joint_model_rank_ols_without_activation_score": {
+  "n_regulators": 607,
+  "_model": "rank(burden) ~ ranks of covariates, standardised; OLS, HC3",
+  "per_sd_rank_coef": {
+   "log10_out_degree": {
+    "coef": 0.3340822426635371,
+    "ci": [
+     0.2603460449674472,
+     0.407818440359627
+    ],
+    "p": 6.676482804993435e-19
+   },
+   "recovery": {
+    "coef": -0.12888125780509987,
+    "ci": [
+     -0.20870828795447566,
+     -0.04905422765572409
+    ],
+    "p": 0.0015541663967191604
+   },
+   "prolif_Stim48hr": {
+    "coef": -0.12020085380005097,
+    "ci": [
+     -0.2023089394943282,
+     -0.03809276810577372
+    ],
+    "p": 0.004114350495340584
+   },
+   "prolif_Rest": {
+    "coef": -0.010409012969503582,
+    "ci": [
+     -0.09336087580623842,
+     0.07254284986723125
+    ],
+    "p": 0.8057276582432876
+   }
+  },
+  "r2_base": 0.1269454597052846,
+  "r2_full": 0.1659871046527659,
+  "r2_added": 0.0390416449474813,
+  "base_columns": [
+   "log10_out_degree"
+  ]
+ },
+ "activation_score_vs_proxies": {
+  "recovery": {
+   "rho": 0.30006005018611104,
+   "p": 4.280953544010717e-14,
+   "n": 607
+  },
+  "prolif_Stim48hr": {
+   "rho": 0.28283008165118945,
+   "p": 1.2540733523267394e-12,
+   "n": 607
+  },
+  "prolif_Rest": {
+   "rho": -0.0025988167402537527,
+   "p": 0.9490529266671018,
+   "n": 607
+  }
+ },
+ "_activation_score_note": "the activation score's 15 marker genes include BUB3, CHAF1B and DHFR; CHAF1B is also a Tirosh S-phase gene. The score partly tracks proliferation, so the two are not independent covariates",
+ "sensitivity_excluding_signature_gene_regulators": {
+  "prolif_Stim48hr": {
+   "rho": -0.16476872884904764,
+   "p": 4.522753790805599e-05,
+   "n": 607
+  },
+  "recovery": {
+   "rho": -0.2115452498938778,
+   "p": 1.468426845552999e-07,
+   "n": 606
+  }
+ }
+}

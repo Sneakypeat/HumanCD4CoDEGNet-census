@@ -1,0 +1,500 @@
+{
+ "_what": "magnitude- and SE-matched recurrence, plus graded replication levels",
+ "_inference": "every interval is a bootstrap over REGULATORS, not edges; Arce's 28-gene library was selected for state-specific effects, so only the within-regulator contrast between arms is estimable",
+ "datasets": {
+  "perturbseq": {
+   "n_edges": 3497,
+   "n_regulators": 11,
+   "reproduced_published": {
+    "or_unmatched": 3.227795814482523,
+    "or_matched_magnitude_only": 3.1328513119510846
+   },
+   "matched_magnitude_and_se": {
+    "n_rev": 234,
+    "n_stable": 234,
+    "rev_rate": 0.47435897435897434,
+    "stable_rate": 0.21367521367521367,
+    "or_mh": 3.340511262704509,
+    "cmh_p_edge_level": 5.232274990233757e-09,
+    "caliper_sd": 0.25,
+    "n_rev_unmatched_dropped": 7,
+    "balance": {
+     "minmag_mwu_p": 0.941964394190675,
+     "se_weak_mwu_p": 0.9196871445721014,
+     "minmag_median_rev": 0.3282965247755961,
+     "minmag_median_stable": 0.3286588273675688,
+     "se_weak_median_rev": 0.1101948111089817,
+     "se_weak_median_stable": 0.11170767555323205
+    },
+    "imbalance_before_matching": {
+     "minmag_median_rev": 0.3252318907815439,
+     "minmag_median_stable": 0.4056088722366731,
+     "se_weak_median_rev": 0.1087457919972478,
+     "se_weak_median_stable": 0.11914484905601011,
+     "minmag_mwu_p": 4.4408838950697076e-10,
+     "se_weak_mwu_p": 0.0004193800512491284
+    },
+    "cluster_boot_ci": [
+     2.278661974881379,
+     5.094529705649295
+    ],
+    "cluster_boot_p_le1": 0.0
+   },
+   "chance_baseline": {
+    "random_sign_baseline": 0.5,
+    "rev_flip_rate": 0.48132780082987553,
+    "rev_flip_binom_p_vs_0.5_edge_level": 0.6064179145503248,
+    "matched_stable_flip_rate": 0.21367521367521367,
+    "rev_flip_cluster_boot_ci": [
+     0.4402700726079566,
+     0.5312554632867132
+    ],
+    "rev_flip_cluster_boot_p_ge_0.5": 0.2128,
+    "mixture_floor": {
+     "_assumption": "q = 1 (a true reversal always flips in Arce); q < 1 raises f",
+     "stable_arm_flip_rate_s": 0.21367521367521367,
+     "reversal_arm_flip_rate_r": 0.47435897435897434,
+     "fraction_genuinely_state_dependent_floor": 0.33152173913043476,
+     "cluster_boot_ci": [
+      0.25992857142857145,
+      0.387597987980141
+     ]
+    }
+   },
+   "replication_levels": {
+    "rep_L1": {
+     "_definition": "directional recurrence: Arce endpoints oppose",
+     "all_edges": {
+      "n_rev": 241,
+      "n_stable": 3256,
+      "rev_rate": 0.48132780082987553,
+      "stable_rate": 0.2195945945945946,
+      "or_mh": 3.227795814482523,
+      "cmh_p_edge_level": 1.679135860335699e-18
+     },
+     "matched": {
+      "n_rev": 234,
+      "n_stable": 234,
+      "rev_rate": 0.47435897435897434,
+      "stable_rate": 0.21367521367521367,
+      "or_mh": 3.340511262704509,
+      "cmh_p_edge_level": 5.232274990233757e-09,
+      "cluster_boot_ci": [
+       2.288973841620716,
+       5.132208343358176
+      ],
+      "cluster_boot_p_le1": 0.0
+     }
+    },
+    "rep_L2": {
+     "_definition": "plus at least one Arce endpoint significant (padj<0.05)",
+     "all_edges": {
+      "n_rev": 241,
+      "n_stable": 3256,
+      "rev_rate": 0.16597510373443983,
+      "stable_rate": 0.03931203931203931,
+      "or_mh": 3.5090802135570236,
+      "cmh_p_edge_level": 2.2008813672967868e-10
+     },
+     "matched": {
+      "n_rev": 234,
+      "n_stable": 234,
+      "rev_rate": 0.16666666666666666,
+      "stable_rate": 0.06837606837606838,
+      "or_mh": 2.9022821720959446,
+      "cmh_p_edge_level": 0.0011637584963054809,
+      "cluster_boot_ci": [
+       1.6942283758556311,
+       5.734899980578753
+      ],
+      "cluster_boot_p_le1": 0.001401541695865452
+     }
+    },
+    "rep_L3": {
+     "_definition": "plus Arce's own interaction contrast significant (q<0.05)",
+     "all_edges": {
+      "n_rev": 241,
+      "n_stable": 3256,
+      "rev_rate": 0.1950207468879668,
+      "stable_rate": 0.030405405405405407,
+      "or_mh": 5.710200945693116,
+      "cmh_p_edge_level": 1.9587590109021628e-20
+     },
+     "matched": {
+      "n_rev": 234,
+      "n_stable": 234,
+      "rev_rate": 0.19658119658119658,
+      "stable_rate": 0.05982905982905983,
+      "or_mh": 4.192302688578317,
+      "cmh_p_edge_level": 1.178656382605006e-05,
+      "cluster_boot_ci": [
+       2.4391928451595053,
+       9.80503144654088
+      ],
+      "cluster_boot_p_le1": 0.0
+     }
+    }
+   },
+   "continuous_concordance": {
+    "all": {
+     "n": 3497,
+     "pearson_r": 0.29291320546668215,
+     "pearson_p_edge_level": 3.8300009726151135e-70,
+     "spearman_rho": 0.2745895533807819,
+     "spearman_p_edge_level": 1.5663418849761053e-61,
+     "sign_agreement_of_delta": 0.5865027166142408,
+     "spearman_cluster_boot_ci": [
+      0.23615621970809836,
+      0.2960447028233285
+     ],
+     "spearman_cluster_boot_p_le0": 0.0
+    },
+    "rev": {
+     "n": 241,
+     "pearson_r": 0.7502019919217218,
+     "pearson_p_edge_level": 7.882038233670288e-45,
+     "spearman_rho": 0.7646951407702068,
+     "spearman_p_edge_level": 1.6385059878548914e-47,
+     "sign_agreement_of_delta": 0.8132780082987552,
+     "spearman_cluster_boot_ci": [
+      0.6012563469959131,
+      0.7962289951668482
+     ],
+     "spearman_cluster_boot_p_le0": 0.0
+    },
+    "stable": {
+     "n": 3256,
+     "pearson_r": 0.21690578472050875,
+     "pearson_p_edge_level": 5.691626666934015e-36,
+     "spearman_rho": 0.2165649868126915,
+     "spearman_p_edge_level": 7.335645469959298e-36,
+     "sign_agreement_of_delta": 0.5697174447174447,
+     "spearman_cluster_boot_ci": [
+      0.1430979574082898,
+      0.25253120916973554
+     ],
+     "spearman_cluster_boot_p_le0": 0.0
+    }
+   },
+   "recurrence_by_our_magnitude": {
+    "minmag>0.0": {
+     "n_rev": 241,
+     "rev_flip_rate": 0.48132780082987553,
+     "matched": {
+      "n_rev": 234,
+      "n_stable": 234,
+      "rev_rate": 0.47435897435897434,
+      "stable_rate": 0.21367521367521367,
+      "or_mh": 3.340511262704509,
+      "cmh_p_edge_level": 5.232274990233757e-09
+     },
+     "matched_L3": {
+      "n_rev": 234,
+      "n_stable": 234,
+      "rev_rate": 0.19658119658119658,
+      "stable_rate": 0.05982905982905983,
+      "or_mh": 4.192302688578317,
+      "cmh_p_edge_level": 1.178656382605006e-05
+     }
+    },
+    "minmag>0.25": {
+     "n_rev": 171,
+     "rev_flip_rate": 0.5029239766081871,
+     "matched": {
+      "n_rev": 169,
+      "n_stable": 169,
+      "rev_rate": 0.4970414201183432,
+      "stable_rate": 0.16568047337278108,
+      "or_mh": 5.021681720637828,
+      "cmh_p_edge_level": 2.337991648818014e-10
+     },
+     "matched_L3": {
+      "n_rev": 169,
+      "n_stable": 169,
+      "rev_rate": 0.23668639053254437,
+      "stable_rate": 0.0650887573964497,
+      "or_mh": 4.8976804682419255,
+      "cmh_p_edge_level": 1.423349520358988e-05
+     }
+    },
+    "minmag>0.5": {
+     "n_rev": 42,
+     "rev_flip_rate": 0.42857142857142855,
+     "matched": {
+      "n_rev": 41,
+      "n_stable": 41,
+      "rev_rate": 0.4146341463414634,
+      "stable_rate": 0.0975609756097561,
+      "or_mh": 6.715517241379311,
+      "cmh_p_edge_level": 0.003294288504727305
+     },
+     "matched_L3": {
+      "n_rev": 41,
+      "n_stable": 41,
+      "rev_rate": 0.2682926829268293,
+      "stable_rate": 0.0,
+      "or_mh": Infinity,
+      "cmh_p_edge_level": 0.0016439116545931196
+     }
+    }
+   },
+   "recurrence_by_donor_reproducibility": {
+    "donor_reproduced": {
+     "n_rev": 1,
+     "flip_rate": 1.0,
+     "L3_rate": 1.0
+    },
+    "not_donor_reproduced": {
+     "n_rev": 240,
+     "flip_rate": 0.4791666666666667,
+     "L3_rate": 0.19166666666666668
+    },
+    "fisher_p_edge_level": 0.48132780082987553
+   },
+   "recurrence_covariates": {
+    "_note": "logistic on reversal edges only; predictors standardised, so each coefficient is the log-odds change per SD",
+    "n": 241,
+    "terms": {
+     "intercept": {
+      "log_odds_per_sd": -0.07540299679382692,
+      "p": 0.5605094600717262
+     },
+     "log_minmag": {
+      "log_odds_per_sd": 0.06993485054304809,
+      "p": 0.688026661834964
+     },
+     "log_basemean": {
+      "log_odds_per_sd": 0.12976351518051768,
+      "p": 0.5345279989449657
+     },
+     "log_arce_se": {
+      "log_odds_per_sd": -0.107834856654898,
+      "p": 0.6698670300335978
+     }
+    }
+   }
+  },
+  "bulk": {
+   "n_edges": 1379,
+   "n_regulators": 2,
+   "reproduced_published": {
+    "or_unmatched": 2.245156211850419,
+    "or_matched_magnitude_only": 2.172302737520129
+   },
+   "matched_magnitude_and_se": {
+    "n_rev": 107,
+    "n_stable": 107,
+    "rev_rate": 0.4205607476635514,
+    "stable_rate": 0.21495327102803738,
+    "or_mh": 2.737209751787736,
+    "cmh_p_edge_level": 0.0018042269855848775,
+    "caliper_sd": 0.25,
+    "n_rev_unmatched_dropped": 1,
+    "balance": {
+     "minmag_mwu_p": 0.8841391505999455,
+     "se_weak_mwu_p": 0.9243612962680632,
+     "minmag_median_rev": 0.2816342935952973,
+     "minmag_median_stable": 0.2795769982209135,
+     "se_weak_median_rev": 0.0930046044291041,
+     "se_weak_median_stable": 0.0927925206996806
+    },
+    "imbalance_before_matching": {
+     "minmag_median_rev": 0.2808274484202147,
+     "minmag_median_stable": 0.4450560913763304,
+     "se_weak_median_rev": 0.09140973179492645,
+     "se_weak_median_stable": 0.1290027026220976,
+     "minmag_mwu_p": 7.458352235348699e-16,
+     "se_weak_mwu_p": 4.229425684672632e-10
+    }
+   },
+   "chance_baseline": {
+    "random_sign_baseline": 0.5,
+    "rev_flip_rate": 0.4166666666666667,
+    "rev_flip_binom_p_vs_0.5_edge_level": 0.10143273504110482,
+    "matched_stable_flip_rate": 0.21495327102803738,
+    "mixture_floor": {
+     "_assumption": "q = 1 (a true reversal always flips in Arce); q < 1 raises f",
+     "stable_arm_flip_rate_s": 0.21495327102803738,
+     "reversal_arm_flip_rate_r": 0.4205607476635514,
+     "fraction_genuinely_state_dependent_floor": 0.2619047619047619
+    }
+   },
+   "replication_levels": {
+    "rep_L1": {
+     "_definition": "directional recurrence: Arce endpoints oppose",
+     "all_edges": {
+      "n_rev": 108,
+      "n_stable": 1271,
+      "rev_rate": 0.4166666666666667,
+      "stable_rate": 0.21951219512195122,
+      "or_mh": 2.245156211850419,
+      "cmh_p_edge_level": 0.0001424192221570339
+     },
+     "matched": {
+      "n_rev": 107,
+      "n_stable": 107,
+      "rev_rate": 0.4205607476635514,
+      "stable_rate": 0.21495327102803738,
+      "or_mh": 2.737209751787736,
+      "cmh_p_edge_level": 0.0018042269855848775
+     }
+    },
+    "rep_L2": {
+     "_definition": "plus at least one Arce endpoint significant (padj<0.05)",
+     "all_edges": {
+      "n_rev": 108,
+      "n_stable": 1271,
+      "rev_rate": 0.08333333333333333,
+      "stable_rate": 0.041699449252557044,
+      "or_mh": 3.163812966829765,
+      "cmh_p_edge_level": 0.004734031918489441
+     },
+     "matched": {
+      "n_rev": 107,
+      "n_stable": 107,
+      "rev_rate": 0.08411214953271028,
+      "stable_rate": 0.018691588785046728,
+      "or_mh": 5.136363636363637,
+      "cmh_p_edge_level": 0.059361678256380924
+     }
+    },
+    "rep_L3": {
+     "_definition": "plus Arce's own interaction contrast significant (q<0.05)",
+     "all_edges": {
+      "n_rev": 108,
+      "n_stable": 1271,
+      "rev_rate": 0.06481481481481481,
+      "stable_rate": 0.03776553894571204,
+      "or_mh": 2.599601737474972,
+      "cmh_p_edge_level": 0.045578989989092426
+     },
+     "matched": {
+      "n_rev": 107,
+      "n_stable": 107,
+      "rev_rate": 0.06542056074766354,
+      "stable_rate": 0.009345794392523364,
+      "or_mh": 7.782608695652175,
+      "cmh_p_edge_level": 0.06958261788924082
+     }
+    }
+   },
+   "continuous_concordance": {
+    "all": {
+     "n": 1379,
+     "pearson_r": 0.22332529878381574,
+     "pearson_p_edge_level": 4.7857412295784897e-17,
+     "spearman_rho": 0.24579574960436515,
+     "spearman_p_edge_level": 2.0107826093338508e-20,
+     "sign_agreement_of_delta": 0.5895576504713561
+    },
+    "rev": {
+     "n": 108,
+     "pearson_r": 0.5949244173379017,
+     "pearson_p_edge_level": 1.1255879419348334e-11,
+     "spearman_rho": 0.6263492335686454,
+     "spearman_p_edge_level": 4.1729749510630213e-13,
+     "sign_agreement_of_delta": 0.7870370370370371
+    },
+    "stable": {
+     "n": 1271,
+     "pearson_r": 0.1727920007806527,
+     "pearson_p_edge_level": 5.61557934006579e-10,
+     "spearman_rho": 0.20102831925988252,
+     "spearman_p_edge_level": 4.696784850037551e-13,
+     "sign_agreement_of_delta": 0.5727773406766326
+    }
+   },
+   "recurrence_by_our_magnitude": {
+    "minmag>0.0": {
+     "n_rev": 108,
+     "rev_flip_rate": 0.4166666666666667,
+     "matched": {
+      "n_rev": 107,
+      "n_stable": 107,
+      "rev_rate": 0.4205607476635514,
+      "stable_rate": 0.21495327102803738,
+      "or_mh": 2.737209751787736,
+      "cmh_p_edge_level": 0.0018042269855848775
+     },
+     "matched_L3": {
+      "n_rev": 107,
+      "n_stable": 107,
+      "rev_rate": 0.06542056074766354,
+      "stable_rate": 0.009345794392523364,
+      "or_mh": 7.782608695652175,
+      "cmh_p_edge_level": 0.06958261788924082
+     }
+    },
+    "minmag>0.25": {
+     "n_rev": 62,
+     "rev_flip_rate": 0.3870967741935484,
+     "matched": {
+      "n_rev": 62,
+      "n_stable": 62,
+      "rev_rate": 0.3870967741935484,
+      "stable_rate": 0.08064516129032258,
+      "or_mh": 8.125,
+      "cmh_p_edge_level": 0.00011578055049102186
+     },
+     "matched_L3": {
+      "n_rev": 62,
+      "n_stable": 62,
+      "rev_rate": 0.11290322580645161,
+      "stable_rate": 0.0,
+      "or_mh": Infinity,
+      "cmh_p_edge_level": 0.019874692953523187
+     }
+    },
+    "minmag>0.5": {
+     "n_rev": 11,
+     "rev_flip_rate": 0.5454545454545454,
+     "matched": {
+      "n_rev": 11,
+      "n_stable": 11,
+      "rev_rate": 0.5454545454545454,
+      "stable_rate": 0.09090909090909091,
+      "or_mh": 16.0,
+      "cmh_p_edge_level": 0.07363827012030295
+     },
+     "matched_L3": {
+      "n_rev": 11,
+      "n_stable": 11,
+      "rev_rate": 0.2727272727272727,
+      "stable_rate": 0.0,
+      "or_mh": Infinity,
+      "cmh_p_edge_level": 0.23750388184082505
+     }
+    }
+   },
+   "recurrence_by_donor_reproducibility": {
+    "not_donor_reproduced": {
+     "n_rev": 108,
+     "flip_rate": 0.4166666666666667,
+     "L3_rate": 0.06481481481481481
+    }
+   },
+   "recurrence_covariates": {
+    "_note": "logistic on reversal edges only; predictors standardised, so each coefficient is the log-odds change per SD",
+    "n": 108,
+    "terms": {
+     "intercept": {
+      "log_odds_per_sd": -0.34097467408191934,
+      "p": 0.08309533720494365
+     },
+     "log_minmag": {
+      "log_odds_per_sd": -0.16993917545662857,
+      "p": 0.47035454800591026
+     },
+     "log_basemean": {
+      "log_odds_per_sd": -0.22681771420174346,
+      "p": 0.7237148288519318
+     },
+     "log_arce_se": {
+      "log_odds_per_sd": 0.05975935308643237,
+      "p": 0.9283877389627728
+     }
+    }
+   }
+  }
+ }
+}

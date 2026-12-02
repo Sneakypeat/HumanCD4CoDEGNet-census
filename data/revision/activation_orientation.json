@@ -1,0 +1,101 @@
+{
+ "_what": "orientation-induction alignment within strata of regulator activation score",
+ "_prediction_if_blunting": "alignment strongest for score < 0, absent near 0, reversed for score > 0",
+ "n_reversals_analysed": 4379,
+ "n_reversals_dropped": 0,
+ "neutral_band": 0.05,
+ "overall": {
+  "alignment": 0.6499200730760447,
+  "n": 4379,
+  "n_regulators": 324,
+  "boot_ci": [
+   0.597521660550059,
+   0.6958405287099819
+  ]
+ },
+ "strata": {
+  "blunting (score < -0.05)": {
+   "alignment": 0.6928838951310862,
+   "n_reversals": 2403,
+   "n_regulators": 207,
+   "score_range": [
+    -0.58053244030235,
+    -0.0501523243742381
+   ],
+   "boot_ci": [
+    0.6358918032427929,
+    0.7406299696167747
+   ]
+  },
+  "neutral (|score| < 0.05)": {
+   "alignment": 0.6832579185520362,
+   "n_reversals": 1105,
+   "n_regulators": 75,
+   "score_range": [
+    -0.0477352350611135,
+    0.0489234821197234
+   ],
+   "boot_ci": [
+    0.574165547332473,
+    0.7328888049289134
+   ]
+  },
+  "accelerating (score > 0.05)": {
+   "alignment": 0.4890929965556831,
+   "n_reversals": 871,
+   "n_regulators": 42,
+   "score_range": [
+    0.0500136421585439,
+    0.2834851898879389
+   ],
+   "boot_ci": [
+    0.39169563058589874,
+    0.5979665071770333
+   ]
+  }
+ },
+ "neutral_band_sensitivity": {
+  "0.02": {
+   "alignment": 0.7287822878228782,
+   "n_reversals": 542,
+   "n_regulators": 32,
+   "boot_ci": [
+    0.49424030172413796,
+    0.7616446076809388
+   ]
+  },
+  "0.03": {
+   "alignment": 0.7197278911564626,
+   "n_reversals": 735,
+   "n_regulators": 48,
+   "boot_ci": [
+    0.5732881986561814,
+    0.7590105279698303
+   ]
+  },
+  "0.05": {
+   "alignment": 0.6832579185520362,
+   "n_reversals": 1105,
+   "n_regulators": 75,
+   "boot_ci": [
+    0.5767936929442293,
+    0.7345487755352317
+   ]
+  },
+  "0.08": {
+   "alignment": 0.684863523573201,
+   "n_reversals": 1612,
+   "n_regulators": 109,
+   "boot_ci": [
+    0.6111070019723867,
+    0.7308432042302933
+   ]
+  }
+ },
+ "dose_response_per_regulator": {
+  "_prediction_if_blunting": "negative rho: more blunting (lower score), more alignment",
+  "n_regulators_with_ge5_reversals": 139,
+  "spearman_rho": -0.25765073275207073,
+  "p": 0.0021979220902571726
+ }
+}

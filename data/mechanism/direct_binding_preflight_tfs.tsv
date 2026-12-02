@@ -1,0 +1,13 @@
+regulator	antigen	n_rev	n_stable	chip_atlas_table	experiments_total	primary_t	jurkat	t_all_line	other	t_cell_labels
+ARNT	ARNT	177	745	True	88	0	0	0	88	
+AHR	AHR	165	562	True	74	0	0	0	74	
+STAT5B	STAT5B	42	228	True	24	12	1	2	9	CD8+_T_cells; DND-41; Jurkat; Loucy; T_cells
+STAT3	STAT3	38	219	True	162	16	0	0	146	Th17_Cells; Th2_Cells
+CBFB	CBFB	34	178	True	18	0	0	0	18	
+CBFB	RUNX1	34	178	True	195	3	8	3	181	CCRF-CEM; CD4+_T_cells; CUTLL1; Jurkat; Jurkat_(Clone_E6-1); Treg
+CBFB	RUNX3	34	178	True	19	0	0	0	19	
+GATA3	GATA3	13	286	True	209	3	10	3	193	CCRF-CEM; CD4+_T_cells; Jurkat; Jurkat_(Clone_E6-1); MOLT-4; Th1_Cells; Th2_Cells
+BATF	BATF	12	69	True	27	16	0	0	11	CD4+_T_cells; T_cells
+THAP11	THAP11	12	209	True	15	0	0	0	15	
+FOXO1	FOXO1	10	217	True	29	0	0	0	29	
+MYB	MYB	10	413	True	42	0	7	3	32	DND-41; Jurkat; T-ALL

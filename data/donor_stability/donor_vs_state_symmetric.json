@@ -1,0 +1,136 @@
+{
+ "_what": "donor shift versus state shift, symmetric; from hpc_614490",
+ "R_min": 0.2,
+ "Rest_vs_Stim48hr": {
+  "raw_medians_all_tested": {
+   "n": 930,
+   "R_donor_mean_of_states": 0.2081026761579892,
+   "R_same": 0.19549915899760956,
+   "R_cross": 0.1209996608952228
+  },
+  "rho_state": {
+   "n": 327,
+   "median": 0.636184614110974
+  },
+  "rho_donor": {
+   "n": 438,
+   "median": 0.722157472126524
+  },
+  "paired": {
+   "n": 256,
+   "median_rho_state": 0.6616671037057857,
+   "median_rho_donor": 0.8055751367625577,
+   "median_rho_state_minus_rho_donor": -0.1166672200364603,
+   "share_state_moves_more": 0.80859375,
+   "wilcoxon_p": 2.552157066931447e-27
+  }
+ },
+ "Rest_vs_Stim8hr": {
+  "raw_medians_all_tested": {
+   "n": 1113,
+   "R_donor_mean_of_states": 0.190376581312289,
+   "R_same": 0.2215295481545635,
+   "R_cross": 0.1167960710415846
+  },
+  "rho_state": {
+   "n": 377,
+   "median": 0.6826641778069668
+  },
+  "rho_donor": {
+   "n": 683,
+   "median": 0.6262609113004098
+  },
+  "paired": {
+   "n": 340,
+   "median_rho_state": 0.6977082570104789,
+   "median_rho_donor": 0.7653130327227766,
+   "median_rho_state_minus_rho_donor": -0.0714542038229743,
+   "share_state_moves_more": 0.6882352941176471,
+   "wilcoxon_p": 7.432405659592904e-19
+  }
+ },
+ "Stim8hr_vs_Stim48hr": {
+  "raw_medians_all_tested": {
+   "n": 1074,
+   "R_donor_mean_of_states": 0.20577927541788243,
+   "R_same": 0.20923590475944998,
+   "R_cross": 0.10785169400627714
+  },
+  "rho_state": {
+   "n": 419,
+   "median": 0.62732454397055
+  },
+  "rho_donor": {
+   "n": 584,
+   "median": 0.6487518748560755
+  },
+  "paired": {
+   "n": 323,
+   "median_rho_state": 0.6617394592895464,
+   "median_rho_donor": 0.7681876252501981,
+   "median_rho_state_minus_rho_donor": -0.09605237023861335,
+   "share_state_moves_more": 0.7739938080495357,
+   "wilcoxon_p": 2.0107540724628662e-27
+  }
+ },
+ "spearman_sensitivity": {
+  "Rest_vs_Stim48hr": {
+   "n": 189,
+   "median_rho_state": 0.676389873730343,
+   "median_rho_donor": 0.8013795738679785,
+   "share_state_moves_more": 0.7936507936507936,
+   "wilcoxon_p": 1.8904012099008535e-20
+  },
+  "Rest_vs_Stim8hr": {
+   "n": 254,
+   "median_rho_state": 0.6909397942257687,
+   "median_rho_donor": 0.750673646668566,
+   "share_state_moves_more": 0.6811023622047244,
+   "wilcoxon_p": 1.4387308113792653e-13
+  },
+  "Stim8hr_vs_Stim48hr": {
+   "n": 234,
+   "median_rho_state": 0.6443869674861298,
+   "median_rho_donor": 0.762809004658805,
+   "share_state_moves_more": 0.8205128205128205,
+   "wilcoxon_p": 7.647401608024045e-26
+  }
+ },
+ "hit_replication_all_state_pairs": {
+  "non_hit|zbin0": {
+   "n": 252478931,
+   "replicated": 0.06142198059290738,
+   "specificity_replicated": 0.04959247074758884
+  },
+  "shared|zbin0": {
+   "n": 1688380,
+   "replicated": 0.4492851135407906,
+   "specificity_replicated": 0.13947926414669684
+  },
+  "shared|zbin1": {
+   "n": 323515,
+   "replicated": 0.7487720816654561,
+   "specificity_replicated": 0.14811677974746149
+  },
+  "shared|zbin2": {
+   "n": 54905,
+   "replicated": 0.9186412895000455,
+   "specificity_replicated": 0.14182679173117202
+  },
+  "specific|zbin0": {
+   "n": 6934808,
+   "replicated": 0.27082956009741005,
+   "specificity_replicated": 0.19553634361614625
+  },
+  "specific|zbin1": {
+   "n": 341272,
+   "replicated": 0.569633606038585,
+   "specificity_replicated": 0.37260601514334607
+  },
+  "specific|zbin2": {
+   "n": 26906,
+   "replicated": 0.8246116107931316,
+   "specificity_replicated": 0.5363487697911247
+  }
+ }
+}

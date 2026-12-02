@@ -1,0 +1,236 @@
+{
+ "_what": "B1(i) donor-pair holdout attrition: every discovery-pair edge, not only testable ones",
+ "input_file": "GWCD4i.DE_stats.by_donors.h5mu",
+ "padj": 0.1,
+ "folds": 6,
+ "seed": 20261124,
+ "guard": "testable subset equals results_data/holdout/holdout_donors_edges.csv.gz row for row",
+ "random_sign_expectation_both_match": 0.25,
+ "instance_level": {
+  "reversals": {
+   "discovery_instances": 9177,
+   "regulators": 340,
+   "measured_both_endpoints_heldout": 9177,
+   "significant_at_least_one_endpoint_heldout": 2857,
+   "frac_significant_at_least_one_of_discovery": 0.3113,
+   "significant_both_endpoints_heldout_testable": 452,
+   "frac_testable_of_discovery": 0.0493,
+   "testable_regulators": 26,
+   "both_signs_match_among_testable": 0.9071,
+   "both_signs_match_among_testable_ci": [
+    0.8133,
+    0.9345
+   ],
+   "both_signs_match_among_measured_unconditional": 0.5418,
+   "both_signs_match_among_measured_ci": [
+    0.4706,
+    0.6034
+   ],
+   "both_signs_match_among_significant_one_or_more": 0.7095,
+   "frac_testable_ci": [
+    0.018,
+    0.0838
+   ],
+   "frac_significant_at_least_one_ci": [
+    0.2139,
+    0.4013
+   ]
+  },
+  "matched_stable": {
+   "discovery_instances": 7995,
+   "regulators": 299,
+   "measured_both_endpoints_heldout": 7995,
+   "significant_at_least_one_endpoint_heldout": 3520,
+   "frac_significant_at_least_one_of_discovery": 0.4403,
+   "significant_both_endpoints_heldout_testable": 1443,
+   "frac_testable_of_discovery": 0.1805,
+   "testable_regulators": 88,
+   "both_signs_match_among_testable": 0.9986,
+   "both_signs_match_among_testable_ci": [
+    0.9963,
+    1.0
+   ],
+   "both_signs_match_among_measured_unconditional": 0.7468,
+   "both_signs_match_among_measured_ci": [
+    0.6794,
+    0.7981
+   ],
+   "both_signs_match_among_significant_one_or_more": 0.9347,
+   "frac_testable_ci": [
+    0.1083,
+    0.2522
+   ],
+   "frac_significant_at_least_one_ci": [
+    0.3291,
+    0.536
+   ]
+  },
+  "reversals_with_a_match": {
+   "discovery_instances": 7995,
+   "regulators": 299,
+   "measured_both_endpoints_heldout": 7995,
+   "significant_at_least_one_endpoint_heldout": 2665,
+   "frac_significant_at_least_one_of_discovery": 0.3333,
+   "significant_both_endpoints_heldout_testable": 446,
+   "frac_testable_of_discovery": 0.0558,
+   "testable_regulators": 24,
+   "both_signs_match_among_testable": 0.9126,
+   "both_signs_match_among_testable_ci": [
+    0.8324,
+    0.9373
+   ],
+   "both_signs_match_among_measured_unconditional": 0.5585,
+   "both_signs_match_among_measured_ci": [
+    0.4842,
+    0.619
+   ],
+   "both_signs_match_among_significant_one_or_more": 0.7253,
+   "frac_testable_ci": [
+    0.0201,
+    0.0931
+   ],
+   "frac_significant_at_least_one_ci": [
+    0.2293,
+    0.4238
+   ]
+  },
+  "all_stable_unmatched": {
+   "discovery_instances": 220785,
+   "regulators": 594,
+   "measured_both_endpoints_heldout": 220785,
+   "significant_at_least_one_endpoint_heldout": 133140,
+   "frac_significant_at_least_one_of_discovery": 0.603,
+   "significant_both_endpoints_heldout_testable": 72316,
+   "frac_testable_of_discovery": 0.3275,
+   "testable_regulators": 368,
+   "both_signs_match_among_testable": 0.9994,
+   "both_signs_match_among_testable_ci": [
+    0.9991,
+    0.9996
+   ],
+   "both_signs_match_among_measured_unconditional": 0.8319,
+   "both_signs_match_among_measured_ci": [
+    0.7828,
+    0.8668
+   ],
+   "both_signs_match_among_significant_one_or_more": 0.9629,
+   "frac_testable_ci": [
+    0.2329,
+    0.4065
+   ],
+   "frac_significant_at_least_one_ci": [
+    0.4958,
+    0.6815
+   ]
+  }
+ },
+ "matching": {
+  "axes": [
+   "log weaker-endpoint |log2FC| (discovery pair)",
+   "log its lfcSE"
+  ],
+  "caliper_sd_per_axis": 0.25,
+  "within": "fold x regulator, 1:1 without replacement",
+  "n_rev_discovery": 9177,
+  "n_rev_matched": 7995,
+  "balance_median_minmag_rev_vs_stable": [
+   0.3231121633015817,
+   0.3255024224217721
+  ],
+  "balance_median_se_rev_vs_stable": [
+   0.1147143197129277,
+   0.1148626217429355
+  ]
+ },
+ "unique_edge_level_reversals": {
+  "discovery_pair_reversal_edges": 7172,
+  "regulators": 340,
+  "measured_in_heldout": 7172,
+  "significant_at_least_one_endpoint": 1928,
+  "testable_significant_both": 166,
+  "testable_regulators": 26,
+  "reproduce_both_signs_among_testable": 127,
+  "both_signs_match_unconditional_among_measured": 3465,
+  "frac_unconditional": 0.4831,
+  "frac_unconditional_ci": [
+   0.4246,
+   0.542
+  ]
+ },
+ "census_link": {
+  "census_reversals": 4379,
+  "census_regulators_in_holdout_universe": 4379,
+  "discovery_pair_reversal_in_at_least_one_fold": 1731,
+  "significant_at_least_one_endpoint_heldout": 797,
+  "testable": 97,
+  "reproduce_among_testable": 89,
+  "holdout_unique_reversals_that_are_census_reversals": 1731,
+  "holdout_testable_unique_that_are_census_reversals": 97
+ },
+ "census_reversal_subset_instance_level": {
+  "_caution": "NOT an independent test: census membership was called on all four donors, including the held-out pair, so selecting census reversals uses held-out data",
+  "reversals": {
+   "discovery_instances": 2512,
+   "regulators": 159,
+   "measured_both_endpoints_heldout": 2512,
+   "significant_at_least_one_endpoint_heldout": 1321,
+   "frac_significant_at_least_one_of_discovery": 0.5259,
+   "significant_both_endpoints_heldout_testable": 289,
+   "frac_testable_of_discovery": 0.115,
+   "testable_regulators": 18,
+   "both_signs_match_among_testable": 0.9654,
+   "both_signs_match_among_testable_ci": [
+    0.9435,
+    0.9904
+   ],
+   "both_signs_match_among_measured_unconditional": 0.84,
+   "both_signs_match_among_measured_ci": [
+    0.8048,
+    0.87
+   ],
+   "both_signs_match_among_significant_one_or_more": 0.8834,
+   "frac_testable_ci": [
+    0.0473,
+    0.177
+   ],
+   "frac_significant_at_least_one_ci": [
+    0.3885,
+    0.6371
+   ]
+  },
+  "matched_stable": {
+   "discovery_instances": 2512,
+   "regulators": 159,
+   "measured_both_endpoints_heldout": 2512,
+   "significant_at_least_one_endpoint_heldout": 1358,
+   "frac_significant_at_least_one_of_discovery": 0.5406,
+   "significant_both_endpoints_heldout_testable": 612,
+   "frac_testable_of_discovery": 0.2436,
+   "testable_regulators": 54,
+   "both_signs_match_among_testable": 1.0,
+   "both_signs_match_among_testable_ci": [
+    1.0,
+    1.0
+   ],
+   "both_signs_match_among_measured_unconditional": 0.8244,
+   "both_signs_match_among_measured_ci": [
+    0.7741,
+    0.8616
+   ],
+   "both_signs_match_among_significant_one_or_more": 0.9536,
+   "frac_testable_ci": [
+    0.1605,
+    0.3234
+   ],
+   "frac_significant_at_least_one_ci": [
+    0.442,
+    0.6247
+   ]
+  }
+ },
+ "two_class_reading": {
+  "assumptions": "genuine reversals re-occur at the matched-stable rate; mislabelled ones at x in [0, 0.25]",
+  "genuine_fraction_if_x_0.25": 0.621,
+  "genuine_fraction_if_x_0": 0.7479
+ }
+}

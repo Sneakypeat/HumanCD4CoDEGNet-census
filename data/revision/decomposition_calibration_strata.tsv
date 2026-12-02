@@ -1,0 +1,15 @@
+control	abs_total_bin	rev_n	rev_agree	ctrl_n	ctrl_agree
+technical_CAL	[0.0, 0.1)	42	0.3095	3354	0.3822
+technical_CAL	[0.1, 0.2)	242	0.7066	1118	0.7594
+technical_CAL	[0.2, 0.3)	322	0.913	375	0.7333
+technical_CAL	[0.3, 0.5)	470	0.9447	249	0.7711
+technical_CAL	[0.5, 0.75)	324	0.9599	83	0.6867
+technical_CAL	[0.75, 1.0)	176	0.9091	29	0.6897
+technical_CAL	[1.0, inf)	321	0.9377	46	0.587
+regulator_matched_stable	[0.0, 0.1)	42	0.3095	1875	0.1344
+regulator_matched_stable	[0.1, 0.2)	242	0.7066	830	0.4205
+regulator_matched_stable	[0.2, 0.3)	322	0.913	435	0.5747
+regulator_matched_stable	[0.3, 0.5)	470	0.9447	416	0.625
+regulator_matched_stable	[0.5, 0.75)	324	0.9599	163	0.6135
+regulator_matched_stable	[0.75, 1.0)	176	0.9091	82	0.6707
+regulator_matched_stable	[1.0, inf)	321	0.9377	104	0.5769

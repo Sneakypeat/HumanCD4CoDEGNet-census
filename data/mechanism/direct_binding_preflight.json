@@ -1,0 +1,26 @@
+{
+ "_what": "mechanism step 4 preflight: direct-binding feasibility; no binding outcome computed",
+ "tf_universe": "Lambert 2018 DatabaseExtract v1.01, Is TF? == Yes (1,639)",
+ "lambert_sha256": "5438940ddef71b6fb8017af609e7599338159f47e2e03ca0439dc0711a8d4cc9",
+ "census_regulators": 617,
+ "census_tf_regulators": 78,
+ "tf_regulators_with_any_reversal": 32,
+ "eligibility": {
+  "min_rev": 10,
+  "min_stable": 30,
+  "partners": {
+   "CBFB": [
+    "CBFB",
+    "RUNX1",
+    "RUNX3"
+   ]
+  }
+ },
+ "eligible_regulators": 10,
+ "eligible_reversal_edges": 513,
+ "eligible_stable_edges": 3126,
+ "with_primary_t_chip": 5,
+ "with_any_t_lineage_chip": 6,
+ "with_any_chip_table": 10,
+ "chip_atlas_url_pattern": "https://chip-atlas.dbcls.jp/data/hg38/target/{}.5.tsv"
+}

@@ -1,0 +1,1120 @@
+regulator	target	target_ensg	is_self	baseMean_Rest	kind	direction	rev	bound_primary_1kb	bound_tier2_1kb	bound_primary_ge2_1kb	bound_primary_5kb	bound_tier2_5kb	bound_primary_ge2_5kb	bound_primary_10kb	bound_tier2_10kb	bound_primary_ge2_10kb
+BATF	CD74	ENSG00000019582	False	1364.8368109871478	stable		False	True	True	True	True	True	True	True	True	True
+BATF	FHL1	ENSG00000022267	False	1.7881241539371588	stable		False	False	False	False	False	False	False	False	False	False
+BATF	TYMP	ENSG00000025708	False	70.87696011408052	stable		False	True	True	False	True	True	True	True	True	True
+BATF	TNFRSF1B	ENSG00000028137	False	139.20829360217607	stable		False	False	False	False	True	True	True	True	True	True
+BATF	STAP1	ENSG00000035720	False	22.013487048188125	stable		False	True	True	False	True	True	False	True	True	False
+BATF	SYNE2	ENSG00000054654	False	387.94666649552806	stable		False	False	False	False	True	True	True	True	True	True
+BATF	LZTS1	ENSG00000061337	False	7.016412846390619	stable		False	False	False	False	True	True	True	True	True	True
+BATF	CNN2	ENSG00000064666	False	432.4264757788171	rev	gained_on_activation	True	False	False	False	True	True	True	True	True	True
+BATF	DGKA	ENSG00000065357	False	230.23175046255813	stable		False	True	True	True	True	True	True	True	True	True
+BATF	PLPP1	ENSG00000067113	False	24.53932685281174	stable		False	True	True	True	True	True	True	True	True	True
+BATF	NUCB2	ENSG00000070081	False	37.00049075380867	stable		False	True	True	True	True	True	True	True	True	True
+BATF	TRIB2	ENSG00000071575	False	119.14606330273313	stable		False	True	True	True	True	True	True	True	True	True
+BATF	P2RX5	ENSG00000083454	False	12.660231071466182	stable		False	False	False	False	True	True	True	True	True	True
+BATF	DPYSL2	ENSG00000092964	False	83.61290159515731	stable		False	False	False	False	True	True	True	True	True	True
+BATF	IZUMO4	ENSG00000099840	False	3.5599906395915983	stable		False	True	True	True	True	True	True	True	True	True
+BATF	TMED8	ENSG00000100580	False	25.858221715661536	stable		False	True	True	True	True	True	True	True	True	True
+BATF	COTL1	ENSG00000103187	False	288.29503676496824	rev	gained_on_activation	True	False	False	False	False	False	False	True	True	True
+BATF	HOMER2	ENSG00000103942	False	11.183312952288343	stable		False	False	False	False	True	True	True	True	True	True
+BATF	RIPK2	ENSG00000104312	False	4.6999711309636565	stable		False	False	False	False	False	False	False	True	True	True
+BATF	OAZ1	ENSG00000104904	False	1151.0018644315185	stable		False	True	True	True	True	True	True	True	True	True
+BATF	AHR	ENSG00000106546	False	68.32405927369642	rev	lost_on_activation	True	True	True	True	True	True	True	True	True	True
+BATF	NPDC1	ENSG00000107281	False	131.72251674032495	stable		False	False	False	False	False	False	False	False	False	False
+BATF	NHERF1	ENSG00000109062	False	303.1078241086773	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+BATF	UNC119	ENSG00000109103	False	26.179130481533875	stable		False	False	False	False	True	True	True	True	True	True
+BATF	KLHL5	ENSG00000109790	False	75.24397246764173	stable		False	True	True	True	True	True	True	True	True	True
+BATF	ASIC1	ENSG00000110881	False	1.311045804927238	stable		False	False	False	False	False	False	False	False	False	False
+BATF	ARHGDIB	ENSG00000111348	False	1506.4776177965014	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+BATF	KAT2B	ENSG00000114166	False	205.58287194187483	stable		False	True	True	True	True	True	True	True	True	True
+BATF	IL18R1	ENSG00000115604	False	36.18064320208338	stable		False	False	False	False	False	False	False	False	False	False
+BATF	LRRFIP1	ENSG00000124831	False	166.38395583949105	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+BATF	PLEKHG3	ENSG00000126822	False	84.6795607429991	stable		False	False	False	False	False	False	False	False	False	False
+BATF	RAB11FIP4	ENSG00000131242	False	29.04376943378644	stable		False	True	True	True	True	True	True	True	True	True
+BATF	BTG1	ENSG00000133639	False	211.7245701762355	stable		False	True	True	True	True	True	True	True	True	True
+BATF	RRAS2	ENSG00000133818	False	124.14858530223329	stable		False	False	False	False	True	True	True	True	True	True
+BATF	EDEM1	ENSG00000134109	False	200.8706337373233	rev	lost_on_activation	True	True	True	True	True	True	True	True	True	True
+BATF	TRAFD1	ENSG00000135148	False	52.79943594681329	stable		False	True	True	True	True	True	True	True	True	True
+BATF	MICAL1	ENSG00000135596	False	43.919283582613424	stable		False	True	True	True	True	True	True	True	True	True
+BATF	GLUL	ENSG00000135821	False	267.72406289039566	stable		False	False	False	False	False	False	False	False	False	False
+BATF	LCP1	ENSG00000136167	False	682.6970748708826	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+BATF	LRRC32	ENSG00000137507	False	0.8541529164524057	stable		False	False	False	False	True	True	True	True	True	True
+BATF	CMTM3	ENSG00000140931	False	169.92734510041976	stable		False	True	True	True	True	True	True	True	True	True
+BATF	TNIP1	ENSG00000145901	False	135.80436020206113	stable		False	True	True	True	True	True	True	True	True	True
+BATF	RGS10	ENSG00000148908	False	87.99669125886552	stable		False	True	True	False	True	True	True	True	True	True
+BATF	PTPN14	ENSG00000152104	False	0.7833379916298716	stable		False	False	False	False	False	False	False	False	False	False
+BATF	PDE3B	ENSG00000152270	False	95.04803297789478	stable		False	False	False	False	True	True	True	True	True	True
+BATF	NMT2	ENSG00000152465	False	44.61348403035734	stable		False	False	False	False	True	True	True	True	True	True
+BATF	PRKCA	ENSG00000154229	False	64.90925597320094	stable		False	False	False	False	True	True	True	True	True	True
+BATF	CDC42SE2	ENSG00000158985	False	317.898956772161	stable		False	True	True	False	True	True	True	True	True	True
+BATF	RUNX1	ENSG00000159216	False	32.41466174836236	stable		False	True	True	True	True	True	True	True	True	True
+BATF	BTG2	ENSG00000159388	False	87.6781543913751	rev	lost_on_activation	True	True	True	True	True	True	True	True	True	True
+BATF	PTGIR	ENSG00000160013	False	8.632622463839176	stable		False	False	False	False	False	False	False	True	True	False
+BATF	PDE9A	ENSG00000160191	False	2.122672963231329	stable		False	False	False	False	False	False	False	False	False	False
+BATF	LRP5	ENSG00000162337	False	44.92904476787469	stable		False	False	False	False	False	False	False	False	False	False
+BATF	CCDC141	ENSG00000163492	False	7.381755948877187	stable		False	False	False	False	False	False	False	False	False	False
+BATF	CDCP1	ENSG00000163814	False	2.55837593400425	stable		False	False	False	False	False	False	False	False	False	False
+BATF	FABP5	ENSG00000164687	False	44.8754715713213	stable		False	True	True	True	True	True	True	True	True	True
+BATF	ABTB2	ENSG00000166016	False	0.923851567693175	stable		False	False	False	False	False	False	False	False	False	False
+BATF	PRKCB	ENSG00000166501	False	143.5773037317968	stable		False	True	True	True	True	True	True	True	True	True
+BATF	SNX20	ENSG00000167208	False	99.7844854109514	stable		False	False	False	False	True	True	True	True	True	True
+BATF	GNG8	ENSG00000167414	False	4.323963312251886	stable		False	False	False	False	True	True	True	True	True	True
+BATF	SPINT2	ENSG00000167642	False	2.2185858359705515	stable		False	True	True	False	True	True	False	True	True	False
+BATF	DDIT4	ENSG00000168209	False	25.11745528644418	rev	lost_on_activation	True	True	True	True	True	True	True	True	True	True
+BATF	FILIP1L	ENSG00000168386	False	2.370023280857803	stable		False	False	False	False	True	True	True	True	True	True
+BATF	SERPINB9	ENSG00000170542	False	87.45872621571297	stable		False	False	False	False	True	True	True	True	True	True
+BATF	MLLT3	ENSG00000171843	False	115.49624457886968	stable		False	False	False	False	True	True	True	True	True	True
+BATF	IL16	ENSG00000172349	False	154.3252625915335	stable		False	True	True	True	True	True	True	True	True	True
+BATF	CYSLTR1	ENSG00000173198	False	22.445456506847307	stable		False	False	False	False	True	True	True	True	True	True
+BATF	CD7	ENSG00000173762	False	151.27203870681703	stable		False	False	False	False	True	True	True	True	True	True
+BATF	ZDHHC14	ENSG00000175048	False	34.56981794986612	stable		False	False	False	False	True	True	True	True	True	True
+BATF	CIITA	ENSG00000179583	False	34.591609293841586	stable		False	True	True	True	True	True	True	True	True	True
+BATF	CCR8	ENSG00000179934	False	12.480829121425352	stable		False	False	False	False	True	True	True	True	True	True
+BATF	TIGIT	ENSG00000181847	False	3.3645413749695035	stable		False	False	False	False	True	True	True	True	True	True
+BATF	NELL2	ENSG00000184613	False	25.040812490329166	stable		False	False	False	False	False	False	False	False	False	False
+BATF	IL3RA	ENSG00000185291	False	17.96068052566065	stable		False	False	False	False	True	True	True	True	True	True
+BATF	CXCR3	ENSG00000186810	False	117.03855558616924	stable		False	True	True	True	True	True	True	True	True	True
+BATF	FNBP1	ENSG00000187239	False	291.9813975860129	stable		False	True	True	True	True	True	True	True	True	True
+BATF	ARID5A	ENSG00000196843	False	16.484342516857968	stable		False	True	True	True	True	True	True	True	True	True
+BATF	FLNA	ENSG00000196924	False	616.9096139701433	rev	gained_on_activation	True	False	False	False	True	True	True	True	True	True
+BATF	H4C3	ENSG00000197061	False	383.28670840948985	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+BATF	GPSM3	ENSG00000213654	False	201.4674917414091	stable		False	True	True	True	True	True	True	True	True	True
+BATF	LTB	ENSG00000227507	False	4440.8359096132735	stable		False	True	True	True	True	True	True	True	True	True
+CBFB	CD99	ENSG00000002586	False	126.4404151375822	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	E2F2	ENSG00000007968	False	68.18750973366562	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ST3GAL1	ENSG00000008513	False	76.35900259966962	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	CD4	ENSG00000010610	False	226.72840246920717	rev	lost_on_activation	True	False	False	False	False	True	False	False	True	False
+CBFB	FYN	ENSG00000010810	False	105.77776797583164	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CD74	ENSG00000019582	False	1356.6521822352076	stable		False	False	False	False	False	False	False	False	True	False
+CBFB	GRAMD1B	ENSG00000023171	False	70.42561312040466	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	BIRC3	ENSG00000023445	False	87.23345752281236	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	SH2D2A	ENSG00000027869	False	41.09771416785062	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	RABEP1	ENSG00000029725	False	66.2806927322916	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	INPP4A	ENSG00000040933	False	162.34746989494383	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SYNE2	ENSG00000054654	False	384.1548949030069	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ATP2B4	ENSG00000058668	False	92.17208365239657	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	TARBP1	ENSG00000059588	False	27.973690755582968	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	YBX3	ENSG00000060138	False	27.375572553238943	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	WNK1	ENSG00000060237	False	91.44370436352436	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	LZTS1	ENSG00000061337	False	6.875461217254419	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	NCKAP1	ENSG00000061676	False	2.447923905564579	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PRKCQ	ENSG00000065675	False	106.5312872942552	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CLEC2D	ENSG00000069493	False	449.45366774141104	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+CBFB	POLB	ENSG00000070501	False	29.541018132546384	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PRKACA	ENSG00000072062	False	93.16693290708722	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	NFATC3	ENSG00000072736	False	171.0897498277863	stable		False	False	True	False	False	True	False	True	True	False
+CBFB	ACAP1	ENSG00000072818	False	160.091414761082	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	FOSL2	ENSG00000075426	False	60.61854441898738	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ARHGEF1	ENSG00000076928	False	232.53339440308503	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CST7	ENSG00000077984	False	71.93288951895585	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	MKNK1	ENSG00000079277	False	50.5081513969552	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	HSP90AA1	ENSG00000080824	False	340.90666679826006	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	STK17B	ENSG00000081320	False	389.9769995538471	rev	lost_on_activation	True	False	True	False	True	True	False	True	True	False
+CBFB	TRAF5	ENSG00000082512	False	41.25883615977577	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	TPX2	ENSG00000088325	False	155.38349446078544	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	PXN	ENSG00000089159	False	146.00479192177053	stable		False	False	True	False	True	True	False	True	True	False
+CBFB	RGS1	ENSG00000090104	False	10.061643544152908	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PSME1	ENSG00000092010	False	616.9297925858707	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	WDR76	ENSG00000092470	False	101.62896067091474	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	IZUMO4	ENSG00000099840	False	3.543674624738066	stable		False	True	True	True	True	True	True	True	True	True
+CBFB	OSM	ENSG00000099985	False	77.89878963113905	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SH3BP1	ENSG00000100092	False	187.9665836923056	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	LGALS1	ENSG00000100097	False	586.4616872438653	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SUN2	ENSG00000100242	False	472.7365124944589	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SLA2	ENSG00000101082	False	77.01363953817295	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CDC25B	ENSG00000101224	False	553.0106998246745	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	TRIB3	ENSG00000101255	False	16.738570916317876	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PPP1R16B	ENSG00000101445	False	44.77503675157413	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	PLP2	ENSG00000102007	False	32.148542491990575	stable		False	False	False	False	False	True	False	False	True	False
+CBFB	TIMP1	ENSG00000102265	False	72.79004519615992	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ATP8B4	ENSG00000104043	False	19.10933270119044	stable		False	False	False	False	False	False	False	False	False	False
+CBFB	ZC2HC1A	ENSG00000104427	False	12.487629830293978	stable		False	False	False	False	False	False	False	False	False	False
+CBFB	GSDMD	ENSG00000104518	False	135.79450908978393	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	OAZ1	ENSG00000104904	False	1141.3612424023072	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	NKG7	ENSG00000105374	False	97.33873642806232	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	LFNG	ENSG00000106003	False	41.25945711561421	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SUSD1	ENSG00000106868	False	59.79623417379165	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	DOCK8	ENSG00000107099	False	220.9177068428126	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ABCA2	ENSG00000107331	False	46.74137796710302	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	STN1	ENSG00000107960	False	65.06349933731545	rev	lost_on_activation	True	False	True	False	False	True	False	True	True	False
+CBFB	PPP1R9B	ENSG00000108819	False	127.8834069782778	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	RAPGEF2	ENSG00000109756	False	44.78618727864219	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	HTATIP2	ENSG00000109854	False	60.99382491189209	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	IL10RA	ENSG00000110324	False	266.90579367570353	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	DDX6	ENSG00000110367	False	192.80891670227376	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	SELPLG	ENSG00000110876	False	455.85910974458176	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	VDR	ENSG00000111424	False	29.833738999818458	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ENO2	ENSG00000111674	False	49.43511894257328	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	LDHB	ENSG00000111716	False	694.9981319398062	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ACOT13	ENSG00000112304	False	34.87533600054059	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	PERP	ENSG00000112378	False	21.179672804955587	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CUTA	ENSG00000112514	False	110.8188401174579	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	BCL6	ENSG00000113916	False	5.371075353589871	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	IFT57	ENSG00000114446	False	52.23254947657471	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	STAT1	ENSG00000115415	False	501.29224368727057	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	GNLY	ENSG00000115523	False	113.5110700385302	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	EPAS1	ENSG00000116016	False	0.5118196755895094	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CD2	ENSG00000116824	False	516.6477752931509	rev	lost_on_activation	True	False	False	False	False	False	False	False	False	False
+CBFB	CENPF	ENSG00000117724	False	149.06776797125497	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	False
+CBFB	CTSD	ENSG00000117984	False	80.80373724353473	stable		False	False	False	False	False	True	False	True	True	False
+CBFB	HMGN3	ENSG00000118418	False	76.0479968453962	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	KLF12	ENSG00000118922	False	49.51431798424584	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	IFIT3	ENSG00000119917	False	13.201879846816508	stable		False	False	False	False	False	True	False	False	True	False
+CBFB	SOCS2	ENSG00000120833	False	102.40031139025292	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	RDH10	ENSG00000121039	False	58.316394798904696	stable		False	True	True	False	True	True	True	True	True	True
+CBFB	SDC4	ENSG00000124145	False	14.830157684257411	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	AHNAK	ENSG00000124942	False	354.1086074034444	stable		False	False	True	False	False	True	False	True	True	False
+CBFB	CLN6	ENSG00000128973	False	61.179744781475925	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	KRI1	ENSG00000129347	False	51.29625724310628	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	False
+CBFB	REEP5	ENSG00000129625	False	183.71215096943504	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SAT1	ENSG00000130066	False	40.09411013880629	stable		False	False	False	False	False	False	False	False	False	False
+CBFB	JUND	ENSG00000130522	False	323.50895127228506	stable		False	False	True	False	False	True	False	True	True	True
+CBFB	LSP1	ENSG00000130592	False	562.5196996111329	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	ATP5IF1	ENSG00000130770	False	54.12583908447664	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	RAMP1	ENSG00000132329	False	38.29625563162767	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CNDP2	ENSG00000133313	False	90.30490718599437	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	GIMAP4	ENSG00000133574	False	296.17696358013694	rev	lost_on_activation	True	False	False	False	False	False	False	False	False	False
+CBFB	MICAL2	ENSG00000133816	False	22.276207262020645	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CAMK1	ENSG00000134072	False	11.83113717158065	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	EDEM1	ENSG00000134109	False	198.84205496111863	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	TMEM106C	ENSG00000134291	False	146.95422655817035	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	IL2RA	ENSG00000134460	False	77.46467387659632	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	HAVCR2	ENSG00000135077	False	57.925917274514845	stable		False	False	False	False	False	False	False	False	False	False
+CBFB	P2RX4	ENSG00000135124	False	84.80554126523646	stable		False	False	False	False	False	False	False	False	False	False
+CBFB	TRAFD1	ENSG00000135148	False	52.29200492105531	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	MDFIC	ENSG00000135272	False	246.4537506998549	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CD63	ENSG00000135404	False	32.245534331262995	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	RAB11FIP5	ENSG00000135631	False	14.680936010364146	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PHF11	ENSG00000136147	False	77.69373961353743	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	STXBP1	ENSG00000136854	False	18.49235024719896	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	TCF19	ENSG00000137310	False	74.84496166748686	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ARRB1	ENSG00000137486	False	19.778611801576453	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SYTL2	ENSG00000137501	False	78.19396313734573	stable		False	False	True	False	True	True	True	True	True	True
+CBFB	LRRC32	ENSG00000137507	False	0.9228625519378956	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CALHM2	ENSG00000138172	False	97.94176702380896	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CEP55	ENSG00000138180	False	138.40108215058962	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	AP1AR	ENSG00000138660	False	29.63774594648894	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	N4BP2L1	ENSG00000139597	False	18.55176078359084	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	ITGB7	ENSG00000139626	False	434.6322974833854	stable		False	False	False	False	False	True	False	False	True	False
+CBFB	FANCI	ENSG00000140525	False	140.88776165873736	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CMTM3	ENSG00000140931	False	168.18924490865078	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	IRF8	ENSG00000140968	False	6.7119925029371865	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	NT5C3B	ENSG00000141698	False	18.091704884151948	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	VAV1	ENSG00000141968	False	73.57059248089978	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	EMP3	ENSG00000142227	False	658.279218930065	stable		False	False	False	False	True	True	True	True	True	True
+CBFB	MYO1F	ENSG00000142347	False	305.8383554141397	stable		False	False	False	False	False	True	False	True	True	False
+CBFB	C1orf216	ENSG00000142686	False	23.012537068990863	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	NFKBIZ	ENSG00000144802	False	42.66316236249618	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	LYAR	ENSG00000145220	False	122.2835612623962	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	PLAC8	ENSG00000145287	False	31.77923099783301	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ABRACL	ENSG00000146386	False	249.88102863161703	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	MSN	ENSG00000147065	False	625.4006942190715	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	DOK2	ENSG00000147443	False	263.415570106077	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	SSRP1	ENSG00000149136	False	151.98550944277594	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	SESN3	ENSG00000149212	False	19.057510001469492	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	TKFC	ENSG00000149476	False	11.302709495232262	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	COMMD7	ENSG00000149600	False	87.83003911732166	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PDCD4	ENSG00000150593	False	94.05574113960031	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ANK3	ENSG00000151150	False	27.00596612752959	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SLC25A4	ENSG00000151729	False	5.952391373108826	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	USP12	ENSG00000152484	False	64.42624343488092	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	False
+CBFB	CAMK4	ENSG00000152495	False	102.26642272276506	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	MBNL1	ENSG00000152601	False	149.6296624695955	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	MCOLN2	ENSG00000153898	False	54.4895467504797	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PPP2R5E	ENSG00000154001	False	85.89514231194391	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	IMPACT	ENSG00000154059	False	21.032700261407577	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	RWDD2B	ENSG00000156253	False	14.211237508030784	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	MYO1E	ENSG00000157483	False	11.579068077872238	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	NDUFS2	ENSG00000158864	False	86.68486697789976	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	IFNGR2	ENSG00000159128	False	1.6372446823868	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	RUNX1	ENSG00000159216	False	32.2058606781744	stable		False	True	True	True	True	True	True	True	True	True
+CBFB	BTG2	ENSG00000159388	False	87.06184220662809	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	ADGRG5	ENSG00000159618	False	30.727390571588963	stable		False	False	False	False	False	True	False	False	True	False
+CBFB	CSTB	ENSG00000160213	False	127.5155770358681	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	RALGDS	ENSG00000160271	False	36.64830223640233	rev	lost_on_activation	True	False	True	False	True	True	False	True	True	False
+CBFB	CAPN2	ENSG00000162909	False	367.7643165408858	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CDC42EP3	ENSG00000163171	False	44.16558559187123	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PIGX	ENSG00000163964	False	70.8172224608759	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	HMGB2	ENSG00000164104	False	389.3529948389914	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	ANXA5	ENSG00000164111	False	311.3966027359457	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	HPGD	ENSG00000164120	False	129.00275678813054	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CASP3	ENSG00000164305	False	135.45315796457635	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	GALNT10	ENSG00000164574	False	59.05715396543327	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SYTL3	ENSG00000164674	False	23.699790771755296	stable		False	False	True	False	True	True	False	True	True	False
+CBFB	SMPD1	ENSG00000166311	False	53.12403395126077	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CIAO2B	ENSG00000166595	False	65.59490817852297	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	STX3	ENSG00000166900	False	87.04874994514165	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	C15orf39	ENSG00000167173	False	71.69460296397324	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	LTBP3	ENSG00000168056	False	18.06081701577241	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	IL7R	ENSG00000168685	False	360.6867092296076	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SEMA4C	ENSG00000168758	False	15.446564029379768	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	VAMP5	ENSG00000168899	False	67.15971624949965	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	LRRC45	ENSG00000169683	False	28.091806290959145	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	UBE2E1	ENSG00000170142	False	38.65835031937994	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	POLH	ENSG00000170734	False	139.818779593303	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	AKAP13	ENSG00000170776	False	105.26971591360906	rev	lost_on_activation	True	True	True	False	True	True	False	True	True	False
+CBFB	HOPX	ENSG00000171476	False	213.5693877654637	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PIK3CD	ENSG00000171608	False	334.1611203986217	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PRNP	ENSG00000171867	False	68.5898901977521	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	MAL	ENSG00000172005	False	851.4862240562878	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	MALT1	ENSG00000172175	False	67.29967631061633	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CXCR6	ENSG00000172215	False	30.12327421199636	stable		False	False	False	False	False	False	False	False	True	False
+CBFB	RASGRP1	ENSG00000172575	False	355.83111860132533	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ABCD2	ENSG00000173208	False	94.895619691964	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	HEG1	ENSG00000173706	False	18.679374876847135	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	FAM241A	ENSG00000174749	False	15.260127422371983	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PRF1	ENSG00000180644	False	175.01249828573776	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	P2RY8	ENSG00000182162	False	104.29220029215988	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ANXA2	ENSG00000182718	False	377.0584434634966	stable		False	True	True	True	True	True	True	True	True	True
+CBFB	CCR4	ENSG00000183813	False	166.42733606023415	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	APOBR	ENSG00000184730	False	50.816220231234055	stable		False	True	True	False	True	True	False	True	True	False
+CBFB	FMNL1	ENSG00000184922	False	259.69189530553064	stable		False	False	True	False	True	True	False	True	True	False
+CBFB	IFITM2	ENSG00000185201	False	141.1941957991657	stable		False	False	False	False	False	True	False	False	True	False
+CBFB	SOCS1	ENSG00000185338	False	128.63651709114345	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	MUC1	ENSG00000185499	False	30.271185241423566	stable		False	False	False	False	False	True	False	False	True	False
+CBFB	FLNA	ENSG00000196924	False	612.2074278554251	stable		False	False	False	False	False	True	False	True	True	False
+CBFB	FAM3C	ENSG00000196937	False	68.31206384605866	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SPN	ENSG00000197471	False	293.52524709766067	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	S100A10	ENSG00000197747	False	495.4869501015799	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ERO1A	ENSG00000197930	False	262.2833191855394	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CARD11	ENSG00000198286	False	76.73876426598586	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CALM1	ENSG00000198668	False	237.30488805603224	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PNP	ENSG00000198805	False	79.3979578798727	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	SFT2D1	ENSG00000198818	False	34.01561497798562	stable		False	False	False	False	False	False	False	False	False	False
+CBFB	AIF1	ENSG00000204472	False	10.2500327216071	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	SLFN12L	ENSG00000205045	False	56.90520947537693	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CRIP1	ENSG00000213145	False	416.8055550046065	stable		False	False	False	False	True	True	False	True	True	False
+CBFB	SIPA1	ENSG00000213445	False	69.01228370937835	rev	lost_on_activation	True	False	True	False	False	True	False	False	True	False
+CBFB	CKLF	ENSG00000217555	False	139.3419224111712	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	C12orf75	ENSG00000235162	False	375.6680731201125	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	APOBEC3G	ENSG00000239713	False	155.6773689659029	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	PSMB9	ENSG00000240065	False	326.93137857057053	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	ARFGAP3	ENSG00000242247	False	68.98006121803854	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	C17orf49	ENSG00000258315	False	166.26496187742555	stable		False	False	True	False	False	True	False	False	True	False
+CBFB	CORO7	ENSG00000262246	False	102.89354144414476	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	ST7	ENSG00000004866	False	8.811352078798338	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	IBTK	ENSG00000005700	False	65.68729895043704	stable		False	False	False	False	False	False	False	False	True	False
+GATA3	LAMP2	ENSG00000005893	False	98.16629648002704	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	PHTF2	ENSG00000006576	False	72.78230008497593	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	GTF2IRD1	ENSG00000006704	False	2.4763939084368545	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	MMP25	ENSG00000008516	False	13.16839177241066	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	IL32	ENSG00000008517	False	3575.670953849736	stable		False	False	False	False	False	False	False	True	True	True
+GATA3	CLCN6	ENSG00000011021	False	6.975387110325576	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	FAS	ENSG00000026103	False	83.58433450799096	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	UBA6	ENSG00000033178	False	83.38203431696655	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	GAB2	ENSG00000033327	False	29.66161494726452	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	SLC4A7	ENSG00000033867	False	66.96334491518637	stable		False	False	True	False	True	True	False	True	True	False
+GATA3	CAPG	ENSG00000042493	False	73.06072387075821	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	WWC3	ENSG00000047644	False	34.96331600907041	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	MAP4	ENSG00000047849	False	127.67802502640892	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	FOXP3	ENSG00000049768	False	9.227787459854977	stable		False	False	False	False	False	False	False	True	True	True
+GATA3	PPP1R3F	ENSG00000049769	False	10.611796562283608	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	PHPT1	ENSG00000054148	False	126.42036933114152	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	CYFIP2	ENSG00000055163	False	193.0218422965732	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	MCOLN3	ENSG00000055732	False	61.88464030655032	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	SEC61A1	ENSG00000058262	False	120.37498546969958	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	GNA15	ENSG00000060558	False	22.858607550944136	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	TRAM1	ENSG00000067167	False	237.2010508782537	stable		False	False	True	False	False	True	False	True	True	False
+GATA3	PKM	ENSG00000067225	False	119.46648187842348	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	ERLEC1	ENSG00000068912	False	68.77046326186615	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	TGFBR3	ENSG00000069702	False	17.562132535038973	stable		False	True	True	False	True	True	True	True	True	True
+GATA3	OSBPL3	ENSG00000070882	False	33.88567496842302	stable		False	True	True	False	True	True	False	True	True	True
+GATA3	MAP4K4	ENSG00000071054	False	163.7923768928685	stable		False	False	True	False	False	True	False	True	True	True
+GATA3	NFATC3	ENSG00000072736	False	172.19493190789208	stable		False	False	True	False	False	True	False	True	True	True
+GATA3	DERL2	ENSG00000072849	False	50.0849516049994	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	MYDGF	ENSG00000074842	False	112.8852213429452	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	BCAP29	ENSG00000075790	False	38.383844387659664	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	DGKD	ENSG00000077044	False	52.33659688624436	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	CDC14A	ENSG00000079335	False	85.52596849553639	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	SMARCA2	ENSG00000080503	False	139.25911991558783	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	CLDND1	ENSG00000080822	False	427.9285231485754	rev	lost_on_activation	True	False	True	False	True	True	True	True	True	True
+GATA3	DLGAP4	ENSG00000080845	False	68.64323758667094	rev	lost_on_activation	True	False	True	False	True	True	False	True	True	False
+GATA3	STK17B	ENSG00000081320	False	392.51563238103546	rev	lost_on_activation	True	False	True	False	True	True	True	True	True	True
+GATA3	CYLD	ENSG00000083799	False	359.64935581777564	stable		False	True	True	False	True	True	True	True	True	True
+GATA3	SNX10	ENSG00000086300	False	64.70887516349119	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	EDEM2	ENSG00000088298	False	57.14365301764889	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	FXYD5	ENSG00000089327	False	736.9189546606273	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	GLG1	ENSG00000090863	False	73.13016971416613	rev	gained_on_activation	True	False	True	False	True	True	True	True	True	True
+GATA3	SLC26A4	ENSG00000091137	False	1.540038369488326	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	SEL1L3	ENSG00000091490	False	83.12897681436938	stable		False	False	False	False	False	True	False	True	True	True
+GATA3	PSME1	ENSG00000092010	False	621.1048730505829	stable		False	False	False	False	False	True	False	True	True	False
+GATA3	DPYSL2	ENSG00000092964	False	83.39602638852097	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	COMT	ENSG00000093010	False	43.92623433595715	stable		False	False	True	False	True	True	False	True	True	False
+GATA3	FKBP5	ENSG00000096060	False	79.16461163419638	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	OSM	ENSG00000099985	False	78.39040861282251	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	CYB5R3	ENSG00000100243	False	70.0306534449824	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	NCF4	ENSG00000100365	False	41.11052313114023	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	CSF2RB	ENSG00000100368	False	7.194223115593767	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	IL2RB	ENSG00000100385	False	101.11496240832189	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	ZC3H7B	ENSG00000100403	False	68.24569503830789	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	NFATC2	ENSG00000101096	False	132.09916815134622	stable		False	True	True	False	True	True	True	True	True	True
+GATA3	HM13	ENSG00000101294	False	50.9953063438048	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	RNF125	ENSG00000101695	False	100.94813934004482	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	DNAJC3	ENSG00000102580	False	64.15100476512237	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	HSF4	ENSG00000102878	False	16.92903743046707	stable		False	False	False	False	False	True	False	True	True	False
+GATA3	NFAT5	ENSG00000102908	False	30.455775789399897	stable		False	True	True	False	True	True	True	True	True	True
+GATA3	HCFC1R1	ENSG00000103145	False	50.70002207312955	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	ABCC1	ENSG00000103222	False	81.25579336517897	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	CPPED1	ENSG00000103381	False	17.82726971466134	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	HOMER2	ENSG00000103942	False	11.095819476145891	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	EHD4	ENSG00000103966	False	24.936732830688182	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	ATP8B4	ENSG00000104043	False	19.25640516049545	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	FZD3	ENSG00000104290	False	4.748719868774682	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	RIPK2	ENSG00000104312	False	4.750673511182442	stable		False	False	False	False	False	False	False	True	True	True
+GATA3	NCALD	ENSG00000104490	False	68.06692951261768	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	ERI1	ENSG00000104626	False	51.28598433758513	stable		False	False	False	False	True	True	False	True	True	True
+GATA3	SLC39A14	ENSG00000104635	False	9.154886352176726	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	BNIP3L	ENSG00000104765	False	39.156965566927305	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	NAPA	ENSG00000105402	False	101.96918431448852	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	COPE	ENSG00000105669	False	77.21056000025791	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	SP4	ENSG00000105866	False	42.78452820085292	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	GRB10	ENSG00000106070	False	2.232663329071929	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	GLCCI1	ENSG00000106415	False	36.843344560428015	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	GIMAP2	ENSG00000106560	False	141.41185900622887	stable		False	False	False	False	False	False	False	True	True	True
+GATA3	TRIM14	ENSG00000106785	False	104.9161316773734	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	SEC61B	ENSG00000106803	False	89.4578181498006	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	DOCK8	ENSG00000107099	False	221.9932856517605	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	PDLIM1	ENSG00000107438	False	12.11506737013407	stable		False	False	True	False	True	True	False	True	True	False
+GATA3	CCNY	ENSG00000108100	False	92.99800957766593	stable		False	False	False	False	False	False	False	False	True	False
+GATA3	PPP1R9B	ENSG00000108819	False	128.49381900571453	stable		False	True	True	False	True	True	False	True	True	True
+GATA3	MMD	ENSG00000108960	False	35.01817568185663	stable		False	False	False	False	False	False	False	True	True	False
+GATA3	NFKB1	ENSG00000109320	False	151.41330460510878	stable		False	True	True	False	True	True	True	True	True	True
+GATA3	IL10RA	ENSG00000110324	False	268.37509127002824	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	SH2B3	ENSG00000111252	False	28.87710592633321	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	GPR63	ENSG00000112218	False	3.657947355889994	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	SLC39A7	ENSG00000112473	False	26.134354982302547	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	ARSB	ENSG00000113273	False	58.57710044866023	rev	lost_on_activation	True	False	True	False	False	True	False	True	True	False
+GATA3	CLINT1	ENSG00000113282	False	111.4766491969652	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	FAM172A	ENSG00000113391	False	31.82318062614045	stable		False	False	False	False	False	False	False	False	True	False
+GATA3	PDE4D	ENSG00000113448	False	75.52731185430844	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	GNPDA1	ENSG00000113552	False	28.97589655409891	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	TXNDC15	ENSG00000113621	False	100.60760629777398	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	IFT57	ENSG00000114446	False	52.43803376765236	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	HHLA2	ENSG00000114455	False	1.758155450253255	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	C3orf52	ENSG00000114529	False	4.633050454220148	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	SSR3	ENSG00000114850	False	158.32727199180252	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	SOS1	ENSG00000115904	False	308.19203317315186	stable		False	True	True	False	True	True	True	True	True	True
+GATA3	RAP1A	ENSG00000116473	False	241.02261690647907	stable		False	False	True	False	True	True	False	True	True	False
+GATA3	RHOU	ENSG00000116574	False	28.790700368540925	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	ETV3	ENSG00000117036	False	16.83921936509709	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	CD48	ENSG00000117091	False	294.39842940573226	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	KDSR	ENSG00000119537	False	51.35328966162708	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	TMEM214	ENSG00000119777	False	35.856115774953075	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	GNA13	ENSG00000120063	False	116.18151004080644	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	CLU	ENSG00000120885	False	27.25507355544854	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	CCR2	ENSG00000121807	False	46.22948605251973	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	TNFSF10	ENSG00000121858	False	170.00616335398476	stable		False	False	True	False	False	True	False	True	True	True
+GATA3	SASH3	ENSG00000122122	False	255.0970261204531	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	WWP1	ENSG00000123124	False	42.36482046187054	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	C4BPB	ENSG00000123843	False	3.284814935368815	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	FAM124B	ENSG00000124019	False	1.0878735082344904	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	NCOA3	ENSG00000124151	False	79.32962559968321	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	PTGIS	ENSG00000124212	False	10.446642777550103	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	IL9R	ENSG00000124334	False	24.46607614035045	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	SSR1	ENSG00000124783	False	30.583123842371688	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	SEPTIN6	ENSG00000125354	False	232.18719127825648	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	HS3ST3B1	ENSG00000125430	False	22.851730462168742	stable		False	False	False	False	False	False	False	False	True	False
+GATA3	MBOAT7	ENSG00000125505	False	34.44896353277569	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	HCST	ENSG00000126264	False	44.940876137178456	stable		False	False	True	False	True	True	False	True	True	False
+GATA3	CCR7	ENSG00000126353	False	24.34928993706673	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	PLEKHG3	ENSG00000126822	False	84.23682710414269	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	ASPHD2	ENSG00000128203	False	12.646427432440174	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	DNAJB9	ENSG00000128590	False	28.44506589196305	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	GAD1	ENSG00000128683	False	1.0692307654334994	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	EIF2AK4	ENSG00000128829	False	31.49061978758291	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	SPCS3	ENSG00000129128	False	91.80387874034317	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	TXNDC17	ENSG00000129235	False	177.95143655529958	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	ARHGEF6	ENSG00000129675	False	154.41466074760183	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	STARD8	ENSG00000130052	False	6.290757115567239	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	SNX9	ENSG00000130340	False	16.334508687542957	stable		False	False	False	False	False	False	False	False	True	False
+GATA3	ARPC1B	ENSG00000130429	False	410.6470674927194	stable		False	False	False	False	False	False	False	True	True	True
+GATA3	HELZ2	ENSG00000130589	False	8.998993611565389	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	SELENOS	ENSG00000131871	False	50.05507050169468	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	CHSY1	ENSG00000131873	False	39.01075726839336	stable		False	False	True	False	True	True	False	True	True	False
+GATA3	IMMT	ENSG00000132305	False	161.47826393162856	stable		False	False	True	False	False	True	False	True	True	True
+GATA3	RPA1	ENSG00000132383	False	171.44438218482907	stable		False	False	False	False	False	False	False	True	True	False
+GATA3	BMAL1	ENSG00000133794	False	22.87600119538917	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	GSTM3	ENSG00000134202	False	6.339276563831311	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	SORT1	ENSG00000134243	False	21.15753035184615	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	IL2RA	ENSG00000134460	False	76.59970740183715	stable		False	False	True	False	False	True	False	True	True	True
+GATA3	TMEM258	ENSG00000134825	False	39.492155356701126	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	ERCC5	ENSG00000134899	False	41.92999909675616	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	OSTF1	ENSG00000134996	False	216.8104882247232	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	ADAM19	ENSG00000135074	False	316.5181696977893	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	MDFIC	ENSG00000135272	False	247.895195296824	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	NT5E	ENSG00000135318	False	22.909440590076795	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	AHI1	ENSG00000135541	False	28.105251752490595	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	RNASEL	ENSG00000135828	False	7.387303183881842	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	AOAH	ENSG00000136250	False	5.972637042379032	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	BIN1	ENSG00000136717	False	181.33302649780148	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	NIPSNAP3A	ENSG00000136783	False	20.14703911533057	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	ENPP2	ENSG00000136960	False	7.565383064940006	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	FLOT1	ENSG00000137312	False	82.01143051025966	stable		False	True	True	False	True	True	True	True	True	True
+GATA3	FCHSD2	ENSG00000137478	False	24.987998292942773	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	CFAP68	ENSG00000137720	False	17.107745494840806	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	STAT4	ENSG00000138378	False	44.68952652335009	rev	lost_on_activation	True	False	False	False	True	True	True	True	True	True
+GATA3	ANXA3	ENSG00000138772	False	2.397145884874069	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	LEF1	ENSG00000138795	False	138.13801981169996	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	SLC39A8	ENSG00000138821	False	135.8066708231992	stable		False	False	True	False	True	True	False	True	True	False
+GATA3	AEBP2	ENSG00000139154	False	120.06250988368195	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	AMIGO2	ENSG00000139211	False	13.72475992775518	stable		False	False	False	False	False	False	False	True	True	False
+GATA3	FURIN	ENSG00000140564	False	280.6804218535569	rev	lost_on_activation	True	False	False	False	False	False	False	False	False	False
+GATA3	LMO4	ENSG00000143013	False	77.14576188763017	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	ATP1B1	ENSG00000143153	False	6.604548769290007	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	CREG1	ENSG00000143162	False	20.46578903522547	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	RGS16	ENSG00000143333	False	6.21729523728581	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	GALM	ENSG00000143891	False	30.600407644188905	stable		False	True	True	False	True	True	True	True	True	True
+GATA3	EML4	ENSG00000143924	False	151.02643555989548	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	RALB	ENSG00000144118	False	51.53552242506097	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	GMPPA	ENSG00000144591	False	20.402865819791444	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	CSRNP1	ENSG00000144655	False	10.465110437462588	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	IQSEC1	ENSG00000144711	False	97.64203334298688	stable		False	False	False	False	True	True	False	True	True	False
+GATA3	UBA3	ENSG00000144744	False	195.98020156464625	stable		False	False	True	False	False	True	False	True	True	True
+GATA3	EIF2A	ENSG00000144895	False	106.75994604943956	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	PIK3R1	ENSG00000145675	False	93.1331562857428	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	IQGAP2	ENSG00000145703	False	174.7073591368735	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	MFHAS1	ENSG00000147324	False	103.73387421146194	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	DOK2	ENSG00000147443	False	264.11984371681655	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	SIGMAR1	ENSG00000147955	False	52.61569119133577	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+GATA3	AUH	ENSG00000148090	False	13.325024194781523	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	RGS10	ENSG00000148908	False	87.72704326631205	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	PAK1	ENSG00000149269	False	49.07538331111744	stable		False	False	False	False	False	False	False	True	True	True
+GATA3	LATS2	ENSG00000150457	False	4.656366488763024	stable		False	False	False	False	False	False	False	True	True	False
+GATA3	PIP4K2A	ENSG00000150867	False	108.4033377952201	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	SEC24D	ENSG00000150961	False	35.213726366967016	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	TMEM263	ENSG00000151135	False	23.666314873493203	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	CYSLTR2	ENSG00000152207	False	2.162316475437133	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	CAMK4	ENSG00000152495	False	102.7194588818953	stable		False	False	True	False	False	True	False	True	True	True
+GATA3	SPEF2	ENSG00000152582	False	7.073321919650731	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	MBNL1	ENSG00000152601	False	150.5151107277274	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	PRDM8	ENSG00000152784	False	24.90732036878036	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	BCL2L11	ENSG00000153094	False	54.37142195016838	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	CMIP	ENSG00000153815	False	59.90796168759394	stable		False	False	True	False	True	True	False	True	True	True
+GATA3	ANKH	ENSG00000154122	False	32.125559632016355	stable		False	False	False	False	True	True	False	True	True	False
+GATA3	UBASH3B	ENSG00000154127	False	35.51419595751531	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	OXNAD1	ENSG00000154814	False	64.01550054100667	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	EPHB1	ENSG00000154928	False	0.9642602579549407	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	SAMSN1	ENSG00000155307	False	95.84044937025637	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	RAB11FIP1	ENSG00000156675	False	63.67062752823687	stable		False	False	True	False	True	True	False	True	True	True
+GATA3	MYO1E	ENSG00000157483	False	11.622019969831015	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	TMEM164	ENSG00000157600	False	16.569302211871193	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	BABAM2	ENSG00000158019	False	34.577492796142835	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	NCK1	ENSG00000158092	False	64.56602675495876	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	DUSP23	ENSG00000158716	False	14.12863033018469	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	THEM4	ENSG00000159445	False	30.696146696249595	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	ISL2	ENSG00000159556	False	4.066298793517682	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	U2AF1L4	ENSG00000161265	False	26.10589382537426	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	LRP5	ENSG00000162337	False	44.70138531997672	stable		False	False	False	False	False	False	False	True	True	False
+GATA3	TYW3	ENSG00000162623	False	36.76040272725055	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	SLAMF6	ENSG00000162739	False	58.27706639129915	rev	gained_on_activation	True	False	False	False	False	True	False	False	True	False
+GATA3	RNF149	ENSG00000163162	False	114.69312793448536	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	S100A11	ENSG00000163191	False	368.90072672638615	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	ANTXR2	ENSG00000163297	False	76.64030207527567	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	EIF4E3	ENSG00000163412	False	229.571552190306	stable		False	False	True	False	True	True	False	True	True	False
+GATA3	SSR2	ENSG00000163479	False	255.5220344434573	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	TRAT1	ENSG00000163519	False	226.38198159977776	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	LZTFL1	ENSG00000163818	False	21.8914457113369	stable		False	False	True	False	True	True	False	True	True	True
+GATA3	ITGA2	ENSG00000164171	False	19.16088626499224	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	STARD4	ENSG00000164211	False	44.37260981177559	stable		False	False	True	False	True	True	False	True	True	False
+GATA3	SAMD3	ENSG00000164483	False	176.02503649017302	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	MIOS	ENSG00000164654	False	26.013229736752585	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	NFIL3	ENSG00000165030	False	40.6923918337974	stable		False	False	False	False	True	True	False	True	True	False
+GATA3	TMEM71	ENSG00000165071	False	66.99108558715986	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	PIGO	ENSG00000165282	False	14.354709526868668	stable		False	False	True	False	False	True	False	True	True	False
+GATA3	PGM2L1	ENSG00000165434	False	12.270794655072397	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	NDUFB8	ENSG00000166136	False	96.4842254835063	stable		False	False	False	False	False	True	False	True	True	False
+GATA3	CYB5A	ENSG00000166347	False	23.71562036143185	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	CDYL2	ENSG00000166446	False	19.774998514373515	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	SLFN5	ENSG00000166750	False	328.91003856161944	stable		False	True	True	False	True	True	True	True	True	True
+GATA3	SMAD3	ENSG00000166949	False	142.5445696398993	stable		False	False	False	False	True	True	False	True	True	True
+GATA3	UBTD2	ENSG00000168246	False	46.89248463818091	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	IL7R	ENSG00000168685	False	363.4592323812847	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	CHST14	ENSG00000169105	False	29.13147139643429	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	NSMCE1	ENSG00000169189	False	110.65024819234768	rev	gained_on_activation	True	False	False	False	False	False	False	True	True	False
+GATA3	PYM1	ENSG00000170473	False	41.56875668516587	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	RIOX2	ENSG00000170854	False	64.20330356264999	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	GAA	ENSG00000171298	False	7.533733278221544	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	CANT1	ENSG00000171302	False	36.98714172402085	rev	gained_on_activation	True	False	False	False	False	True	False	False	True	False
+GATA3	PDE7B	ENSG00000171408	False	4.595828134592238	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	CLSTN1	ENSG00000171603	False	84.86621047813485	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+GATA3	MLLT3	ENSG00000171843	False	114.973556146118	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	PRNP	ENSG00000171867	False	68.80326855353317	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	MAL	ENSG00000172005	False	857.7325881685816	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	LRRN3	ENSG00000173114	False	396.6523904718285	stable		False	False	False	False	False	False	False	True	True	True
+GATA3	ABCD2	ENSG00000173208	False	95.3858406865992	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	HEG1	ENSG00000173706	False	18.80898656747091	stable		False	False	False	False	True	True	False	True	True	False
+GATA3	FBXW8	ENSG00000174989	False	11.559554388654174	stable		False	False	False	False	False	False	False	True	True	False
+GATA3	SYNE3	ENSG00000176438	False	145.97376388638176	stable		False	False	True	False	True	True	True	True	True	True
+GATA3	MTX3	ENSG00000177034	False	35.74847647621585	stable		False	False	False	False	False	False	False	False	True	False
+GATA3	IRX3	ENSG00000177508	False	6.0730801575272	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	BET1L	ENSG00000177951	False	30.913791081492253	stable		False	False	True	False	False	True	False	True	True	False
+GATA3	PLEC	ENSG00000178209	False	134.8605285863426	stable		False	True	True	False	True	True	True	True	True	True
+GATA3	ERN1	ENSG00000178607	False	97.95445954119036	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	GIMAP7	ENSG00000179144	False	407.7721451467712	stable		False	False	False	False	False	False	False	True	True	True
+GATA3	CIITA	ENSG00000179583	False	34.61610355916798	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	CCR8	ENSG00000179934	False	12.277805517204694	stable		False	False	False	False	True	True	False	True	True	False
+GATA3	ZNF792	ENSG00000180884	False	13.31255839071137	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	CREB3L2	ENSG00000182158	False	22.326253581463696	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	CAMK1D	ENSG00000183049	False	11.141854823567533	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	TBK1	ENSG00000183735	False	58.60342564444548	stable		False	False	False	False	False	False	False	True	True	True
+GATA3	SLC35F3	ENSG00000183780	False	13.594802419989373	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	CCR4	ENSG00000183813	False	165.83195466817344	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	PRKX	ENSG00000183943	False	18.92868640983321	stable		False	False	False	False	False	False	False	True	True	False
+GATA3	CSF1	ENSG00000184371	False	28.982758898513783	stable		False	False	False	False	True	True	False	True	True	False
+GATA3	SEPTIN9	ENSG00000184640	False	423.2392887922435	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	APOBR	ENSG00000184730	False	51.14203293467396	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	TMED9	ENSG00000184840	False	45.85311840042191	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	IL3RA	ENSG00000185291	False	17.7114255581253	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	BCAP31	ENSG00000185825	False	99.31130724327384	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	IRS2	ENSG00000185950	False	10.707046825185058	stable		False	False	True	False	False	True	False	True	True	True
+GATA3	RASA3	ENSG00000185989	False	224.05048423233185	stable		False	False	False	False	True	True	False	True	True	False
+GATA3	ZNF75D	ENSG00000186376	False	25.73301987766941	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	RTL6	ENSG00000188636	False	7.222413095164537	stable		False	False	True	False	True	True	False	True	True	False
+GATA3	DPYD	ENSG00000188641	False	67.7174078944765	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	CD55	ENSG00000196352	False	137.0930538865564	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	MVB12B	ENSG00000196814	False	4.378325045520058	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	ADA	ENSG00000196839	False	101.01414802630252	stable		False	False	False	False	False	False	False	False	True	False
+GATA3	DPP4	ENSG00000197635	False	190.00505720524404	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	S100A10	ENSG00000197747	False	497.65214797304856	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	AKAP17A	ENSG00000197976	False	59.78748008022425	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	GFPT1	ENSG00000198380	False	35.32262026979867	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	TLK1	ENSG00000198586	False	114.905062825196	rev	gained_on_activation	True	False	False	False	False	True	False	False	True	False
+GATA3	SLC5A3	ENSG00000198743	False	58.57137112090925	stable		False	False	False	False	False	True	False	False	True	False
+GATA3	RCSD1	ENSG00000198771	False	254.84170226647552	stable		False	False	False	False	True	True	True	True	True	True
+GATA3	TOP1	ENSG00000198900	False	97.99139672722086	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	NAP1L4	ENSG00000205531	False	182.24698565995504	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	STK38L	ENSG00000211455	False	39.168057605451935	stable		False	True	True	False	True	True	False	True	True	False
+GATA3	CRIP1	ENSG00000213145	False	417.6195327718796	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	PATL2	ENSG00000229474	False	8.183811700824139	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	ZBED5	ENSG00000236287	False	22.14353192801569	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	CASTOR1	ENSG00000239282	False	13.234035713622225	stable		False	False	True	False	False	True	False	False	True	False
+GATA3	CDRT4	ENSG00000239704	False	4.210161997846883	stable		False	False	False	False	False	False	False	False	False	False
+GATA3	NSUN6	ENSG00000241058	False	24.79320383573432	stable		False	True	True	True	True	True	True	True	True	True
+GATA3	CCPG1	ENSG00000260916	False	22.207810382584597	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	CDC27	ENSG00000004897	False	67.13244496566708	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TRAPPC6A	ENSG00000007255	False	34.6342635904612	stable		False	False	False	False	False	False	False	True	True	True
+STAT3	CD9	ENSG00000010278	False	24.25431272773749	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	NUB1	ENSG00000013374	False	65.8047428017457	stable		False	False	False	False	False	False	False	True	True	True
+STAT3	INPP4A	ENSG00000040933	False	162.43183811567545	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	FOXP3	ENSG00000049768	False	9.304537600954268	stable		False	False	False	False	False	False	False	True	True	True
+STAT3	PIGV	ENSG00000060642	False	23.481699692277736	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TNK2	ENSG00000061938	False	33.20256948054114	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	VMP1	ENSG00000062716	False	156.76390737203116	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CLEC2D	ENSG00000069493	False	449.4031792927224	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	MCM2	ENSG00000073111	False	123.69248713859876	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	GSDMB	ENSG00000073605	False	38.54455283243578	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	EPB41L2	ENSG00000079819	False	12.897750551039186	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	HSP90AA1	ENSG00000080824	False	340.9532704864427	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	TCF7	ENSG00000081059	False	74.43414652658629	stable		False	False	False	False	False	False	False	True	True	False
+STAT3	ERC1	ENSG00000082805	False	20.0386077933004	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CYLD	ENSG00000083799	False	357.59238991868074	stable		False	False	False	False	True	True	True	True	True	True
+STAT3	WDFY1	ENSG00000085449	False	66.39762340427457	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	FTL	ENSG00000087086	False	766.6013928158015	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	PTPN4	ENSG00000088179	False	108.09357075780152	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TPX2	ENSG00000088325	False	155.54126878163072	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	OAS1	ENSG00000089127	False	73.28571709253264	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	GRAMD1A	ENSG00000089351	False	42.73437593026004	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	BIRC5	ENSG00000089685	False	80.1750938794051	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PITPNM2	ENSG00000090975	False	27.284132636575027	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CMTM6	ENSG00000091317	False	216.9263110121986	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CLSPN	ENSG00000092853	False	64.88807491265003	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	DPYSL2	ENSG00000092964	False	83.13667483448916	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CDC45	ENSG00000093009	False	43.01125129445647	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	JAK2	ENSG00000096968	False	122.6098937029309	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	TSPAN15	ENSG00000099282	False	31.322649479607566	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	HNRNPM	ENSG00000099783	False	119.69961490549576	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CRKL	ENSG00000099942	False	83.9877820322124	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	LGALS1	ENSG00000100097	False	585.5218630184435	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CBY1	ENSG00000100211	False	4.495376282078164	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	RANGAP1	ENSG00000100401	False	70.07453466010276	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+STAT3	GZMB	ENSG00000100453	False	156.42462475246836	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	RIN3	ENSG00000100599	False	82.13804276937005	stable		False	False	False	False	False	False	False	True	True	False
+STAT3	MTHFD1	ENSG00000100714	False	126.08436719408992	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	STK4	ENSG00000101109	False	265.8829146557281	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	RASSF2	ENSG00000101265	False	103.95336575541374	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	MIB1	ENSG00000101752	False	72.41647245096253	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	COTL1	ENSG00000103187	False	285.09781869676647	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	HAGHL	ENSG00000103253	False	5.043176860090057	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	RBL2	ENSG00000103479	False	190.68426828506333	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SPG11	ENSG00000104133	False	37.84150032500324	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	OIP5	ENSG00000104147	False	35.676675144705	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ASF1B	ENSG00000105011	False	88.26177746924553	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	False
+STAT3	BBC3	ENSG00000105327	False	54.927249086817575	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	LIG1	ENSG00000105486	False	75.05751612624525	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	IQCE	ENSG00000106012	False	15.21860101422912	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	False
+STAT3	TMEM106B	ENSG00000106460	False	81.21541370354758	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	EIF4H	ENSG00000106682	False	162.8076449367304	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	DOCK8	ENSG00000107099	False	220.50080800984335	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	UBE2S	ENSG00000108106	False	91.6236589566636	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PFN1	ENSG00000108518	False	2141.584242331452	rev	gained_on_activation	True	False	False	False	False	False	False	True	True	True
+STAT3	ICAM2	ENSG00000108622	False	97.57347204517733	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	KLF3	ENSG00000109787	False	78.34580314154817	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	EHD1	ENSG00000110047	False	99.88822008911038	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	IL10RA	ENSG00000110324	False	266.86247192795247	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	OAS2	ENSG00000111335	False	245.4350936078912	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ARHGDIB	ENSG00000111348	False	1491.6664510472851	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	True
+STAT3	PHC1	ENSG00000111752	False	14.586877457140831	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	BTN3A3	ENSG00000111801	False	34.16811279666765	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	MCM3	ENSG00000112118	False	131.55671793859906	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+STAT3	VNN2	ENSG00000112303	False	5.082241850900228	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	GMNN	ENSG00000112312	False	93.48732496016927	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	RASGRF2	ENSG00000113319	False	16.006050635385336	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SLC12A7	ENSG00000113504	False	128.35648873429074	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	NIT2	ENSG00000114021	False	32.9491840724703	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	NKTR	ENSG00000114857	False	63.37586307453737	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	FOXP1	ENSG00000114861	False	63.413766218643815	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	ITGA4	ENSG00000115232	False	458.038215894533	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	IFIH1	ENSG00000115267	False	51.26720871851091	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	STAT1	ENSG00000115415	False	500.8008291803602	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	GNLY	ENSG00000115523	False	113.713020688963	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SOS1	ENSG00000115904	False	306.3494032611083	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	WIPF1	ENSG00000115935	False	378.4278991615021	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+STAT3	ASH1L	ENSG00000116539	False	83.11678429197146	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CD48	ENSG00000117091	False	292.641243536748	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	DPH5	ENSG00000117543	False	43.65347896936073	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	RCAN3	ENSG00000117602	False	150.65824824443516	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	RSRP1	ENSG00000117616	False	101.53959737738064	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	NENF	ENSG00000117691	False	47.17706067259879	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	NRP2	ENSG00000118257	False	6.497493135184233	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PKD2	ENSG00000118762	False	23.80661212417463	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ELL2	ENSG00000118985	False	47.09647565377747	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PTBP3	ENSG00000119314	False	184.2926179024783	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	HELLS	ENSG00000119969	False	202.58748293499957	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	CLU	ENSG00000120885	False	26.888466693818103	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	AKAP1	ENSG00000121057	False	20.279120018198675	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TMEM131L	ENSG00000121210	False	48.19764783131143	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CAT	ENSG00000121691	False	51.20312980930954	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CXCR4	ENSG00000121966	False	495.18618499960576	rev	lost_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	HYCC1	ENSG00000122591	False	128.81139383780013	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CDKN2C	ENSG00000123080	False	97.41459771934724	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	DDX39A	ENSG00000123136	False	153.1716885261154	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	TUBA1B	ENSG00000123416	False	569.1597436072732	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	STIL	ENSG00000123473	False	56.86275446941211	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PLCG1	ENSG00000124181	False	224.941837978288	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TRERF1	ENSG00000124496	False	11.035119309748325	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SERPINB6	ENSG00000124570	False	9.04186023191802	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ATXN1	ENSG00000124788	False	51.74138918692316	stable		False	True	True	False	True	True	True	True	True	True
+STAT3	DEK	ENSG00000124795	False	179.1401141364195	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	False
+STAT3	PTGER2	ENSG00000125384	False	242.3933124228102	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	STAT5A	ENSG00000126561	False	30.43225304073577	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	FGD3	ENSG00000127084	False	194.1639477465326	stable		False	True	True	False	True	True	False	True	True	True
+STAT3	TPST2	ENSG00000128294	False	19.15050086137611	stable		False	False	False	False	True	True	False	True	True	False
+STAT3	CALU	ENSG00000128595	False	48.268530225994695	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	HAT1	ENSG00000128708	False	71.5236504449408	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	PGLS	ENSG00000130313	False	37.6017959548942	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	AFDN	ENSG00000130396	False	42.27870126087829	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	LSM4	ENSG00000130520	False	200.92345633286592	rev	gained_on_activation	True	False	False	False	True	True	True	True	True	True
+STAT3	ZNF304	ENSG00000131845	False	6.476191896676026	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TRIM22	ENSG00000132274	False	312.8125514312133	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	XAF1	ENSG00000132530	False	97.67368093450118	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ALOX5AP	ENSG00000132965	False	76.89221476693237	stable		False	False	False	False	True	True	False	True	True	False
+STAT3	MICAL2	ENSG00000133816	False	22.282527427068267	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	NAPG	ENSG00000134265	False	22.60416911639807	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ELP2	ENSG00000134759	False	40.87594357262945	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ETS1	ENSG00000134954	False	626.3866944082786	rev	lost_on_activation	True	False	False	False	True	True	True	True	True	True
+STAT3	OSTF1	ENSG00000134996	False	215.67896443511532	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	ADAM19	ENSG00000135074	False	314.90494733201706	stable		False	False	False	False	False	False	False	True	True	True
+STAT3	TESPA1	ENSG00000135426	False	65.18032131212253	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SP110	ENSG00000135899	False	111.6249303387204	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	PLXNC1	ENSG00000136040	False	18.971927282841	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	BIN1	ENSG00000136717	False	180.28488386152608	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	MYC	ENSG00000136997	False	60.9754231251477	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	IL11RA	ENSG00000137070	False	17.605853832556353	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SORL1	ENSG00000137642	False	78.19679454374014	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	IFI44L	ENSG00000137959	False	68.22865822371871	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	IFI44	ENSG00000137965	False	74.82500438674029	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ACTR2	ENSG00000138071	False	212.3842661207291	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PARP9	ENSG00000138496	False	137.8546146554096	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	HERC3	ENSG00000138641	False	29.23745851725027	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	AP1AR	ENSG00000138660	False	29.64163925425636	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	GPAT3	ENSG00000138678	False	9.831678575646745	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PCSK6	ENSG00000140479	False	4.085393111971039	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	FANCI	ENSG00000140525	False	141.1587939970306	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	False
+STAT3	FURIN	ENSG00000140564	False	278.9592712310467	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	NLRC5	ENSG00000140853	False	140.11824930287466	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	TTYH2	ENSG00000141540	False	16.04716958458409	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ANAPC11	ENSG00000141552	False	134.58610628944754	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	ELAC1	ENSG00000141642	False	15.987442313086593	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ATP1B1	ENSG00000143153	False	6.589539272465128	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	LYST	ENSG00000143669	False	34.17148340051595	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	FBXO28	ENSG00000143756	False	27.496519650647077	rev	lost_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	CDCA7	ENSG00000144354	False	56.31778914282157	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+STAT3	ARL6IP5	ENSG00000144746	False	304.3167954420975	rev	lost_on_activation	True	False	False	False	True	True	True	True	True	True
+STAT3	PLAC8	ENSG00000145287	False	31.819736745866905	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	STOM	ENSG00000148175	False	43.62206970019557	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	SESN3	ENSG00000149212	False	19.13703001027112	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ATM	ENSG00000149311	False	93.52340114337262	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PDCD4	ENSG00000150593	False	93.99685039033332	stable		False	False	False	False	False	False	False	True	True	True
+STAT3	ABTB3	ENSG00000151136	False	11.767536895434876	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TEX30	ENSG00000151287	False	38.19634774981193	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	RNF144A	ENSG00000151692	False	54.68001966834313	stable		False	False	False	False	False	False	False	True	True	True
+STAT3	SETBP1	ENSG00000152217	False	7.124130160409108	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PDE3B	ENSG00000152270	False	94.30982734036894	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	JMY	ENSG00000152409	False	14.52227468802594	rev	lost_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	CAMK4	ENSG00000152495	False	102.1006602015664	stable		False	False	False	False	False	False	False	True	True	True
+STAT3	BCL2L11	ENSG00000153094	False	54.05525644430341	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	MCOLN2	ENSG00000153898	False	54.20902389435462	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	RETREG1	ENSG00000154153	False	16.57176590642957	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PRKCA	ENSG00000154229	False	64.30650115608269	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TNIK	ENSG00000154310	False	85.24831440800315	stable		False	False	False	False	True	True	True	True	True	True
+STAT3	SKA1	ENSG00000154839	False	48.37698804063236	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SAMSN1	ENSG00000155307	False	95.4869485706396	stable		False	True	True	False	True	True	True	True	True	True
+STAT3	RAB39B	ENSG00000155961	False	18.70905361549501	rev	lost_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	EIF4A2	ENSG00000156976	False	112.73542065041184	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	MX1	ENSG00000157601	False	78.64591061415689	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TNFRSF14	ENSG00000157873	False	67.52336535117743	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	EPB41	ENSG00000159023	False	106.36906488612374	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PTGIR	ENSG00000160013	False	8.562897719999183	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PRMT2	ENSG00000160310	False	127.94184378940344	stable		False	True	True	False	True	True	True	True	True	True
+STAT3	ST6GALNAC6	ENSG00000160408	False	58.54341696525752	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SLAMF6	ENSG00000162739	False	58.259793394157526	stable		False	False	False	False	True	True	False	True	True	False
+STAT3	SGCB	ENSG00000163069	False	24.62181080311472	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	EIF4E3	ENSG00000163412	False	227.96237500654743	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	RNF25	ENSG00000163481	False	19.478493802806156	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CCDC141	ENSG00000163492	False	7.368370342237343	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SGO2	ENSG00000163535	False	78.2251033513548	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	H2AZ1	ENSG00000164032	False	137.05937881828197	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SPRY1	ENSG00000164056	False	9.22440138092999	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	MAD2L1	ENSG00000164109	False	115.96857376371624	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ANXA5	ENSG00000164111	False	310.78380712924417	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	HPGD	ENSG00000164120	False	129.42945204068397	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CITED2	ENSG00000164442	False	84.70648571338988	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SFXN1	ENSG00000164466	False	164.35562808349016	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	CTSB	ENSG00000164733	False	133.56917265089703	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	YWHAZ	ENSG00000164924	False	458.4085916488597	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CARD19	ENSG00000165233	False	84.86977116732528	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	BRWD3	ENSG00000165288	False	22.022959309712373	rev	lost_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	E2F7	ENSG00000165891	False	16.027106405943172	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	SMCO4	ENSG00000166002	False	18.853020926196937	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	SLFN5	ENSG00000166750	False	327.4528769203064	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	STAT6	ENSG00000166888	False	42.23302460601873	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	EEIG1	ENSG00000167106	False	118.23538991106896	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TPM4	ENSG00000167460	False	164.3841323721672	stable		False	False	False	False	True	True	True	True	True	True
+STAT3	WDR81	ENSG00000167716	False	61.0142133215909	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	TRANK1	ENSG00000168016	False	42.54137497740774	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TTC39C	ENSG00000168234	False	119.94549427187134	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	CLIC4	ENSG00000169504	False	23.03143558047325	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	BUB1	ENSG00000169679	False	101.028490038199	stable		False	False	False	False	True	True	True	True	True	True
+STAT3	LRRC45	ENSG00000169683	False	28.197467541149944	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	UBB	ENSG00000170315	False	109.596010894425	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	HOPX	ENSG00000171476	False	212.87255059097097	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PTGER4	ENSG00000171522	False	60.17414451225	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SPSB1	ENSG00000171621	False	33.24290122567614	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	MLLT3	ENSG00000171843	False	114.2433213374854	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	RRM2	ENSG00000171848	False	203.27274261235337	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SNTB1	ENSG00000172164	False	50.38735552679288	stable		False	False	False	False	True	True	True	True	True	True
+STAT3	ISG20	ENSG00000172183	False	110.95104443411633	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	IL16	ENSG00000172349	False	152.93857494412862	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PARP15	ENSG00000173200	False	41.986171153656734	stable		False	False	False	False	False	False	False	True	True	False
+STAT3	GOLIM4	ENSG00000173905	False	12.670297136527523	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PACS1	ENSG00000175115	False	74.19423210464171	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	LINC02694	ENSG00000175779	False	21.962622365049725	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SAMD9L	ENSG00000177409	False	123.8946966137583	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ZBED2	ENSG00000177494	False	13.162794977350886	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ANXA2R	ENSG00000177721	False	41.55010430340105	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	MAF	ENSG00000178573	False	151.54327220751145	rev	lost_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT3	PCED1B	ENSG00000179715	False	98.05440046357872	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	FUT7	ENSG00000180549	False	72.17619801942784	stable		False	False	False	False	True	True	True	True	True	True
+STAT3	AP1S2	ENSG00000182287	False	40.77290370783185	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	ANXA2	ENSG00000182718	False	376.3584829184129	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SMDT1	ENSG00000183172	False	152.6804842770562	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ACTG1	ENSG00000184009	False	1016.3882344029718	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	SOCS3	ENSG00000184557	False	42.65261884744311	stable		False	True	True	True	True	True	True	True	True	True
+STAT3	NELL2	ENSG00000184613	False	25.118444627578125	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	IL3RA	ENSG00000185291	False	17.622664641110738	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ZNRF1	ENSG00000186187	False	10.499436241904542	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	BTN3A2	ENSG00000186470	False	116.2531512610716	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	INSIG1	ENSG00000186480	False	48.65012978115556	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ISG15	ENSG00000187608	False	136.83663555807007	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	H2AX	ENSG00000188486	False	177.6301273069859	stable		False	False	False	False	False	False	False	True	True	True
+STAT3	DPYD	ENSG00000188641	False	67.42392638638428	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	PTAR1	ENSG00000188647	False	54.24654775149232	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ADAT2	ENSG00000189007	False	19.12303595598856	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TMEM63A	ENSG00000196187	False	117.40454823307944	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CD55	ENSG00000196352	False	135.9793011924813	stable		False	True	True	False	True	True	False	True	True	False
+STAT3	BORCS6	ENSG00000196544	False	29.72750371815929	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	TOMM7	ENSG00000196683	False	155.96909404489944	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	S100A6	ENSG00000197956	False	677.6976996039182	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ZNF121	ENSG00000197961	False	59.9701504965449	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CD2AP	ENSG00000198087	False	40.88360148704479	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	HSD17B8	ENSG00000204228	False	12.588210896379614	stable		False	False	False	False	True	True	True	True	True	True
+STAT3	MZT1	ENSG00000204899	False	101.74246594473568	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	NAP1L4	ENSG00000205531	False	181.2662777739323	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	HMGN1	ENSG00000205581	False	163.87384574847806	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	DENND1C	ENSG00000205744	False	67.01741341185317	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	GOLGA8B	ENSG00000215252	False	33.268208955408355	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	CKLF	ENSG00000217555	False	139.67797479454123	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	ERCC6	ENSG00000225830	False	14.21670244933053	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	EEF1G	ENSG00000254772	False	411.6167045090842	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	DENND11	ENSG00000257093	False	24.479425084931457	stable		False	False	False	False	False	False	False	False	False	False
+STAT3	FCGBP	ENSG00000275395	False	2.389640085887696	stable		False	False	False	False	False	False	False	True	True	False
+STAT5B	CD38	ENSG00000004468	False	21.959885424839136	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	AGK	ENSG00000006530	False	27.174337444611684	rev	lost_on_activation	True	False	True	False	False	True	False	True	True	True
+STAT5B	PHTF2	ENSG00000006576	False	73.11759604685913	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	TACC3	ENSG00000013810	False	247.40851639139927	rev	gained_on_activation	True	False	False	False	False	False	False	True	True	False
+STAT5B	RRAGD	ENSG00000025039	False	10.228884776528009	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	TYMP	ENSG00000025708	False	70.73731162740464	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	VIM	ENSG00000026025	False	2615.5658053590028	stable		False	True	True	False	True	True	True	True	True	True
+STAT5B	SLAMF7	ENSG00000026751	False	15.469948665104862	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	BTN3A1	ENSG00000026950	False	16.708099553143732	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	TNFRSF1B	ENSG00000028137	False	138.7510644578697	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	EIF2AK2	ENSG00000055332	False	127.36538681489264	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	PARP12	ENSG00000059378	False	86.52806558037021	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	OGFR	ENSG00000060491	False	89.83348781972917	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	CHI3L2	ENSG00000064886	False	9.543477219458168	stable		False	False	False	False	False	False	False	True	True	False
+STAT5B	PSME4	ENSG00000068878	False	78.52946667540014	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	PICALM	ENSG00000073921	False	199.93280026393776	stable		False	False	False	False	False	True	False	True	True	True
+STAT5B	GTSE1	ENSG00000075218	False	46.61437103013037	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+STAT5B	REXO2	ENSG00000076043	False	194.9053296976243	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	PPP2R5C	ENSG00000078304	False	141.32741109481665	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	PTPRC	ENSG00000081237	False	200.3039472851016	stable		False	True	True	False	True	True	True	True	True	True
+STAT5B	FYB1	ENSG00000082074	False	254.1035368265612	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	WDFY1	ENSG00000085449	False	66.92441599777558	stable		False	False	True	False	True	True	True	True	True	True
+STAT5B	SNX10	ENSG00000086300	False	64.86641742746545	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	DOCK9	ENSG00000088387	False	105.65624217055444	stable		False	False	False	False	False	True	False	False	True	False
+STAT5B	OAS1	ENSG00000089127	False	73.6031500052354	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	FXYD5	ENSG00000089327	False	738.2047395166612	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	BIRC5	ENSG00000089685	False	80.32963217164867	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT5B	FH	ENSG00000091483	False	107.88786323238256	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	CBX5	ENSG00000094916	False	67.72257941019072	rev	gained_on_activation	True	False	False	False	True	True	True	True	True	True
+STAT5B	CREM	ENSG00000095794	False	74.05265697263182	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	FKBP5	ENSG00000096060	False	79.25770730234142	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	OSM	ENSG00000099985	False	78.18093454454785	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	CENPM	ENSG00000100162	False	179.85968003012982	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+STAT5B	GTPBP1	ENSG00000100226	False	61.616341502093015	rev	lost_on_activation	True	False	False	False	False	True	False	False	True	False
+STAT5B	GZMB	ENSG00000100453	False	158.77073795577118	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	RIN3	ENSG00000100599	False	82.96379087675727	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	TRPC4AP	ENSG00000100991	False	47.77630205882693	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	HTATSF1	ENSG00000102241	False	56.20827961476719	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	CD40LG	ENSG00000102245	False	295.23763448688163	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	CENPI	ENSG00000102384	False	35.973904224034825	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT5B	STK24	ENSG00000102572	False	230.02358864898048	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	TSC22D1	ENSG00000102804	False	3.3543951819011486	stable		False	False	True	False	True	True	True	True	True	True
+STAT5B	GGA2	ENSG00000103365	False	70.36458809215831	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	CTSH	ENSG00000103811	False	98.3185426454605	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	HOMER2	ENSG00000103942	False	11.034424910099316	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	LAPTM4B	ENSG00000104341	False	24.11825598580731	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	CHRAC1	ENSG00000104472	False	86.18674627127386	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	LEPROTL1	ENSG00000104660	False	266.1651698949202	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	BNIP3L	ENSG00000104765	False	39.32299093662466	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	CDK6	ENSG00000105810	False	87.7700801696526	stable		False	False	True	False	True	True	False	True	True	False
+STAT5B	LFNG	ENSG00000106003	False	41.57319469406584	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	TGFBR1	ENSG00000106799	False	160.8723676501771	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	AKNA	ENSG00000106948	False	271.74400614481743	stable		False	False	False	False	True	True	False	True	True	False
+STAT5B	DDX5	ENSG00000108654	False	243.48211227610764	stable		False	True	True	False	True	True	True	True	True	True
+STAT5B	MMD	ENSG00000108960	False	35.03022349485203	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	DDX6	ENSG00000110367	False	194.0934691853372	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	CBL	ENSG00000110395	False	37.30574983588117	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	METAP2	ENSG00000111142	False	118.79341683713304	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	SH2B3	ENSG00000111252	False	28.90424758396247	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	GNPTAB	ENSG00000111670	False	100.12344787455618	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	FBXO5	ENSG00000112029	False	31.34843804946708	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+STAT5B	TREML2	ENSG00000112195	False	18.412395039305736	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	TRIM38	ENSG00000112343	False	100.29077282670266	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	ARSB	ENSG00000113273	False	58.62218488128591	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	XRN1	ENSG00000114127	False	137.45328955781451	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	KAT2B	ENSG00000114166	False	204.8797679402116	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	ECT2	ENSG00000114346	False	55.59812759286515	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	False
+STAT5B	ACVR1	ENSG00000115170	False	41.29848259210891	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	STAT1	ENSG00000115415	False	504.3784007936675	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	GNLY	ENSG00000115523	False	115.24806537004824	rev	gained_on_activation	True	False	False	False	False	False	False	True	True	False
+STAT5B	UXS1	ENSG00000115652	False	91.41838944426604	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	SOS1	ENSG00000115904	False	308.2303939251019	stable		False	False	True	False	True	True	True	True	True	True
+STAT5B	MIIP	ENSG00000116691	False	33.79246060520193	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	KIF21B	ENSG00000116852	False	127.60909197136117	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	GBP1	ENSG00000117228	False	163.0507030182916	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	SLC2A1	ENSG00000117394	False	72.87405898711596	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	STMN1	ENSG00000117632	False	63.3561184702948	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+STAT5B	CENPF	ENSG00000117724	False	149.70403277712043	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT5B	IRAG2	ENSG00000118308	False	17.501731152689707	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	CCND2	ENSG00000118971	False	221.5925926081518	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	KDSR	ENSG00000119537	False	51.47362147035292	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	ARMH3	ENSG00000120029	False	46.80116803451592	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	SOCS2	ENSG00000120833	False	102.94507016866017	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	PTK2B	ENSG00000120899	False	115.10835856565085	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	RDH10	ENSG00000121039	False	57.69783959597056	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	NCAPH	ENSG00000121152	False	43.96536546871534	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+STAT5B	CD80	ENSG00000121594	False	68.28209215655956	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	UBL3	ENSG00000122042	False	67.16217185234854	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	HYCC1	ENSG00000122591	False	129.5214807800748	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	ZWINT	ENSG00000122952	False	102.70895419159378	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT5B	BAZ2B	ENSG00000123636	False	8.053216065021438	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	ZNFX1	ENSG00000124201	False	52.63042508784039	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	H1-3	ENSG00000124575	False	342.5733417138836	rev	gained_on_activation	True	False	True	False	True	True	True	True	True	True
+STAT5B	CDKN1A	ENSG00000124762	False	97.96403125031762	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	GOT2	ENSG00000125166	False	96.64294449593037	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	GPR18	ENSG00000125245	False	11.00726773269954	stable		False	False	False	False	False	False	False	True	True	False
+STAT5B	SLC25A23	ENSG00000125648	False	18.54322575272679	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	HELB	ENSG00000127311	False	84.0430303687816	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	DYRK2	ENSG00000127334	False	72.70237935756833	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	ZFP36	ENSG00000128016	False	40.43039713925181	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	DNAJB9	ENSG00000128590	False	28.41967719613159	rev	lost_on_activation	True	True	True	False	True	True	False	True	True	False
+STAT5B	EGLN3	ENSG00000129521	False	28.48526664697788	stable		False	False	False	False	False	False	False	False	True	False
+STAT5B	AFDN	ENSG00000130396	False	42.4418610754752	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	KLHDC7B	ENSG00000130487	False	5.918731077334614	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	SH3BGRL	ENSG00000131171	False	110.89326382786253	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	LGALS3	ENSG00000131981	False	201.3177702807363	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	TRIM5	ENSG00000132256	False	31.14635091715323	stable		False	True	True	False	True	True	True	True	True	True
+STAT5B	XAF1	ENSG00000132530	False	98.42422736128714	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	EPSTI1	ENSG00000133106	False	103.1624821843078	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	PLAAT4	ENSG00000133321	False	136.62656516244175	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	GIMAP4	ENSG00000133574	False	298.0873265755995	stable		False	False	False	False	True	True	False	True	True	False
+STAT5B	RRAS2	ENSG00000133818	False	123.58172309723469	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	SARAF	ENSG00000133872	False	87.25655792809583	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	BHLHE40	ENSG00000134107	False	314.07485151465744	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	CMPK2	ENSG00000134326	False	58.215591902419824	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	RNF138	ENSG00000134758	False	51.27385376869785	stable		False	False	True	False	False	True	False	True	True	True
+STAT5B	CEMIP2	ENSG00000135048	False	35.96761942778066	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	ADAM19	ENSG00000135074	False	317.6651853836498	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	TRAFD1	ENSG00000135148	False	52.6844349614485	stable		False	False	True	False	True	True	True	True	True	True
+STAT5B	GLUL	ENSG00000135821	False	266.4322882805881	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+STAT5B	PHF11	ENSG00000136147	False	78.1114184080961	stable		False	False	False	False	True	True	False	True	True	False
+STAT5B	CHST12	ENSG00000136213	False	42.67916105363778	stable		False	False	False	False	True	True	False	True	True	False
+STAT5B	AOAH	ENSG00000136250	False	6.045887719261703	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	LIMD2	ENSG00000136490	False	318.99308893434915	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	NIBAN2	ENSG00000136830	False	97.82506332915254	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	USP20	ENSG00000136878	False	60.9739275488442	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	ARPC5L	ENSG00000136950	False	167.40628628311254	stable		False	True	True	False	True	True	False	True	True	True
+STAT5B	KNL1	ENSG00000137812	False	50.23652978313957	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT5B	IFI44L	ENSG00000137959	False	68.88506623224633	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	CYP1B1	ENSG00000138061	False	115.9143414472848	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	CEP55	ENSG00000138180	False	139.08720564156508	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT5B	PARP9	ENSG00000138496	False	138.6840574848302	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	CNOT6L	ENSG00000138767	False	87.04695859113731	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	LEF1	ENSG00000138795	False	138.69255914173465	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	SLC7A1	ENSG00000139514	False	58.90320892181685	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	BRCA2	ENSG00000139618	False	26.290788246043576	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+STAT5B	LMBR1L	ENSG00000139636	False	22.8425617037781	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	NLRC5	ENSG00000140853	False	141.38790592148328	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	TOB1	ENSG00000141232	False	257.2317027760013	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	NPC1	ENSG00000141458	False	27.820647496259088	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	ARRB2	ENSG00000141480	False	268.85147702405646	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	PIK3R5	ENSG00000141506	False	73.63493947578094	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	TNFRSF11A	ENSG00000141655	False	10.15384739502786	stable		False	False	False	False	False	False	False	True	True	False
+STAT5B	IFITM3	ENSG00000142089	False	11.191017083664113	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	MYO1F	ENSG00000142347	False	307.746420233017	rev	gained_on_activation	True	False	False	False	False	True	False	True	True	True
+STAT5B	KIAA0319L	ENSG00000142687	False	36.33378995444642	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	LMO4	ENSG00000143013	False	77.44568715986556	stable		False	True	True	False	True	True	True	True	True	True
+STAT5B	FANCD2	ENSG00000144554	False	24.48451933431244	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+STAT5B	LYAR	ENSG00000145220	False	123.04767234640228	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	PNRC1	ENSG00000146278	False	98.07709697914854	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	ZMYM3	ENSG00000147130	False	26.610147480971055	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	CDKN2A	ENSG00000147889	False	59.56420267859151	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	SSRP1	ENSG00000149136	False	153.18470593740784	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	TTC12	ENSG00000149292	False	7.4171356846905825	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	MPP7	ENSG00000150054	False	3.8161435813764832	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	IFIT5	ENSG00000152778	False	32.331387031132664	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	BCL2L11	ENSG00000153094	False	54.348270300376015	rev	gained_on_activation	True	False	False	False	True	True	True	True	True	True
+STAT5B	CD96	ENSG00000153283	False	223.43186920713936	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	IMPACT	ENSG00000154059	False	21.182862563509943	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	ABCA5	ENSG00000154265	False	20.6880684772951	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	MOV10	ENSG00000155363	False	54.988310096213006	stable		False	True	True	False	True	True	False	True	True	True
+STAT5B	TIAM1	ENSG00000156299	False	91.4184096067193	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	RAB11FIP1	ENSG00000156675	False	63.79210801549282	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	FBXO32	ENSG00000156804	False	19.252568421601502	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	LRP8	ENSG00000157193	False	53.1453249136541	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	SSBP3	ENSG00000157216	False	110.48833796255865	stable		False	False	False	False	False	True	False	False	True	False
+STAT5B	MX1	ENSG00000157601	False	79.12996000788478	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	NBL1	ENSG00000158747	False	29.30175358499057	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	CDC42SE2	ENSG00000158985	False	318.1013816334314	stable		False	False	True	False	True	True	True	True	True	True
+STAT5B	C21orf58	ENSG00000160298	False	13.476408163447024	rev	gained_on_activation	True	False	False	False	False	True	False	False	True	False
+STAT5B	PRMT2	ENSG00000160310	False	128.7855041169842	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	JAML	ENSG00000160593	False	64.27181004117789	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	CD3G	ENSG00000160654	False	195.09065799701796	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	ADAR	ENSG00000160710	False	277.8079017185076	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	LMNA	ENSG00000160789	False	87.80040662719453	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	SPC24	ENSG00000161888	False	71.39031714984537	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+STAT5B	EIF4A1	ENSG00000161960	False	303.4413024294224	stable		False	False	True	False	True	True	False	True	True	True
+STAT5B	EEIG2	ENSG00000162636	False	16.997392645785585	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	GBP2	ENSG00000162645	False	137.8666793928416	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	GBP4	ENSG00000162654	False	83.61834243708827	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	SLAMF6	ENSG00000162739	False	58.68107895803876	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	CAPN2	ENSG00000162909	False	370.1617378966996	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	DTX3L	ENSG00000163840	False	188.10863947143557	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	C4orf3	ENSG00000164096	False	210.5684447694252	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	ANXA5	ENSG00000164111	False	313.1045535712012	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	CGAS	ENSG00000164430	False	66.92446951487565	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	STK17A	ENSG00000164543	False	116.34669855938544	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	PTTG1	ENSG00000164611	False	59.87421193681092	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+STAT5B	FXN	ENSG00000165060	False	48.94925086531099	stable		False	True	True	False	True	True	False	True	True	True
+STAT5B	TMEM71	ENSG00000165071	False	66.89133803121929	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+STAT5B	ZNF367	ENSG00000165244	False	35.680029811411806	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+STAT5B	ARHGAP12	ENSG00000165322	False	19.19821822038996	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	CPSF2	ENSG00000165934	False	55.21554935737158	rev	lost_on_activation	True	True	True	False	True	True	False	True	True	False
+STAT5B	PLEKHF1	ENSG00000166289	False	53.43290209180371	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	ZMAT1	ENSG00000166432	False	2.2987707005052607	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	BEX3	ENSG00000166681	False	28.614516952013123	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	SLFN5	ENSG00000166750	False	329.5138714743036	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	PCLAF	ENSG00000166803	False	116.4588523388642	rev	gained_on_activation	True	False	False	False	False	False	False	True	True	True
+STAT5B	STX3	ENSG00000166900	False	87.53274862288941	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	CD300A	ENSG00000167851	False	19.285869192902585	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	TK1	ENSG00000167900	False	77.95835552342578	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+STAT5B	MLST8	ENSG00000167965	False	44.0412045648811	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	STAT3	ENSG00000168610	False	62.35819350551138	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	VAMP5	ENSG00000168899	False	67.62506068696831	stable		False	False	False	False	False	True	False	False	True	False
+STAT5B	NSMCE1	ENSG00000169189	False	110.90165521599552	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	B3GALNT1	ENSG00000169255	False	8.330136492375484	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	ITGAM	ENSG00000169896	False	53.42733388131068	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	EMB	ENSG00000170571	False	135.46564627924616	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	STAT2	ENSG00000170581	False	71.92705665806571	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	IRF2BP1	ENSG00000170604	False	18.139704557265212	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	HOPX	ENSG00000171476	False	215.38012150584976	rev	gained_on_activation	True	False	False	False	False	False	False	True	True	True
+STAT5B	PRNP	ENSG00000171867	False	69.11365979824659	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	CYCS	ENSG00000172115	False	92.66634858040128	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	ISG20	ENSG00000172183	False	111.99016516490684	stable		False	True	True	False	True	True	True	True	True	True
+STAT5B	CEBPB	ENSG00000172216	False	5.858865057466171	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	SUCLG2	ENSG00000172340	False	48.81182047365117	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	CFL1	ENSG00000172757	False	808.0026519702307	rev	gained_on_activation	True	False	True	False	True	True	True	True	True	True
+STAT5B	PARP14	ENSG00000173193	False	120.32776739577278	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	RNF213	ENSG00000173821	False	277.8679635063168	stable		False	False	True	False	True	True	True	True	True	True
+STAT5B	NRROS	ENSG00000174004	False	32.49185367243825	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	C12orf76	ENSG00000174456	False	3.840842588713031	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	MARCKSL1	ENSG00000175130	False	20.21972343358686	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	ATAD5	ENSG00000176208	False	48.9744697938963	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	False
+STAT5B	SYNE3	ENSG00000176438	False	146.13990162867313	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	SAMD9L	ENSG00000177409	False	124.5607967452613	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	IL17RA	ENSG00000177663	False	51.09392175848516	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	ARL6IP6	ENSG00000177917	False	52.90832392282316	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+STAT5B	ODF3B	ENSG00000177989	False	2.7890212687058606	stable		False	False	False	False	False	False	False	True	True	True
+STAT5B	MAF	ENSG00000178573	False	152.23558970790626	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	TUFM	ENSG00000178952	False	146.38078844095023	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	GIMAP7	ENSG00000179144	False	409.43851136852766	stable		False	False	False	False	True	True	False	True	True	True
+STAT5B	FUT7	ENSG00000180549	False	72.56729800803859	rev	gained_on_activation	True	False	False	False	True	True	True	True	True	True
+STAT5B	MB21D2	ENSG00000180611	False	76.65921767427658	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	UBA7	ENSG00000182179	False	58.32371507827906	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	UPP1	ENSG00000183696	False	95.33323188017032	stable		False	True	True	False	True	True	False	True	True	True
+STAT5B	DENND5A	ENSG00000184014	False	9.98496531711251	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	KNTC1	ENSG00000184445	False	56.62312402485279	rev	gained_on_activation	True	False	True	False	False	True	False	False	True	False
+STAT5B	SOCS3	ENSG00000184557	False	43.11757911856304	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	SEPTIN9	ENSG00000184640	False	424.6580789708348	stable		False	True	True	False	True	True	False	True	True	True
+STAT5B	USP18	ENSG00000184979	False	25.61487877515586	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	TMEM106A	ENSG00000184988	False	13.358114712223164	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	METTL7A	ENSG00000185432	False	1.3183954449292312	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	IRF7	ENSG00000185507	False	23.54368516106195	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	ZFP36L1	ENSG00000185650	False	18.19129917056744	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	EVI2B	ENSG00000185862	False	78.12647853444898	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	ZNF75D	ENSG00000186376	False	25.769829516096127	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	GNG2	ENSG00000186469	False	189.18597468427225	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	BTN3A2	ENSG00000186470	False	117.24612698507204	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	H2AX	ENSG00000188486	False	178.51682567880593	rev	gained_on_activation	True	True	True	True	True	True	True	True	True	True
+STAT5B	NBR1	ENSG00000188554	False	80.36769115383754	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	FAM111B	ENSG00000189057	False	65.858330567738	rev	gained_on_activation	True	False	False	False	False	False	False	False	False	False
+STAT5B	EVL	ENSG00000196405	False	1128.380169013576	stable		False	True	True	False	True	True	True	True	True	True
+STAT5B	MYO18A	ENSG00000196535	False	44.11885080326032	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	H4C3	ENSG00000197061	False	381.60090253716754	rev	gained_on_activation	True	True	True	False	True	True	False	True	True	False
+STAT5B	DPP4	ENSG00000197635	False	189.707530224727	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	ZNF627	ENSG00000198551	False	3.4300182330440783	stable		False	False	True	False	False	True	False	False	True	False
+STAT5B	CD3E	ENSG00000198851	False	361.2263950465721	stable		False	True	True	False	True	True	False	True	True	True
+STAT5B	TMEM273	ENSG00000204161	False	33.561277348683284	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	LST1	ENSG00000204482	False	20.25104768780263	stable		False	False	False	False	True	True	True	True	True	True
+STAT5B	SAMD9	ENSG00000205413	False	45.78841882532963	stable		False	False	False	False	False	False	False	False	False	False
+STAT5B	LAT	ENSG00000213658	False	222.3234689513557	stable		False	False	False	False	False	False	False	False	True	False
+STAT5B	DDX3X	ENSG00000215301	False	35.69353245981272	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	LTA	ENSG00000226979	False	30.401146365886664	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	LTB	ENSG00000227507	False	4418.820138770814	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	PATL2	ENSG00000229474	False	8.211334540901312	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	NME1	ENSG00000239672	False	73.60406163705227	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	APOBEC3G	ENSG00000239713	False	156.4087341658472	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	PSMB9	ENSG00000240065	False	329.50845922034324	stable		False	True	True	True	True	True	True	True	True	True
+STAT5B	N4BP2L2	ENSG00000244754	False	110.67068221237037	stable		False	True	True	False	True	True	False	True	True	False
+STAT5B	H3C8	ENSG00000273983	False	25.03751743840772	rev	gained_on_activation	True	False	False	False	False	True	False	False	True	False

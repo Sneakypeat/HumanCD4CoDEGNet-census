@@ -1,0 +1,130 @@
+{
+ "_what": "measured null proportion and the reversal count it can explain",
+ "universe": {
+  "regulators": 617,
+  "targets": 9554,
+  "trans_tests_per_state": 4779629
+ },
+ "census_crosscheck": {
+  "both_significant_here": 83489,
+  "reversing_here": 4379,
+  "reversal_rate_here": 0.0524500233563703,
+  "published_both_significant": 83489,
+  "published_reversing": 4379,
+  "published_rate": 0.0524500233563703
+ },
+ "pi0": {
+  "Rest": {
+   "m": 4779629,
+   "grid": {
+    "0.05": 0.8797861882056889,
+    "0.1": 0.8492990657736079,
+    "0.15": 0.8294077168898649,
+    "0.2": 0.8145990515163415,
+    "0.25": 0.8030871573226012,
+    "0.3": 0.7935128736680489,
+    "0.35": 0.785937730570881,
+    "0.4": 0.7794733301127208,
+    "0.45": 0.773931502747484,
+    "0.5": 0.769586091305413,
+    "0.55": 0.7654545758444619,
+    "0.6": 0.7624540523961171,
+    "0.65": 0.7599185148948949,
+    "0.7": 0.7573565507559967,
+    "0.75": 0.7551188596437087,
+    "0.8": 0.7539309013314633,
+    "0.85": 0.7528324897183446,
+    "0.9": 0.7522069181520157,
+    "0.95": 0.7530710019543367
+   },
+   "pi0_lambda_0.5": 0.769586091305413,
+   "pi0_smoothed_upper_half": 0.7581929955996752,
+   "pi0_conservative_max": 0.8797861882056889
+  },
+  "Stim48hr": {
+   "m": 4779629,
+   "grid": {
+    "0.05": 0.8690051268128045,
+    "0.1": 0.8359965456175223,
+    "0.15": 0.8146684483620947,
+    "0.2": 0.7987834934468763,
+    "0.25": 0.7864521144493293,
+    "0.3": 0.7762879862492615,
+    "0.35": 0.7676196045920978,
+    "0.4": 0.7604334980811273,
+    "0.45": 0.7544864788763844,
+    "0.5": 0.7494146512208374,
+    "0.55": 0.7450187730749256,
+    "0.6": 0.7417489934888253,
+    "0.65": 0.7385641975858079,
+    "0.7": 0.7360536420992788,
+    "0.75": 0.7342218402306957,
+    "0.8": 0.7324292324780858,
+    "0.85": 0.7310497669728484,
+    "0.9": 0.7310609254400291,
+    "0.95": 0.7302073027006917
+   },
+   "pi0_lambda_0.5": 0.7494146512208374,
+   "pi0_smoothed_upper_half": 0.7369769325292026,
+   "pi0_conservative_max": 0.8690051268128045
+  }
+ },
+ "expected_noise_reversals": {
+  "smoothed": {
+   "pi0_Rest": 0.7581929955996752,
+   "pi0_Stim48hr": 0.7369769325292026,
+   "fdp_Rest": 0.07581929955996752,
+   "fdp_Stim48hr": 0.07369769325292026,
+   "p_at_least_one_null": 0.14392928533126614,
+   "expected_noise_reversals": 6008.25605151104,
+   "observed_reversals": 4379,
+   "observed_minus_expected": -1629.25605151104,
+   "fraction_of_observed_explained_by_noise": 1.3720612129506828,
+   "n_significant_Rest": 318792,
+   "n_significant_Stim48hr": 362160
+  },
+  "lambda_0.5": {
+   "pi0_Rest": 0.769586091305413,
+   "pi0_Stim48hr": 0.7494146512208374,
+   "fdp_Rest": 0.07695860913054131,
+   "fdp_Stim48hr": 0.07494146512208374,
+   "p_at_least_one_null": 0.14613268333062457,
+   "expected_noise_reversals": 6100.2357992952575,
+   "observed_reversals": 4379,
+   "observed_minus_expected": -1721.2357992952575,
+   "fraction_of_observed_explained_by_noise": 1.3930659509694583,
+   "n_significant_Rest": 318792,
+   "n_significant_Stim48hr": 362160
+  },
+  "conservative": {
+   "pi0_Rest": 0.8797861882056889,
+   "pi0_Stim48hr": 0.8690051268128045,
+   "fdp_Rest": 0.0879786188205689,
+   "fdp_Stim48hr": 0.08690051268128046,
+   "p_at_least_one_null": 0.16723374442135097,
+   "expected_noise_reversals": 6981.089043997085,
+   "observed_reversals": 4379,
+   "observed_minus_expected": -2602.0890439970854,
+   "fraction_of_observed_explained_by_noise": 1.5942199232694874,
+   "n_significant_Rest": 318792,
+   "n_significant_Stim48hr": 362160
+  }
+ },
+ "high_magnitude": {
+  "min|lfc|>0.25": {
+   "both_significant": 58436,
+   "reversing": 2128,
+   "reversal_rate": 0.03641590800191662
+  },
+  "min|lfc|>0.5": {
+   "both_significant": 25641,
+   "reversing": 532,
+   "reversal_rate": 0.02074802074802075
+  },
+  "min|lfc|>1.0": {
+   "both_significant": 8152,
+   "reversing": 100,
+   "reversal_rate": 0.01226692836113837
+  }
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "_what": "B5: 318/214 orientation asymmetry of the 532-edge core at regulator level",
+ "seed": 20261124,
+ "n_boot": 20000,
+ "core_rule": "kind == rev and min(|lfc_Rest|, |lfc_Stim48|) > 0.5",
+ "core": {
+  "edges": 532,
+  "lost": 318,
+  "gained": 214,
+  "regulators": 170,
+  "targets": 382,
+  "lost_share": 0.5977443609022557
+ },
+ "all_reversals": {
+  "edges": 4379,
+  "lost": 2298,
+  "lost_share": 0.5247773464261247
+ },
+ "edge_binomial_p": 7.4976325814146535e-06,
+ "regulator_cluster_boot": {
+  "lost_share_95": [
+   0.530892257500105,
+   0.6605166051660517
+  ],
+  "share_le_0.5": 0.00265
+ },
+ "target_cluster_boot": {
+  "lost_share_95": [
+   0.5414240079968708,
+   0.6521739130434783
+  ],
+  "share_le_0.5": 0.00035
+ },
+ "gee_intercept": {
+  "lost_share": 0.6009986756644121,
+  "lost_share_95": [
+   0.5441340796058846,
+   0.6552639400175886
+  ],
+  "p_vs_half": 0.0005579698562842391,
+  "working_correlation": 0.20787876379947967
+ },
+ "one_vote_per_regulator": {
+  "regulators_with_>=1_core": {
+   "regulators": 170,
+   "mostly_lost": 98,
+   "mostly_gained": 59,
+   "tied": 13,
+   "sign_test_p": 0.002317473463870318
+  },
+  "regulators_with_>=3_core": {
+   "regulators": 57,
+   "mostly_lost": 37,
+   "mostly_gained": 17,
+   "tied": 3,
+   "sign_test_p": 0.009073340339587174
+  }
+ },
+ "unweighted_mean_regulator_lost_share": {
+  "mean": 0.5888002248296367,
+  "boot_95": [
+   0.5254976677734031,
+   0.6506849491739197
+  ]
+ },
+ "influence": {
+  "drop_top_1": {
+   "dropped": [
+    "TADA2B"
+   ],
+   "edges_left": 505,
+   "lost_share": 0.5900990099009901,
+   "binomial_p": 5.944514012472105e-05
+  },
+  "drop_top_3": {
+   "dropped": [
+    "CCNC",
+    "SMARCE1",
+    "TADA2B"
+   ],
+   "edges_left": 465,
+   "lost_share": 0.5806451612903226,
+   "binomial_p": 0.000585257295433525
+  },
+  "drop_top_5": {
+   "dropped": [
+    "CCNC",
+    "SGF29",
+    "SMARCE1",
+    "STAT5B",
+    "TADA2B"
+   ],
+   "edges_left": 434,
+   "lost_share": 0.5921658986175116,
+   "binomial_p": 0.0001435430420194546
+  }
+ },
+ "top_contributors": [
+  {
+   "regulator": "TADA2B",
+   "core_n": 27,
+   "core_lost": 20,
+   "core_lost_share": 0.7407407407407407
+  },
+  {
+   "regulator": "CCNC",
+   "core_n": 22,
+   "core_lost": 18,
+   "core_lost_share": 0.8181818181818182
+  },
+  {
+   "regulator": "SMARCE1",
+   "core_n": 18,
+   "core_lost": 10,
+   "core_lost_share": 0.5555555555555556
+  },
+  {
+   "regulator": "STAT5B",
+   "core_n": 18,
+   "core_lost": 2,
+   "core_lost_share": 0.1111111111111111
+  },
+  {
+   "regulator": "SGF29",
+   "core_n": 13,
+   "core_lost": 11,
+   "core_lost_share": 0.8461538461538461
+  },
+  {
+   "regulator": "EIF4G2",
+   "core_n": 13,
+   "core_lost": 8,
+   "core_lost_share": 0.6153846153846154
+  },
+  {
+   "regulator": "TADA1",
+   "core_n": 11,
+   "core_lost": 6,
+   "core_lost_share": 0.5454545454545454
+  },
+  {
+   "regulator": "CPSF6",
+   "core_n": 11,
+   "core_lost": 5,
+   "core_lost_share": 0.45454545454545453
+  },
+  {
+   "regulator": "TAF6L",
+   "core_n": 11,
+   "core_lost": 4,
+   "core_lost_share": 0.36363636363636365
+  },
+  {
+   "regulator": "DHX36",
+   "core_n": 11,
+   "core_lost": 1,
+   "core_lost_share": 0.09090909090909091
+  }
+ ],
+ "lost_share_by_min_abs_lfc_band": {
+  "(0,0.25]": {
+   "edges": 2251,
+   "lost_share": 0.5188804975566415
+  },
+  "(0.25,0.5]": {
+   "edges": 1596,
+   "lost_share": 0.5087719298245614
+  },
+  "(0.5,1.0]": {
+   "edges": 432,
+   "lost_share": 0.5925925925925926
+  },
+  "(1.0,inf]": {
+   "edges": 100,
+   "lost_share": 0.62
+  }
+ },
+ "within_regulator_magnitude_gee": {
+  "odds_ratio_core_vs_rest": 1.58774189846881,
+  "or_95": [
+   1.2820542990909578,
+   1.966316354885129
+  ],
+  "p": 2.2626941819002558e-05
+ },
+ "within_regulator_magnitude_mantel_haenszel": {
+  "informative_regulators": 114,
+  "odds_ratio": 1.674815743829652,
+  "or_95": [
+   1.3356063319815725,
+   2.1001755596785925
+  ],
+  "p": 6.428608991138063e-06
+ },
+ "within_regulator_log_magnitude_gee": {
+  "or_per_e_fold_min_abs_lfc": 1.3674373217627833,
+  "p": 0.0015490678192453626
+ }
+}

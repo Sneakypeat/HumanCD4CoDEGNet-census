@@ -1,0 +1,67 @@
+{
+  "step": "mechanism plan step 0a: GSE140244 trajectory features (outcome-blind)",
+  "created": "2026-10-23 16:19:31 +04",
+  "inputs": {
+    "counts": {
+      "path": "results_data/independent_validation/GSE140244/GSE140244_rnaseq_gene_counts.txt.gz",
+      "sha256": "42b08f3fa46dc26a66f04cfe63453b7e50015e1244448936c6d84cbd7d0a1ae4"
+    },
+    "metadata": {
+      "path": "results_data/target_gating/gse140244_paired_donors.tsv",
+      "sha256": "d496f104644989f46bed46c5380fb5fed9265656a261d392d403ee236796bb3d"
+    }
+  },
+  "donors": 22,
+  "donor_pseudobulks_per_time": {
+    "0h": 22,
+    "2h": 22,
+    "4h": 22,
+    "8h": 22,
+    "12h": 19,
+    "24h": 22,
+    "48h": 22,
+    "72h": 22
+  },
+  "genes_nonzero": 41555,
+  "genes_after_filterByExpr": 18560,
+  "normalisation": "replicates summed per donor x time; edgeR TMM; log2 CPM prior.count 0.5",
+  "windows_hours": {
+    "slope_rest": [0, 8],
+    "slope_8": [4, 12],
+    "slope_48": [24, 72],
+    "rest_0_2": [0, 2],
+    "rest_0_4": [0, 4],
+    "late_24_48": [24, 48],
+    "late_48_72": [48, 72]
+  },
+  "primary_loadings": {
+    "Rest": "slope_rest",
+    "Stim8hr": "slope_8",
+    "Stim48hr": "slope_48"
+  },
+  "slope_sign_change": "sign(slope_rest) != sign(slope_48)",
+  "split_halves": {
+    "rule": "alternate donors in sorted Donor_ID order",
+    "A": ["TB03070100", "TB03070641", "TB03071936", "TB03072608", "TB03073189", "TB03073591", "TB03073852", "TB03074092", "TB03074178", "TB03074218", "TB03074401"],
+    "B": ["TB03070514", "TB03071454", "TB03072560", "TB03073148", "TB03073577", "TB03073798", "TB03073878", "TB03074157", "TB03074192", "TB03074315", "TB03074749"]
+  },
+  "summary": {
+    "slope_sign_change_fraction": 0.699407327586207,
+    "slope_rest_median_abs": 0.125209097987963,
+    "slope_48_median_abs": 0.0135957347087523,
+    "rho_slope_rest_vs_slope_48": -0.498802890821867,
+    "split_half_rho": {
+      "slope_rest": 0.982115241743945,
+      "slope_8": 0.95536022692447,
+      "slope_48": 0.964453176897183
+    }
+  },
+  "software": {
+    "R": "R version 4.6.1 (2026-06-24)",
+    "edgeR": "4.10.1"
+  },
+  "output": {
+    "path": "results_data/mechanism/gse140244_trajectory_features.tsv",
+    "sha256": "d549c85d7d935b166aef80bf82dfd514809c85590c879e7270789ed4f28fec2f"
+  }
+}

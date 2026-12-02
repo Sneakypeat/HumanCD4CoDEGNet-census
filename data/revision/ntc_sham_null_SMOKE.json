@@ -1,0 +1,100 @@
+{
+ "_what": "empirical reversal rate under a non-targeting sham null, estimator-matched to real perturbations",
+ "seed": 20261123,
+ "guides_per_sham": 2,
+ "n_sham_groups": 351,
+ "n_ntc_guides_common": 702,
+ "n_guides_common": 17635,
+ "n_real_genes": 200,
+ "n_target_genes": 9553,
+ "guides_per_real_gene_median": 2.0,
+ "donors": [
+  "D1",
+  "D2",
+  "D3",
+  "D4"
+ ],
+ "z_published_gate": 2.016420289755535,
+ "sham": {
+  "published_gate": {
+   "tested": 3353103,
+   "both_significant": 72450,
+   "reversing": 20765,
+   "reversal_rate": 0.28661145617667355,
+   "eligible_fraction_of_tested": 0.021606851921936187
+  },
+  "z>=2.0": {
+   "tested": 3353103,
+   "both_significant": 74605,
+   "reversing": 21477,
+   "reversal_rate": 0.2878761477112794,
+   "eligible_fraction_of_tested": 0.022249540202015864
+  },
+  "z>=2.576": {
+   "tested": 3353103,
+   "both_significant": 32386,
+   "reversing": 7027,
+   "reversal_rate": 0.21697647131476563,
+   "eligible_fraction_of_tested": 0.009658516305642862
+  },
+  "z>=3.291": {
+   "tested": 3353103,
+   "both_significant": 7531,
+   "reversing": 1902,
+   "reversal_rate": 0.25255610144735097,
+   "eligible_fraction_of_tested": 0.0022459793212436362
+  }
+ },
+ "real": {
+  "published_gate": {
+   "tested": 1910600,
+   "both_significant": 59398,
+   "reversing": 12302,
+   "reversal_rate": 0.2071113505505236,
+   "eligible_fraction_of_tested": 0.031088663247147492
+  },
+  "z>=2.0": {
+   "tested": 1910600,
+   "both_significant": 60606,
+   "reversing": 12725,
+   "reversal_rate": 0.20996270996270996,
+   "eligible_fraction_of_tested": 0.031720925363760075
+  },
+  "z>=2.576": {
+   "tested": 1910600,
+   "both_significant": 33309,
+   "reversing": 4261,
+   "reversal_rate": 0.12792338407037138,
+   "eligible_fraction_of_tested": 0.017433790432324923
+  },
+  "z>=3.291": {
+   "tested": 1910600,
+   "both_significant": 9453,
+   "reversing": 1168,
+   "reversal_rate": 0.12355865862689093,
+   "eligible_fraction_of_tested": 0.004947660420810217
+  }
+ },
+ "excess": {
+  "published_gate": {
+   "real_minus_sham_rate": -0.07950010562614995,
+   "expected_noise_reversals_at_real_eligibility": 17024.147273982057,
+   "observed_minus_expected": -4722.1472739820565
+  },
+  "z>=2.0": {
+   "real_minus_sham_rate": -0.07791343774856943,
+   "expected_noise_reversals_at_real_eligibility": 17447.0218081898,
+   "observed_minus_expected": -4722.021808189798
+  },
+  "z>=2.576": {
+   "real_minus_sham_rate": -0.08905308724439426,
+   "expected_noise_reversals_at_real_eligibility": 7227.269283023528,
+   "observed_minus_expected": -2966.2692830235283
+  },
+  "z>=3.291": {
+   "real_minus_sham_rate": -0.12899744282046005,
+   "expected_noise_reversals_at_real_eligibility": 2387.412826981809,
+   "observed_minus_expected": -1219.4128269818088
+  }
+ }
+}

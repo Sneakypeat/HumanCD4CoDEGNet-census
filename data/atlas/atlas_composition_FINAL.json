@@ -1,0 +1,14 @@
+{
+  "SOURCE": "atlas_edge_composition.csv.gz; identity-safe v2 table rebuilt from all-guide July Shapley arrays; see atlas_edge_composition_manifest.json",
+  "analysis_version": "fig3-composition-v2.0.0",
+  "n_rev_edges_tested": 4102,
+  "n_rev_edges_in_8h_scope": 4377,
+  "n_rev_edges_missing_paired_composition": 275,
+  "real_median_abs_composition": 0.016858217306435108,
+  "zeroinfo_median_abs_composition": 0.008186910301446915,
+  "real_over_zeroinfo": 2.059167217632233,
+  "median_rev_minmag": 0.23836458382890913,
+  "composition_x_below_endpoint": 14.139370699529467,
+  "n_that_could_flip": 0,
+  "defensible_claim": "Measured state redistribution is about 2.1x its random-state floor but its median composition magnitude is 14.1x below the weaker reversal endpoint; none of 4,102 scored reversals can be crossed by measured composition. This is a falsification control, not a causal mediation estimate."
+}

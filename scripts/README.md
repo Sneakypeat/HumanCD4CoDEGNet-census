@@ -2,7 +2,7 @@
 
 ## What to run
 
-Ten entry points. Each is self-documenting; read its header for the analysis
+Fifteen entry points. Each is self-documenting; read its header for the analysis
 it performs, its inputs, and any cost warning.
 
 ```bash
@@ -17,7 +17,19 @@ python scripts/figureS1.py         # Supplementary Figure S1
 python scripts/figureS2.py         # Supplementary Figure S2
 python scripts/figureS3.py         # Supplementary Figure S3
 python scripts/figureS5.py         # Supplementary Figure S5
+python scripts/figureS6.py         # Supplementary Figure S6
+python scripts/figureS7.py         # Supplementary Figure S7
+python scripts/revision/fig_replication_support.py    # Supplementary Figure S8
+python scripts/revision/fig_b8_alt_normalisation.py   # Supplementary Figure S9
+python scripts/revision/fig_null_model_workflow.py    # Supplementary Figure S10
 ```
+
+The analyses added in revision are in `revision/` (see its README for which of
+them run from the committed data), the mechanism tests M22 to M24 behind
+Supplementary Figure S6 are in `mechanism/`, and the comparison of state and
+donor variation behind Supplementary Figure S7 is in `donor_stability/`.
+`regulator_universe.py` and `figure_overlap_check.py` are helpers those scripts
+import.
 
 Supplementary Figure S4 has no renderer of its own: it is the published output
 of the enrichment job in `hpc/`, whose result is committed under

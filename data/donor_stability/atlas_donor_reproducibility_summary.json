@@ -1,0 +1,78 @@
+{
+ "_what": "atlas cross-donor reproducibility of regulator maps (strong perturbations, >= 50 DE genes)",
+ "Rest": {
+  "n_perturbations": 1313,
+  "donor_correlation_all_mean": {
+   "q25": 0.06,
+   "median": 0.115,
+   "q75": 0.18
+  },
+  "donor_correlation_all_min": {
+   "q25": 0.015,
+   "median": 0.076,
+   "q75": 0.146
+  },
+  "donor_correlation_hits_mean": {
+   "q25": 0.53,
+   "median": 0.715,
+   "q75": 0.798
+  },
+  "donor_correlation_hits_min": {
+   "q25": 0.42,
+   "median": 0.648,
+   "q75": 0.761
+  }
+ },
+ "Stim48hr": {
+  "n_perturbations": 1318,
+  "donor_correlation_all_mean": {
+   "q25": 0.076,
+   "median": 0.126,
+   "q75": 0.188
+  },
+  "donor_correlation_all_min": {
+   "q25": 0.037,
+   "median": 0.093,
+   "q75": 0.156
+  },
+  "donor_correlation_hits_mean": {
+   "q25": 0.659,
+   "median": 0.76,
+   "q75": 0.816
+  },
+  "donor_correlation_hits_min": {
+   "q25": 0.582,
+   "median": 0.715,
+   "q75": 0.785
+  }
+ },
+ "Stim8hr": {
+  "n_perturbations": 1361,
+  "donor_correlation_all_mean": {
+   "q25": 0.068,
+   "median": 0.129,
+   "q75": 0.199
+  },
+  "donor_correlation_all_min": {
+   "q25": 0.027,
+   "median": 0.096,
+   "q75": 0.165
+  },
+  "donor_correlation_hits_mean": {
+   "q25": 0.567,
+   "median": 0.731,
+   "q75": 0.809
+  },
+  "donor_correlation_hits_min": {
+   "q25": 0.483,
+   "median": 0.686,
+   "q75": 0.779
+  }
+ },
+ "paper_reversal_holdout_fig1g": {
+  "unique_edges": 166,
+  "regulators": 26,
+  "reproduced_both_signs": 0.7651,
+  "null_mean": 0.0233
+ }
+}

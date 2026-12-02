@@ -1,0 +1,166 @@
+{
+ "_what": "M24 co-activator promoter logic, pre-specified",
+ "prespec_sha256": "aca032c5e552d848ab6f7bb76c16188e9d8420ecdd94286db34a942e6e061449",
+ "seed": 20261024,
+ "regulators": [
+  "CCNC",
+  "TADA2B",
+  "SGF29",
+  "SUPT7L",
+  "TAF6L",
+  "SUPT20H",
+  "TADA1"
+ ],
+ "coverage": {
+  "edges_all": 12463,
+  "edges_with_features": 10702
+ },
+ "promoter_annotated_genes": 11344,
+ "primary": {
+  "TATA": {
+   "observed": 1.2777084624354653,
+   "null_median": 0.9960705143595514,
+   "p_two_sided": 0.026197380261973803,
+   "reversal_mean": 0.09962049335863378,
+   "stable_mean": 0.0794983416252073,
+   "holm_p": 0.026197380261973803
+  },
+  "no_CGI": {
+   "observed": 1.6697374435739296,
+   "null_median": 1.0003905557775823,
+   "p_two_sided": 0.00019998000199980003,
+   "reversal_mean": 0.174573055028463,
+   "stable_mean": 0.12075041459369817,
+   "holm_p": 0.0005999400059994001
+  },
+  "burst": {
+   "observed": 0.33398414311059965,
+   "null_median": -0.018995774282645816,
+   "p_two_sided": 0.00019998000199980003,
+   "reversal_mean": 1.191480265435059,
+   "stable_mean": 0.8574961223244593,
+   "holm_p": 0.0005999400059994001
+  },
+  "n_edges": 10702,
+  "n_reversals": 1054
+ },
+ "sensitivity_induction_tertile": {
+  "TATA": {
+   "observed": 1.2543885436816464,
+   "null_median": 1.0007567711231848,
+   "p_two_sided": 0.045995400459954004,
+   "reversal_mean": 0.09962049335863378,
+   "stable_mean": 0.0794983416252073,
+   "holm_p": 0.045995400459954004
+  },
+  "no_CGI": {
+   "observed": 1.654716832767235,
+   "null_median": 0.993506402096667,
+   "p_two_sided": 0.00019998000199980003,
+   "reversal_mean": 0.174573055028463,
+   "stable_mean": 0.12075041459369817,
+   "holm_p": 0.0005999400059994001
+  },
+  "burst": {
+   "observed": 0.33398414311059965,
+   "null_median": 0.05102049352417032,
+   "p_two_sided": 0.00019998000199980003,
+   "reversal_mean": 1.191480265435059,
+   "stable_mean": 0.8574961223244593,
+   "holm_p": 0.0005999400059994001
+  },
+  "n_edges": 10702,
+  "n_reversals": 1054
+ },
+ "secondary": {
+  "CCNC_only": {
+   "TATA": {
+    "observed": 0.7090762295633453,
+    "null_median": 0.9681855621360612,
+    "p_two_sided": 0.23877612238776122,
+    "reversal_mean": 0.06451612903225806,
+    "stable_mean": 0.09353348729792148,
+    "holm_p": 0.47035296470352966
+   },
+   "no_CGI": {
+    "observed": 1.3023862238247796,
+    "null_median": 1.0064833851579635,
+    "p_two_sided": 0.23517648235176483,
+    "reversal_mean": 0.13306451612903225,
+    "stable_mean": 0.12124711316397228,
+    "holm_p": 0.47035296470352966
+   },
+   "burst": {
+    "observed": 0.3994278788873775,
+    "null_median": -0.041276959997521956,
+    "p_two_sided": 0.00019998000199980003,
+    "reversal_mean": 1.321778843022115,
+    "stable_mean": 0.9223509641347374,
+    "holm_p": 0.0005999400059994001
+   },
+   "n_edges": 1114,
+   "n_reversals": 248
+  },
+  "SAGA_only": {
+   "TATA": {
+    "observed": 1.441789472335532,
+    "null_median": 1.0007480427418118,
+    "p_two_sided": 0.0035996400359964,
+    "reversal_mean": 0.11042183622828784,
+    "stable_mean": 0.07811432475518106,
+    "holm_p": 0.0035996400359964
+   },
+   "no_CGI": {
+    "observed": 1.7518542125731382,
+    "null_median": 0.9941335090264596,
+    "p_two_sided": 0.00019998000199980003,
+    "reversal_mean": 0.18734491315136476,
+    "stable_mean": 0.12070143475290367,
+    "holm_p": 0.0005999400059994001
+   },
+   "burst": {
+    "observed": 0.3002876605818433,
+    "null_median": -0.03909325610064479,
+    "p_two_sided": 0.00019998000199980003,
+    "reversal_mean": 1.1513883954082724,
+    "stable_mean": 0.8511007348264291,
+    "holm_p": 0.0005999400059994001
+   },
+   "n_edges": 9588,
+   "n_reversals": 806
+  }
+ },
+ "target_level_descriptive_lost_vs_gained": {
+  "lost": {
+   "n_with_features": 309,
+   "TATA_pct": 12.944983818770226,
+   "CGI_pct": 83.81877022653723,
+   "burst_median": 1.38836874323869,
+   "net_0_48_median": 0.6159958783368298,
+   "peak_time_h_counts": {
+    "2": 52,
+    "4": 69,
+    "8": 50,
+    "12": 32,
+    "24": 40,
+    "48": 66
+   }
+  },
+  "gained": {
+   "n_with_features": 242,
+   "TATA_pct": 11.15702479338843,
+   "CGI_pct": 86.77685950413223,
+   "burst_median": 0.8270857005445307,
+   "net_0_48_median": 0.30187269907654013,
+   "peak_time_h_counts": {
+    "2": 59,
+    "4": 27,
+    "8": 17,
+    "12": 16,
+    "24": 35,
+    "48": 88
+   }
+  }
+ },
+ "decision": "difference at co-activator reversal targets in: TATA, no_CGI, burst"
+}

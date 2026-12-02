@@ -1,0 +1,129 @@
+{
+  "gate": "atlas_state_panel",
+  "passed": true,
+  "var_space": {
+    "n_var": 18130,
+    "rest_order_sha1": "60116fe5d5597af72a7af50a8f6cbb9720560ef2",
+    "stim_order_sha1": "2942671d0610be69789ccab1b86348b8c49f808a",
+    "orders_identical": false,
+    "note": "orders differ -> positional indexing across shards would silently produce a fully-populated wrong matrix. All access is by var string."
+  },
+  "census": {
+    "sha256": "b2c0fc1bf9dd0e8df7ea46073da87ecf1925ae7ec07d2391d959f1f2b65ed969",
+    "n_edges": 83397,
+    "kind_counts": {
+      "stable": 79030,
+      "rev": 4367
+    },
+    "n_targets": 9553,
+    "n_regulators": 614
+  },
+  "perturbed": {
+    "raw_shards": {
+      "n_union_ensg": 12703,
+      "n_intersection_ensg": 11209,
+      "all_shards_identical": false,
+      "per_file": {
+        "D1_Rest.assigned_guide.h5ad": {
+          "n_ensg": 12092
+        },
+        "D1_Stim48hr.assigned_guide.h5ad": {
+          "n_ensg": 12162
+        },
+        "D2_Rest.assigned_guide.h5ad": {
+          "n_ensg": 12062
+        },
+        "D2_Stim48hr.assigned_guide.h5ad": {
+          "n_ensg": 12074
+        },
+        "D3_Rest.assigned_guide.h5ad": {
+          "n_ensg": 11943
+        },
+        "D3_Stim48hr.assigned_guide.h5ad": {
+          "n_ensg": 11831
+        },
+        "D4_Rest.assigned_guide.h5ad": {
+          "n_ensg": 12408
+        },
+        "D4_Stim48hr.assigned_guide.h5ad": {
+          "n_ensg": 12414
+        }
+      }
+    },
+    "de_stats_n_union_ensg": 11407,
+    "de_stats_per_file": {
+      "GWCD4i.DE_stats.by_guide.h5mu": {
+        "n_found": 22737,
+        "n_ensg": 11367
+      },
+      "GWCD4i.DE_stats.by_donors.h5mu": {
+        "n_found": 5182,
+        "n_ensg": 2591
+      }
+    },
+    "n_de_stats_ids_absent_from_raw_shards": 14,
+    "de_stats_ids_absent_from_raw_shards": [
+      "ENSG00000125354",
+      "ENSG00000157654",
+      "ENSG00000167524",
+      "ENSG00000205670",
+      "ENSG00000249459",
+      "ENSG00000275895",
+      "ENSG00000276085",
+      "ENSG00000288825",
+      "ENSG00000289731",
+      "ENSG00000292366",
+      "ENSG00000292373",
+      "ENSG00000293428",
+      "ENSG00000293495",
+      "ENSG00000310560"
+    ],
+    "note": "Guard 2 excludes the union of raw-shard and DE-stat perturbation IDs. The DE-stat union is a selected subset but contains a small set of IDs absent from these raw shards; they are reported and conservatively excluded."
+  },
+  "exclusion": {
+    "n_census_union": 9579,
+    "n_perturbed_raw_union": 12703,
+    "n_perturbed_all_union": 12717,
+    "n_mt": 12,
+    "puror_excluded": true,
+    "n_excluded_total": 12337,
+    "n_candidate_pre_expression_filter": 5793
+  },
+  "expression_audit": {
+    "n_ntc_rest": 60000,
+    "n_ntc_stim": 60000,
+    "n_guarded_panel_genes": 5793,
+    "n_above_mean_cp10k": {
+      "0.01": 366,
+      "0.05": 107,
+      "0.1": 73,
+      "0.5": 22
+    },
+    "note": "Audit only. Pseudobulk baseMean has no fixed per-cell CP10K conversion. The score's fold-specific marker filter supplies the expression gate."
+  },
+  "markers": {
+    "criterion": "|mean log1p(CP10K) Stim - Rest| >= 0.15 AND train mean >= 0.05",
+    "n_markers_on_fit_half": 22,
+    "note": "The MARKER filters are distinct from the baseMean>=10 PANEL filter; both are carried separately. The brief conflates them."
+  },
+  "separation": {
+    "CROSS_FITTED_cliffs_delta_stim_vs_rest": 0.8641804323471616,
+    "cross_fitted_ntc_rest_score_mean": -0.2706698477268219,
+    "cross_fitted_ntc_stim_score_mean": 0.2689248323440552,
+    "cross_fitted_gap": 0.5395946502685547,
+    "in_sample_gap_DO_NOT_GATE_ON_THIS": 0.5399645566940308,
+    "in_sample_inflation_factor": 1.0006855726242065,
+    "threshold": 0.6,
+    "note": "Split-half cross-fit within the donor pair. Separation, not gene count, is what determines whether composition is estimable. The in-sample figure is emitted only to show the overfitting inflation and is NOT gated on. The definitive number is the leave-one-donor-out separation from `atlas_decompose.py fit`."
+  },
+  "panel": {
+    "n_genes": 5793,
+    "sha256_of_sorted_ensg": "1575a2f463f518a7a416add24e7b63a7c90b39f75dbfec6e13b1e6a732cb78f7",
+    "path": "$HOME/projects/codeg_atlas/work/atlas_state_panel.txt"
+  },
+  "_copy_note": {
+    "source": "cluster work/atlas_state_panel.json, written by gate job 395235 on 2026-07-17",
+    "source_md5": "29a024b12b7279e1b4c0aeba1434e342",
+    "edit": "home-directory prefix replaced by $HOME; no other change"
+  }
+}

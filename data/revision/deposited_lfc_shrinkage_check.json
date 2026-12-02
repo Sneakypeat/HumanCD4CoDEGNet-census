@@ -1,0 +1,23 @@
+{
+ "_what": "R2.1 point 5: shrinkage status of the deposited log2 fold changes",
+ "wald_identity": {
+  "rows_sampled": 1500,
+  "cells_tested": 15422921,
+  "zscore_equals_logfc_over_se_max_abs_diff": 0.0,
+  "p_rebuilt_vs_deposited_median_rel_diff": 3.368748182409631e-16,
+  "p_rebuilt_vs_deposited_q999_rel_diff": 1.32831605000143e-13,
+  "p_rebuilt_vs_deposited_max_rel_diff": 1.9921493415403275e-12,
+  "share_rel_diff_below_1e-6": 1.0
+ },
+ "low_count_fan": {
+  "median_abs_lfc_lowest_decile_baseMean": 0.4095123631011894,
+  "median_abs_lfc_highest_decile_baseMean": 0.0483701451962501,
+  "median_se_lowest_decile_baseMean": 0.8445221199748468,
+  "median_se_highest_decile_baseMean": 0.0657884262203813
+ },
+ "census_matches_deposited": {
+  "endpoints_matched": 600,
+  "max_abs_diff_lfc": 4.440892098500626e-16,
+  "max_abs_diff_se": 0.0
+ }
+}

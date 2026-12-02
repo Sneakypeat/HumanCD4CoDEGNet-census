@@ -1,0 +1,30 @@
+{
+ "_what": "M23 timing model, pre-specified",
+ "prespec_sha256": "aca032c5e552d848ab6f7bb76c16188e9d8420ecdd94286db34a942e6e061449",
+ "seed": 20261024,
+ "n_regulators": 617,
+ "n_genes": 10095,
+ "scored_edges": 82477,
+ "scored_reversals": 4331,
+ "B_nullA": 10000,
+ "B_nullB": 1000,
+ "statistics": {
+  "P1_excess_reversal_rate": {
+   "observed": 0.018262416246141507,
+   "nullA_mean": 0.009508765867799062,
+   "nullA_p": 9.999000099990002e-05,
+   "nullB_mean": 0.0009794022278399278,
+   "nullB_p": 0.000999000999000999
+  },
+  "P2_orientation_concordance": {
+   "observed": 0.6338028169014085,
+   "nullA_mean": 0.5085249595936273,
+   "nullA_p": 9.999000099990002e-05,
+   "nullB_mean": 0.5713925190487186,
+   "nullB_p": 0.000999000999000999
+  }
+ },
+ "regulators_with_displacement_sign_flip_descriptive": 393,
+ "decision": "H1 SUPPORTED: timing predicts which edges reverse and their orientation",
+ "runtime_s": 134
+}

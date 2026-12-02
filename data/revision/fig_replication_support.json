@@ -1,0 +1,265 @@
+{
+ "a": [
+  {
+   "row": "Significant at one endpoint or more",
+   "arm": "rev",
+   "rate": 0.3333333333333333,
+   "ci": [
+    0.2293,
+    0.4238
+   ]
+  },
+  {
+   "row": "Significant at one endpoint or more",
+   "arm": "stable",
+   "rate": 0.44027517198248906,
+   "ci": [
+    0.3291,
+    0.536
+   ]
+  },
+  {
+   "row": "Significant at both endpoints",
+   "arm": "rev",
+   "rate": 0.055784865540963104,
+   "ci": [
+    0.0201,
+    0.0931
+   ]
+  },
+  {
+   "row": "Significant at both endpoints",
+   "arm": "stable",
+   "rate": 0.18048780487804877,
+   "ci": [
+    0.1083,
+    0.2522
+   ]
+  },
+  {
+   "row": "Both signs recur, among those",
+   "arm": "rev",
+   "rate": 0.9126,
+   "ci": [
+    0.8324,
+    0.9373
+   ]
+  },
+  {
+   "row": "Both signs recur, among those",
+   "arm": "stable",
+   "rate": 0.9986,
+   "ci": [
+    0.9963,
+    1.0
+   ]
+  },
+  {
+   "row": "Both signs recur, no significance required",
+   "arm": "rev",
+   "rate": 0.5585,
+   "ci": [
+    0.4842,
+    0.619
+   ]
+  },
+  {
+   "row": "Both signs recur, no significance required",
+   "arm": "stable",
+   "rate": 0.7468,
+   "ci": [
+    0.6794,
+    0.7981
+   ]
+  }
+ ],
+ "b": {
+  "n_rev": 3595,
+  "n_stable": 63455,
+  "rho_rev": 0.8527803005850328,
+  "same_direction_rev": 0.9897079276773296,
+  "clip": 3.0100741103291537
+ },
+ "c": [
+  {
+   "stratum": ">0.0",
+   "pairs": 3548,
+   "rev": {
+    "rate": 0.9151634723788049,
+    "ci95": [
+     0.8805378364248675,
+     0.9426794375425459
+    ]
+   },
+   "stable": {
+    "rate": 0.9185456595264938,
+    "ci95": [
+     0.8879335373509103,
+     0.942614618995938
+    ]
+   }
+  },
+  {
+   "stratum": ">0.25",
+   "pairs": 1471,
+   "rev": {
+    "rate": 0.91162474507138,
+    "ci95": [
+     0.881111859231487,
+     0.9381455036924253
+    ]
+   },
+   "stable": {
+    "rate": 0.920462270564242,
+    "ci95": [
+     0.891302210952191,
+     0.9429323147392362
+    ]
+   }
+  },
+  {
+   "stratum": ">0.5",
+   "pairs": 296,
+   "rev": {
+    "rate": 0.8378378378378378,
+    "ci95": [
+     0.7649071207430341,
+     0.8988828805491694
+    ]
+   },
+   "stable": {
+    "rate": 0.9087837837837838,
+    "ci95": [
+     0.8649715920959185,
+     0.9453634839993715
+    ]
+   }
+  },
+  {
+   "stratum": ">1.0",
+   "pairs": 44,
+   "rev": {
+    "rate": 0.7727272727272727,
+    "ci95": [
+     0.6136363636363636,
+     0.9062681686046511
+    ]
+   },
+   "stable": {
+    "rate": 0.9318181818181818,
+    "ci95": [
+     0.86,
+     1.0
+    ]
+   }
+  }
+ ],
+ "d": {
+  "n_edges": 8707,
+  "spearman_z": 0.9534961187100764,
+  "clip": 11.244002018401211
+ },
+ "e": [
+  {
+   "stratum": "minmag>0.0",
+   "level": "matched",
+   "pairs": 234,
+   "rev": 0.47435897435897434,
+   "stable": 0.21367521367521367
+  },
+  {
+   "stratum": "minmag>0.0",
+   "level": "matched_L3",
+   "pairs": 234,
+   "rev": 0.19658119658119658,
+   "stable": 0.05982905982905983
+  },
+  {
+   "stratum": "minmag>0.25",
+   "level": "matched",
+   "pairs": 169,
+   "rev": 0.4970414201183432,
+   "stable": 0.16568047337278108
+  },
+  {
+   "stratum": "minmag>0.25",
+   "level": "matched_L3",
+   "pairs": 169,
+   "rev": 0.23668639053254437,
+   "stable": 0.0650887573964497
+  },
+  {
+   "stratum": "minmag>0.5",
+   "level": "matched",
+   "pairs": 41,
+   "rev": 0.4146341463414634,
+   "stable": 0.0975609756097561
+  },
+  {
+   "stratum": "minmag>0.5",
+   "level": "matched_L3",
+   "pairs": 41,
+   "rev": 0.2682926829268293,
+   "stable": 0.0
+  }
+ ],
+ "f": [
+  {
+   "subset": "All 4,379",
+   "check": "guides",
+   "counts": {
+    "agree": 3283,
+    "discordant": 312,
+    "not evaluable": 784
+   }
+  },
+  {
+   "subset": "All 4,379",
+   "check": "mixed model",
+   "counts": {
+    "supported": 4067,
+    "fitted, not supported": 290,
+    "no fit": 22
+   },
+   "both_checks": 3166
+  },
+  {
+   "subset": "532 (> 0.5)",
+   "check": "guides",
+   "counts": {
+    "agree": 260,
+    "discordant": 55,
+    "not evaluable": 217
+   }
+  },
+  {
+   "subset": "532 (> 0.5)",
+   "check": "mixed model",
+   "counts": {
+    "supported": 462,
+    "fitted, not supported": 66,
+    "no fit": 4
+   },
+   "both_checks": 249
+  },
+  {
+   "subset": "100 (> 1.0)",
+   "check": "guides",
+   "counts": {
+    "agree": 40,
+    "discordant": 15,
+    "not evaluable": 45
+   }
+  },
+  {
+   "subset": "100 (> 1.0)",
+   "check": "mixed model",
+   "counts": {
+    "supported": 75,
+    "fitted, not supported": 25,
+    "no fit": 0
+   },
+   "both_checks": 36
+  }
+ ]
+}
