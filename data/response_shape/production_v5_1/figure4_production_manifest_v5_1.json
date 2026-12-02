@@ -15,7 +15,7 @@
     },
     "final_gather_custody_closure": {
       "filename": "final_gather_custody_closure_v5_1.json",
-      "sha256": "1d63ee9c88c4b078a2d57f510257733394a4687b8d7f65f43c29aa945d742b53"
+      "sha256": "cec5889d7adcb09b998fbcc70a4cc9ed9ed2f54aca5b20457845e177e86b8ad4"
     },
     "gather_report": {
       "filename": "gather_report_v5_1.json",
@@ -47,7 +47,7 @@
   "estimator_sha256": "9a127c5067b4c1283dcf1d399ea0a26969b76ac04f0c8ae2c5c8528ee5664718",
   "extractor_entry_sha256": "740e775067cedab3d41a2273c1861885216163ed4d39c368c145975203be2248",
   "figure4_gate_pass": true,
-  "final_custody_closure_sha256": "1d63ee9c88c4b078a2d57f510257733394a4687b8d7f65f43c29aa945d742b53",
+  "final_custody_closure_sha256": "cec5889d7adcb09b998fbcc70a4cc9ed9ed2f54aca5b20457845e177e86b8ad4",
   "frozen_census_sha256": "0d753121d0e6e69313acd20b29e3431f01ad083a9f3515598f8e2d83775298ad",
   "gather_sha256": "c8902ccc9b3546d2ba9d0a8df517564e47d410e6b232c566c946076076beca77",
   "input_shard_manifest_sha256": {

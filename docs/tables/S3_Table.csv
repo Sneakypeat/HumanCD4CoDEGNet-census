@@ -4,7 +4,7 @@ tier,regulator,target,log2FC_Rest,log2FC_Stim48h,evidence,panel_role
 2 · Confirmatory,MED24 (Mediator),LTA (ELISA),-0.57,+0.85,core · Arce-recurrent,secreted cytokine
 2 · Confirmatory,MED12 (Mediator·CDK8),CD68 (flow),+1.19,-1.13,core · Arce-recurrent,MED12 baseline-rate check
 2 · Confirmatory,BATF (TF),AHR (qPCR),+0.55,-0.64,core · Arce-recurrent,immunoregulatory target
-3 · Co-activator (untested),CCNC (CDK8 cyclin),CCR5 (flow),+0.88,-1.37,core · top per-edge inverter,novel; CCR5 panel
+3 · Co-activator (untested),CCNC (CDK8 cyclin),CCR5 (flow),+0.88,-1.37,core · top per-edge reverser,novel; CCR5 panel
 3 · Co-activator (untested),CCNC (CDK8 cyclin),CCR1 (flow),+1.52,-1.13,core,novel
 3 · Co-activator (untested),TADA2B (SAGA),CCR7 (flow),-1.23,+1.72,core · SAGA absent from Arce,novel; CCR7 panel
 3 · Co-activator (untested),TAF6L (SAGA),CCR7 (flow),-1.17,+1.61,core · SAGA absent from Arce,novel; CCR7 panel

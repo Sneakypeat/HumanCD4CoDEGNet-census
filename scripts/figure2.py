@@ -4153,7 +4153,7 @@ def init_fig_signed_kegg_transition_heatmap_1d_exploratory():
     OUT_PNG = ROOT / "figures_final" / "diagnostics" / "Fig_signed_kegg_transition_heatmap_1D_exploratory.png"
     
     EXPECTED_SHA256 = {
-        SIGNED_JSON: "1c1aa3fc6916114e90cbca0594111dc0419e38971ed10e57232ae12fcb390f90",
+        SIGNED_JSON: "e5fec622d5174407063f8a0a26b8c528da7e7cdbfa71417627fd82e3258423df",
         SIGNED_TERMS: "33bcd8fc5949b48be940c45525515e9d5e62376e503bdb8e79f6442f5bd18f5d",
         FILTERED_ORA: "6904b877e3f04cfa874f08aee1a70403bd546b1c8d8df48a8e62732a1b1667f4",
         FILTERED_ORA_MANIFEST: "5485572369e2e28ca21c4df34942899f2884fdeef589aa02c8d57173efe6386a",
