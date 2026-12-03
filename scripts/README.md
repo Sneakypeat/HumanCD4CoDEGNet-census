@@ -6,7 +6,7 @@ Fifteen entry points. Each is self-documenting; read its header for the analysis
 it performs, its inputs, and any cost warning.
 
 ```bash
-./scripts/setup_after_clone.sh     # once, restores file modes Git cannot store
+./scripts/setup_after_clone.sh     # optional, marks the frozen Figure 4 bundle read-only
 
 python scripts/census.py           # shared census, needed by Figures 1-4
 python scripts/figure1.py          # Figure 1
@@ -31,9 +31,13 @@ donor variation behind Supplementary Figure S7 is in `donor_stability/`.
 `regulator_universe.py` and `figure_overlap_check.py` are helpers those scripts
 import.
 
-Supplementary Figure S4 has no renderer of its own: it is the published output
-of the enrichment job in `hpc/`, whose result is committed under
-`data/census/broad_alltarget_kegg_go_rank_enrichment_v2/`.
+Supplementary Figure S4 (`figures/FigS4.pdf`) has a renderer, `figureS4.py`, but
+it is not in the list above because it does not run from a clone. It fails closed
+unless the enrichment run's checksum ledger is bound to a passing independent
+audit of a full replay (`independent_audit_v2.json`), and that audit is written
+by the cluster job in `hpc/enrichment_permutation_banks.sbatch`, not committed.
+The run's outputs the renderer reads are committed under
+`data/census/broad_alltarget_kegg_go_rank_enrichment_v2/production_v2/`.
 
 `hpc/` documents the analyses that ran on a cluster. Their compact outputs are
 committed, so the figure renderers do not require cluster access. Re-running

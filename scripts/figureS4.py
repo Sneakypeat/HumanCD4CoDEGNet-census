@@ -4,12 +4,13 @@
 The script is deliberately fail closed. It does not accept the exploratory v1 result and writes
 nothing unless the v2 production checksum ledger is bound to a passing independent full replay.
 
-Inputs. The run directory given by CODEG_ENRICHMENT_DIR, or by default
-data/census/broad_alltarget_kegg_go_rank_enrichment_v2/production_v2, must hold the
-complete v2 production output. Only 01_terms.tsv is redistributed here: the two
-permutation null banks are 803 MB and are regenerated, with their checksum ledger, by
-scripts/hpc/enrichment_permutation_banks.sbatch. Run that first, then point this script
-at its output directory.
+Inputs. The analysis directory given by CODEG_ENRICHMENT_DIR, or by default
+data/census/broad_alltarget_kegg_go_rank_enrichment_v2, must hold the v2 production run
+(production_v2/, with its SHA256SUMS.txt ledger) and independent_audit_v2.json, the audit
+bound to that ledger. Every file of the run except the two permutation null banks (198 MB
+each) is redistributed here; the audit is not, so this script does not run from a clone.
+Both are written by scripts/hpc/enrichment_permutation_banks.sbatch. Run that first, then
+point this script at its analysis directory.
 
 The figure ships as figures/FigS4.pdf; this renderer writes the same bytes under its own
 candidate name, which the manuscript carries renumbered as S4.

@@ -85,7 +85,10 @@ from the network-adjusted enrichment run in
 that run is committed except the two permutation null banks, which are 198 MB each and
 are regenerated with their checksum ledger by
 [`scripts/hpc/enrichment_permutation_banks.sbatch`](scripts/hpc/enrichment_permutation_banks.sbatch).
-Point the renderer at a completed run with `CODEG_ENRICHMENT_DIR`. The cluster command for
+The renderer fails closed unless the run's checksum ledger is bound to a passing independent
+audit (`independent_audit_v2.json`), which the same cluster job writes and which is not
+committed, so it renders only from a completed cluster run: point it at that run's analysis
+directory with `CODEG_ENRICHMENT_DIR`. The published figure is `figures/FigS4.pdf`. The cluster command for
 the full-atlas audit and its 20,000-permutation coherence test is documented in
 `scripts/hpc/rna_content_normalisation.sbatch`.
 
