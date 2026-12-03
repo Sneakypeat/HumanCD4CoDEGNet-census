@@ -72,7 +72,7 @@ Each script's header states its inputs, outputs and the question it answers. The
 | `target_adjusted_coherence.py` | Target-level directional coherence after adjustment for target properties | yes |
 | `orientation_asymmetry_regulator_level.py` | Orientation asymmetry of the high-magnitude reversals at the regulator level | yes |
 | `decomposition_attrition.py`, `decomposition_calibration.py` | Attrition and matched technical envelopes for the single-cell decomposition. They import the frozen Figure 4 response-shape builder, which is not in this repository; they are kept as the record of the computation | no |
-| `truncated_powerlaw_lrt.py` | Pure against exponentially truncated power law on the degree tails | yes |
+| `truncated_powerlaw_lrt.py` | Pure against exponentially truncated power law on the degree tails | yes; every input is committed, but its rerun from a fresh copy (several hours per family, on a cluster) has not finished, so it is not yet covered by the reproduction statement above |
 
 ## Other
 
