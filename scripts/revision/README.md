@@ -72,7 +72,7 @@ Each script's header states its inputs, outputs and the question it answers. The
 | `target_adjusted_coherence.py` | Target-level directional coherence after adjustment for target properties | yes |
 | `orientation_asymmetry_regulator_level.py` | Orientation asymmetry of the high-magnitude reversals at the regulator level | yes |
 | `decomposition_attrition.py`, `decomposition_calibration.py` | Attrition and matched technical envelopes for the single-cell decomposition. They import the frozen Figure 4 response-shape builder, which is not in this repository; they are kept as the record of the computation | no |
-| `truncated_powerlaw_lrt.py` | Pure against exponentially truncated power law on the degree tails | yes; every input is committed, but its rerun from a fresh copy (several hours per family, on a cluster) has not finished, so it is not yet covered by the reproduction statement above |
+| `truncated_powerlaw_lrt.py` | Pure against exponentially truncated power law on the degree tails | yes, with one difference. The committed file was written with fewer replicates than the script's defaults: `--families regulator --boot 1000 --e2e 200`, then `--families target --boot 500 --e2e 0` and `--families reversal --boot 500 --e2e 0`. Rerun from a fresh copy with those settings (several hours per family, on a cluster), every bootstrap count, p-value and likelihood ratio is identical. The fitted cutoff parameters of the reversal family agree to 9 × 10⁻⁹ relative, which is the optimizer's precision but outside the 10⁻⁹ tolerance used for the other scripts |
 
 ## Other
 
