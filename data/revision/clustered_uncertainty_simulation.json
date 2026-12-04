@@ -1,0 +1,53 @@
+{
+ "glm_independent": {
+  "monte_carlo_sd": 0.046004566111013515,
+  "n_datasets": 120,
+  "mean_se_over_mc_sd": {
+   "model_based": 0.9608112361781115,
+   "cluster_regulator": 0.963537949248225,
+   "cluster_target": 0.9563960068296913,
+   "cluster_two_way": 0.95378977638006
+  },
+  "share_two_way_wider_than_model_based": 0.55
+ },
+ "glm_correlated": {
+  "monte_carlo_sd": 0.08917567068538784,
+  "n_datasets": 120,
+  "mean_se_over_mc_sd": {
+   "model_based": 0.4471890783618882,
+   "cluster_regulator": 0.755598063971677,
+   "cluster_target": 0.7342321168078054,
+   "cluster_two_way": 0.9520590334226766
+  },
+  "share_two_way_wider_than_model_based": 1.0
+ },
+ "agreement_independent": {
+  "monte_carlo_sd": 0.007271383440228932,
+  "n_datasets": 60,
+  "mean_se_over_mc_sd": {
+   "row_se": 0.9803299913135878,
+   "cluster_se": 0.9777414012040916
+  },
+  "cluster_over_row_se": 0.997695107136525
+ },
+ "agreement_cluster_correlated": {
+  "monte_carlo_sd": 0.020520188612433113,
+  "n_datasets": 60,
+  "mean_se_over_mc_sd": {
+   "row_se": 0.3577809638025077,
+   "cluster_se": 0.9978796428637644
+  },
+  "cluster_over_row_se": 2.7909154080690515
+ },
+ "agreement_shared_guides": {
+  "monte_carlo_sd": 0.04395010443411858,
+  "n_datasets": 60,
+  "mean_se_over_mc_sd": {
+   "row_se": 0.1650422227859014,
+   "cluster_se": 0.40096134740285355,
+   "guide_se": 0.9958527813076837
+  },
+  "cluster_over_row_se": 2.428999626950313
+ },
+ "_passed": "6/6"
+}

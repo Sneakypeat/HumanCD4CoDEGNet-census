@@ -1,0 +1,778 @@
+{
+ "_what": "A01: composition at BOTH reversal endpoints, signed Shapley components on one scale",
+ "analysis_version": "composition-both-endpoints-v1.0.0",
+ "rule": {
+  "per_endpoint": "s_c = sign(published b_c); reproduced_c = s_c*T_c > 0; flag_c = reproduced_c and s_c*W_c <= 0 (removing endpoint c's signed composition leaves a within component without the published sign)",
+  "assessable": "finite aggregates at both endpoints and reproduced at both",
+  "either": "flag_Rest or flag_Stim48hr = within-state components alone do not reverse in the published orientation",
+  "weaker_stronger": "by published |b_c|, ties to Rest (as bind_edges)",
+  "magnitude_bound": "reproduced_c and mean_u|C_u| >= s_c*T_c; implied by the signed flag",
+  "components": "T, C, W = equal-weight means over donor-guide units with >= 10 cells in every sub-state (the published units); W = T - C; log2 pooled-mean ratios"
+ },
+ "provenance": {
+  "edge_table": {
+   "path": "results_data/revision/composition_both_endpoints_edges.csv.gz",
+   "sha256": "517074114e05b4b0b77f30b28b63b0a724a7cf52bd46a0a49e93cae7ef9977f1"
+  },
+  "extract_report": "results_data/revision/composition_both_endpoints_extract.json",
+  "published_complete_table_sha256": "6c7920b60ca3052a92809c0af29370270269590642e5433886d2590b01ddda55",
+  "extract_script_sha256": "566f6285b3a9918fb56e99248a66c23303aab00caa38e528096870e1a1e39661",
+  "analyse_script_sha256": "c6188914a397475192d2add827100c63e982daa48d4535464cadaccc457b07d8",
+  "test_script_sha256": "5dd397d0d269606af66aa20e61a1662be8e9bd29ef5dcc531ec9032c15d0fc82",
+  "published_binding_endpoint_reproduction": {
+   "comp_real": {
+    "n_compared": 79064,
+    "max_abs_difference": 2.4835268674916477e-08
+   },
+   "comp_zi": {
+    "n_compared": 79973,
+    "max_abs_difference": 1.606531449538373e-08
+   }
+  }
+ },
+ "covered_reversals": {
+  "n": 4102,
+  "n_covered_both_endpoints": 3933,
+  "n_not_covered_both_endpoints": 169,
+  "n_not_reproduced_by_decomposition": 166,
+  "n_assessable": 3767,
+  "signed_rule": {
+   "weaker": 16,
+   "stronger": 13,
+   "either": 29,
+   "both": 0,
+   "fraction_either_of_assessable": 0.007698433766923281,
+   "conservative_upper_bound_either_plus_unassessable": 364
+  },
+  "magnitude_bound_rule": {
+   "weaker": 35,
+   "stronger": 23,
+   "either": 58,
+   "both": 0,
+   "fraction_either_of_assessable": 0.015396867533846562,
+   "conservative_upper_bound_either_plus_unassessable": 393
+  },
+  "published_weaker_endpoint_rule_reproduced": {
+   "n_mean_abs_composition_exceeds_weaker_published_endpoint": 0
+  },
+  "n_assessable_where_decomposition_weaker_endpoint_differs": 1049,
+  "not_reproduced_breakdown": {
+   "weaker_endpoint_only": 104,
+   "stronger_endpoint_only": 61,
+   "both_endpoints": 1
+  },
+  "decomposition_total_over_published_effect": {
+   "n_flagged_endpoints": 29,
+   "median_at_flagged_endpoints": 0.06303592565106148,
+   "n_flagged_endpoints_below_0.25": 26,
+   "median_at_all_assessable_reversal_endpoints": 0.9803526181947055
+  }
+ },
+ "zero_information_control_reversals": {
+  "n": 4102,
+  "n_covered_both_endpoints": 3967,
+  "n_not_covered_both_endpoints": 135,
+  "n_not_reproduced_by_decomposition": 155,
+  "n_assessable": 3812,
+  "signed_rule": {
+   "weaker": 3,
+   "stronger": 5,
+   "either": 8,
+   "both": 0,
+   "fraction_either_of_assessable": 0.002098635886673662,
+   "conservative_upper_bound_either_plus_unassessable": 298
+  },
+  "magnitude_bound_rule": {
+   "weaker": 13,
+   "stronger": 8,
+   "either": 21,
+   "both": 0,
+   "fraction_either_of_assessable": 0.005508919202518363,
+   "conservative_upper_bound_either_plus_unassessable": 311
+  }
+ },
+ "stable_edges_with_published_composition": {
+  "n": 74900,
+  "n_covered_both_endpoints": 72244,
+  "n_not_covered_both_endpoints": 2656,
+  "n_not_reproduced_by_decomposition": 2132,
+  "n_assessable": 70112,
+  "signed_rule": {
+   "weaker": 138,
+   "stronger": 84,
+   "either": 221,
+   "both": 1,
+   "fraction_either_of_assessable": 0.0031520994979461433,
+   "conservative_upper_bound_either_plus_unassessable": 5009
+  },
+  "magnitude_bound_rule": {
+   "weaker": 374,
+   "stronger": 209,
+   "either": 576,
+   "both": 7,
+   "fraction_either_of_assessable": 0.008215426745778184,
+   "conservative_upper_bound_either_plus_unassessable": 5364
+  }
+ },
+ "matched_stable_comparison": {
+  "matching": "same regulator; nearest on (log |weaker published effect|, log |stronger published effect|); with replacement; among assessable stable edges",
+  "n_assessable_reversals": 3767,
+  "n_reversals_matched": 3767,
+  "n_distinct_stable_edges_used": 3316,
+  "median_abs_log_ratio_weaker_endpoint": 0.015938556421514677,
+  "weaker": {
+   "reversals_flagged": 16,
+   "matched_stable_flagged": 12,
+   "both": 0,
+   "reversal_only": 16,
+   "stable_only": 12
+  },
+  "stronger": {
+   "reversals_flagged": 13,
+   "matched_stable_flagged": 9,
+   "both": 1,
+   "reversal_only": 12,
+   "stable_only": 8
+  },
+  "either": {
+   "reversals_flagged": 29,
+   "matched_stable_flagged": 21,
+   "both": 2,
+   "reversal_only": 27,
+   "stable_only": 19
+  }
+ },
+ "regulators": {
+  "n_regulators_with_flagged_reversal": 16,
+  "top": [
+   {
+    "regulator": "AHR",
+    "flagged": 7,
+    "covered_reversals": 165
+   },
+   {
+    "regulator": "ARNT",
+    "flagged": 5,
+    "covered_reversals": 177
+   },
+   {
+    "regulator": "TAF13",
+    "flagged": 2,
+    "covered_reversals": 35
+   },
+   {
+    "regulator": "ELOB",
+    "flagged": 2,
+    "covered_reversals": 32
+   },
+   {
+    "regulator": "UBXN1",
+    "flagged": 2,
+    "covered_reversals": 18
+   },
+   {
+    "regulator": "SOCS4",
+    "flagged": 1,
+    "covered_reversals": 1
+   },
+   {
+    "regulator": "MTA2",
+    "flagged": 1,
+    "covered_reversals": 9
+   },
+   {
+    "regulator": "CBFB",
+    "flagged": 1,
+    "covered_reversals": 34
+   },
+   {
+    "regulator": "NCOR1",
+    "flagged": 1,
+    "covered_reversals": 43
+   },
+   {
+    "regulator": "SENP5",
+    "flagged": 1,
+    "covered_reversals": 64
+   },
+   {
+    "regulator": "CFAP20",
+    "flagged": 1,
+    "covered_reversals": 11
+   },
+   {
+    "regulator": "SGF29",
+    "flagged": 1,
+    "covered_reversals": 166
+   },
+   {
+    "regulator": "NCKAP1L",
+    "flagged": 1,
+    "covered_reversals": 91
+   },
+   {
+    "regulator": "KMT2E",
+    "flagged": 1,
+    "covered_reversals": 9
+   },
+   {
+    "regulator": "DDRGK1",
+    "flagged": 1,
+    "covered_reversals": 8
+   }
+  ]
+ },
+ "top_affected_edges": [
+  {
+   "regulator": "SOCS4",
+   "target": "IFNG",
+   "regulator_ensg": "ENSG00000180008",
+   "target_ensg": "ENSG00000111537",
+   "lfc_Rest": 2.058120742745914,
+   "lfc_Stim48hr": -1.2879402916736458,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0255635132392247,
+   "T_Stim48hr": -1.2020783722400663,
+   "C_Rest": 0.0377478587130705,
+   "C_Stim48hr": -0.0494332737289369,
+   "W_Rest": -0.0121843417485555,
+   "W_Stim48hr": -1.152645081281662,
+   "A_Rest": 0.1084278511504332,
+   "A_Stim48hr": 0.0494332737289369,
+   "max_composition_over_total": 1.476630319151521,
+   "minmag": 1.2879402916736458
+  },
+  {
+   "regulator": "MTA2",
+   "target": "DUSP6",
+   "regulator_ensg": "ENSG00000149480",
+   "target_ensg": "ENSG00000139318",
+   "lfc_Rest": 1.4163319478729188,
+   "lfc_Stim48hr": -1.0870536109435045,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0068590193986892,
+   "T_Stim48hr": -1.7994800806045532,
+   "C_Rest": 0.097016392275691,
+   "C_Stim48hr": 0.075565867125988,
+   "W_Rest": -0.0901573747396469,
+   "W_Stim48hr": -1.875045895576477,
+   "A_Rest": 0.097016392275691,
+   "A_Stim48hr": 0.075565867125988,
+   "max_composition_over_total": 14.144353097212617,
+   "minmag": 1.0870536109435045
+  },
+  {
+   "regulator": "TAF13",
+   "target": "ZNF674",
+   "regulator_ensg": "ENSG00000197780",
+   "target_ensg": "ENSG00000251192",
+   "lfc_Rest": 0.6164693111307294,
+   "lfc_Stim48hr": -1.5609655846265216,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Stim48hr"
+   ],
+   "T_Rest": 0.1117322916785876,
+   "T_Stim48hr": -0.1273173093795776,
+   "C_Rest": 0.0797172101835409,
+   "C_Stim48hr": -0.1873647719621658,
+   "W_Rest": 0.0320150852203369,
+   "W_Stim48hr": 0.0600474700331687,
+   "A_Rest": 0.0910710791746775,
+   "A_Stim48hr": 0.1873647719621658,
+   "max_composition_over_total": 1.47163628319827,
+   "minmag": 0.6164693111307294
+  },
+  {
+   "regulator": "ELOB",
+   "target": "DYNC2LI1",
+   "regulator_ensg": "ENSG00000103363",
+   "target_ensg": "ENSG00000138036",
+   "lfc_Rest": 0.6055702344795542,
+   "lfc_Stim48hr": -0.6910974502537974,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0379429068416357,
+   "T_Stim48hr": -0.44917107000947,
+   "C_Rest": 0.0551183241186663,
+   "C_Stim48hr": -0.0372002244694158,
+   "W_Rest": -0.0171754360198974,
+   "W_Stim48hr": -0.4119708463549614,
+   "A_Rest": 0.0631566998781636,
+   "A_Stim48hr": 0.0588567509548738,
+   "max_composition_over_total": 1.4526647720670571,
+   "minmag": 0.6055702344795542
+  },
+  {
+   "regulator": "ELOB",
+   "target": "ITGAX",
+   "regulator_ensg": "ENSG00000103363",
+   "target_ensg": "ENSG00000140678",
+   "lfc_Rest": -0.9151273003336216,
+   "lfc_Stim48hr": 0.4728435526806972,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Stim48hr"
+   ],
+   "T_Rest": -1.15622016787529,
+   "T_Stim48hr": 0.0298061310313642,
+   "C_Rest": 0.0248141794581897,
+   "C_Stim48hr": 0.0406327312812209,
+   "W_Rest": -1.1810343265533447,
+   "W_Stim48hr": -0.0108266025781631,
+   "A_Rest": 0.0472152248839847,
+   "A_Stim48hr": 0.0528876101598143,
+   "max_composition_over_total": 1.363234001704688,
+   "minmag": 0.4728435526806972
+  },
+  {
+   "regulator": "CBFB",
+   "target": "SIPA1",
+   "regulator_ensg": "ENSG00000067955",
+   "target_ensg": "ENSG00000213445",
+   "lfc_Rest": 0.5501837549430274,
+   "lfc_Stim48hr": -0.3683852276266203,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Stim48hr"
+   ],
+   "T_Rest": 0.3980293273925781,
+   "T_Stim48hr": -0.0208288021385669,
+   "C_Rest": 0.0397862754762172,
+   "C_Stim48hr": -0.054854292422533,
+   "W_Rest": 0.3582430481910705,
+   "W_Stim48hr": 0.034025490283966,
+   "A_Rest": 0.0397862754762172,
+   "A_Stim48hr": 0.054854292422533,
+   "max_composition_over_total": 2.6335788326955214,
+   "minmag": 0.3683852276266203
+  },
+  {
+   "regulator": "UBXN1",
+   "target": "THG1L",
+   "regulator_ensg": "ENSG00000162191",
+   "target_ensg": "ENSG00000113272",
+   "lfc_Rest": 0.4974216660841531,
+   "lfc_Stim48hr": -0.3373399023232571,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0961919873952865,
+   "T_Stim48hr": -0.4222003122170766,
+   "C_Rest": 0.132482673972845,
+   "C_Stim48hr": 0.0140569967528184,
+   "W_Rest": -0.0362906903028488,
+   "W_Stim48hr": -0.4362573077281316,
+   "A_Rest": 0.132482673972845,
+   "A_Stim48hr": 0.0289770849049091,
+   "max_composition_over_total": 1.3772734877430837,
+   "minmag": 0.3373399023232571
+  },
+  {
+   "regulator": "NCOR1",
+   "target": "GBP4",
+   "regulator_ensg": "ENSG00000141027",
+   "target_ensg": "ENSG00000162654",
+   "lfc_Rest": -0.3069447015306502,
+   "lfc_Stim48hr": 0.3567220754753519,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Stim48hr"
+   ],
+   "T_Rest": -0.6102422028779984,
+   "T_Stim48hr": 0.0010327622294425,
+   "C_Rest": -0.0007698320550844,
+   "C_Stim48hr": 0.024438636843115,
+   "W_Rest": -0.6094723790884018,
+   "W_Stim48hr": -0.0234058704227209,
+   "A_Rest": 0.0127098736120387,
+   "A_Stim48hr": 0.036618675570935,
+   "max_composition_over_total": 23.66337201962482,
+   "minmag": 0.3069447015306502
+  },
+  {
+   "regulator": "UBXN1",
+   "target": "SOCS1",
+   "regulator_ensg": "ENSG00000162191",
+   "target_ensg": "ENSG00000185338",
+   "lfc_Rest": -0.3255373773269598,
+   "lfc_Stim48hr": 0.3052088372500885,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": -0.1763576949015259,
+   "T_Stim48hr": 0.2055979073047638,
+   "C_Rest": -0.1921914876438677,
+   "C_Stim48hr": -0.0026802085340023,
+   "W_Rest": 0.0158337904140353,
+   "W_Stim48hr": 0.2082781145970026,
+   "A_Rest": 0.1965694068931043,
+   "A_Stim48hr": 0.0253392445544401,
+   "max_composition_over_total": 1.0897822618467714,
+   "minmag": 0.3052088372500885
+  },
+  {
+   "regulator": "SENP5",
+   "target": "NAP1L5",
+   "regulator_ensg": "ENSG00000119231",
+   "target_ensg": "ENSG00000177432",
+   "lfc_Rest": 0.3020782002761322,
+   "lfc_Stim48hr": -0.5059251658788271,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0052242523857525,
+   "T_Stim48hr": -0.5237356019871575,
+   "C_Rest": 0.0064223522619743,
+   "C_Stim48hr": 0.0150900201073714,
+   "W_Rest": -0.0011980985956532,
+   "W_Stim48hr": -0.5388256226267133,
+   "A_Rest": 0.0268491103945832,
+   "A_Stim48hr": 0.0370399699147258,
+   "max_composition_over_total": 1.2293342257907063,
+   "minmag": 0.3020782002761322
+  },
+  {
+   "regulator": "CFAP20",
+   "target": "BCL3",
+   "regulator_ensg": "ENSG00000070761",
+   "target_ensg": "ENSG00000069399",
+   "lfc_Rest": -0.4427939381866873,
+   "lfc_Stim48hr": 0.2515782490072801,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Stim48hr"
+   ],
+   "T_Rest": -0.2237176994482676,
+   "T_Stim48hr": 0.0759579911828041,
+   "C_Rest": 0.0247681545636927,
+   "C_Stim48hr": 0.1076989918947219,
+   "W_Rest": -0.248485858241717,
+   "W_Stim48hr": -0.0317410081624984,
+   "A_Rest": 0.0254001461047058,
+   "A_Stim48hr": 0.1076989918947219,
+   "max_composition_over_total": 1.4178757260118744,
+   "minmag": 0.2515782490072801
+  },
+  {
+   "regulator": "SGF29",
+   "target": "NHLRC3",
+   "regulator_ensg": "ENSG00000176476",
+   "target_ensg": "ENSG00000188811",
+   "lfc_Rest": 0.2503030355913849,
+   "lfc_Stim48hr": -0.2511086226261269,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.003042457891362,
+   "T_Stim48hr": -0.3048676960170269,
+   "C_Rest": 0.0138657995433147,
+   "C_Stim48hr": -0.0128906876198016,
+   "W_Rest": -0.0108233392238616,
+   "W_Stim48hr": -0.2919770143926143,
+   "A_Rest": 0.0199949175585061,
+   "A_Stim48hr": 0.0257883172598667,
+   "max_composition_over_total": 4.557433508835672,
+   "minmag": 0.2503030355913849
+  },
+  {
+   "regulator": "NCKAP1L",
+   "target": "AHSA1",
+   "regulator_ensg": "ENSG00000123338",
+   "target_ensg": "ENSG00000100591",
+   "lfc_Rest": 0.2277302052786798,
+   "lfc_Stim48hr": -0.2065153001003649,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0201589347794651,
+   "T_Stim48hr": -0.2199446430429816,
+   "C_Rest": 0.0335681660857517,
+   "C_Stim48hr": 0.0032745525240898,
+   "W_Rest": -0.0134092341177165,
+   "W_Stim48hr": -0.2232192002236843,
+   "A_Rest": 0.0452883071091491,
+   "A_Stim48hr": 0.0266324896365404,
+   "max_composition_over_total": 1.6651755885408148,
+   "minmag": 0.2065153001003649
+  },
+  {
+   "regulator": "AHR",
+   "target": "DLAT",
+   "regulator_ensg": "ENSG00000106546",
+   "target_ensg": "ENSG00000150768",
+   "lfc_Rest": 0.2051528119327096,
+   "lfc_Stim48hr": -0.2599541628625543,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0102337654680013,
+   "T_Stim48hr": -0.2288633845746517,
+   "C_Rest": 0.0366907709685619,
+   "C_Stim48hr": -0.0173615789972245,
+   "W_Rest": -0.0264570073535044,
+   "W_Stim48hr": -0.211501806974411,
+   "A_Rest": 0.0395674205792602,
+   "A_Stim48hr": 0.0193064877142508,
+   "max_composition_over_total": 3.585265959366154,
+   "minmag": 0.2051528119327096
+  },
+  {
+   "regulator": "KMT2E",
+   "target": "OST4",
+   "regulator_ensg": "ENSG00000005483",
+   "target_ensg": "ENSG00000228474",
+   "lfc_Rest": -0.2345839677138422,
+   "lfc_Stim48hr": 0.2035828439496316,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Stim48hr"
+   ],
+   "T_Rest": -0.2892152369022369,
+   "T_Stim48hr": 0.0352865569293499,
+   "C_Rest": -0.006278392781193,
+   "C_Stim48hr": 0.0391271412372589,
+   "W_Rest": -0.2829368511835734,
+   "W_Stim48hr": -0.0038405854720622,
+   "A_Rest": 0.0079891458929826,
+   "A_Stim48hr": 0.0391271412372589,
+   "max_composition_over_total": 1.1088398711044136,
+   "minmag": 0.2035828439496316
+  },
+  {
+   "regulator": "AHR",
+   "target": "CMSS1",
+   "regulator_ensg": "ENSG00000106546",
+   "target_ensg": "ENSG00000184220",
+   "lfc_Rest": 0.3481166280741847,
+   "lfc_Stim48hr": -0.1996471035791252,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.043146347006162,
+   "T_Stim48hr": -0.2675243069728215,
+   "C_Rest": 0.0894001910152534,
+   "C_Stim48hr": -0.0283591384068131,
+   "W_Rest": -0.0462538301944732,
+   "W_Stim48hr": -0.2391651620467504,
+   "A_Rest": 0.0966855000394086,
+   "A_Stim48hr": 0.0293398539846142,
+   "max_composition_over_total": 2.0720222502842613,
+   "minmag": 0.1996471035791252
+  },
+  {
+   "regulator": "AHR",
+   "target": "DDX55",
+   "regulator_ensg": "ENSG00000106546",
+   "target_ensg": "ENSG00000111364",
+   "lfc_Rest": 0.2387439007709999,
+   "lfc_Stim48hr": -0.1870308757591327,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0021940432488918,
+   "T_Stim48hr": -0.2224343903362751,
+   "C_Rest": 0.0405029850080609,
+   "C_Stim48hr": -0.0277361001547736,
+   "W_Rest": -0.0383089402069648,
+   "W_Stim48hr": -0.1946982877949873,
+   "A_Rest": 0.045056455147763,
+   "A_Stim48hr": 0.0278483896787899,
+   "max_composition_over_total": 18.460431456179702,
+   "minmag": 0.1870308757591327
+  },
+  {
+   "regulator": "DDRGK1",
+   "target": "PCNA",
+   "regulator_ensg": "ENSG00000198171",
+   "target_ensg": "ENSG00000132646",
+   "lfc_Rest": -0.2678862687915211,
+   "lfc_Stim48hr": 0.1751472891567194,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Stim48hr"
+   ],
+   "T_Rest": -0.3518477380275726,
+   "T_Stim48hr": 0.0080737341195344,
+   "C_Rest": 0.0236032587708905,
+   "C_Stim48hr": 0.0314220990985631,
+   "W_Rest": -0.3754509836435318,
+   "W_Stim48hr": -0.0233483635820448,
+   "A_Rest": 0.0247379668289795,
+   "A_Stim48hr": 0.0514341387897729,
+   "max_composition_over_total": 3.891891736010643,
+   "minmag": 0.1751472891567194
+  },
+  {
+   "regulator": "TAF13",
+   "target": "FBXL5",
+   "regulator_ensg": "ENSG00000197780",
+   "target_ensg": "ENSG00000118564",
+   "lfc_Rest": 0.1742454271168088,
+   "lfc_Stim48hr": -0.3391310667139058,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0217949251333872,
+   "T_Stim48hr": -0.2795944362878799,
+   "C_Rest": 0.0236517893305669,
+   "C_Stim48hr": -0.0350007023662328,
+   "W_Rest": -0.0018568634986877,
+   "W_Stim48hr": -0.2445937432348728,
+   "A_Rest": 0.0236517893305669,
+   "A_Stim48hr": 0.0350007023662328,
+   "max_composition_over_total": 1.0851970899562855,
+   "minmag": 0.1742454271168088
+  },
+  {
+   "regulator": "ARNT",
+   "target": "WDR45B",
+   "regulator_ensg": "ENSG00000143437",
+   "target_ensg": "ENSG00000141580",
+   "lfc_Rest": 0.1694111684622832,
+   "lfc_Stim48hr": -1.167451931318647,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0149668730795383,
+   "T_Stim48hr": -1.3280851364135742,
+   "C_Rest": 0.0171050929464399,
+   "C_Stim48hr": -0.0378236544318497,
+   "W_Rest": -0.0021382190287113,
+   "W_Stim48hr": -1.290261483192444,
+   "A_Rest": 0.0215286799706518,
+   "A_Stim48hr": 0.0449014914222061,
+   "max_composition_over_total": 1.1428634996460838,
+   "minmag": 0.1694111684622832
+  },
+  {
+   "regulator": "DOP1B",
+   "target": "MED28",
+   "regulator_ensg": "ENSG00000142197",
+   "target_ensg": "ENSG00000118579",
+   "lfc_Rest": -0.1809574638429467,
+   "lfc_Stim48hr": 0.1578361029732921,
+   "weaker_endpoint": "Stim48hr",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": -0.0093397299448649,
+   "T_Stim48hr": 0.1449484129746755,
+   "C_Rest": -0.0163720939114379,
+   "C_Stim48hr": 0.0023033563823749,
+   "W_Rest": 0.0070323646068573,
+   "W_Stim48hr": 0.1426450585325559,
+   "A_Rest": 0.0199796187807805,
+   "A_Stim48hr": 0.0044122871477156,
+   "max_composition_over_total": 1.7529515315846453,
+   "minmag": 0.1578361029732921
+  },
+  {
+   "regulator": "AHR",
+   "target": "BLTP2",
+   "regulator_ensg": "ENSG00000106546",
+   "target_ensg": "ENSG00000007202",
+   "lfc_Rest": 0.1563947607508388,
+   "lfc_Stim48hr": -0.1813815601767874,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0108100473880767,
+   "T_Stim48hr": -0.2562162522226572,
+   "C_Rest": 0.0154961180135918,
+   "C_Stim48hr": -0.0055094636627472,
+   "W_Rest": -0.0046860675017038,
+   "W_Stim48hr": -0.2507067831854025,
+   "A_Rest": 0.015909475099761,
+   "A_Stim48hr": 0.0094247058150358,
+   "max_composition_over_total": 1.4334921446027846,
+   "minmag": 0.1563947607508388
+  },
+  {
+   "regulator": "ARNT",
+   "target": "VDAC3",
+   "regulator_ensg": "ENSG00000143437",
+   "target_ensg": "ENSG00000078668",
+   "lfc_Rest": 0.1481574557578681,
+   "lfc_Stim48hr": -0.4037323482552061,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0134479045867919,
+   "T_Stim48hr": -0.422771680355072,
+   "C_Rest": 0.0163301625289022,
+   "C_Stim48hr": -0.0156109211966395,
+   "W_Rest": -0.0028822577558457,
+   "W_Stim48hr": -0.4071607649326324,
+   "A_Rest": 0.0192580725066363,
+   "A_Stim48hr": 0.0219112364575266,
+   "max_composition_over_total": 1.2143276614961382,
+   "minmag": 0.1481574557578681
+  },
+  {
+   "regulator": "ARNT",
+   "target": "E2F4",
+   "regulator_ensg": "ENSG00000143437",
+   "target_ensg": "ENSG00000205250",
+   "lfc_Rest": 0.1403640362923025,
+   "lfc_Stim48hr": -0.2172503763903029,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0060122534632682,
+   "T_Stim48hr": -0.1325312688946724,
+   "C_Rest": 0.0088704506866633,
+   "C_Stim48hr": -0.0227914366871118,
+   "W_Rest": -0.002858193218708,
+   "W_Stim48hr": -0.1097398355603218,
+   "A_Rest": 0.0117812645621597,
+   "A_Stim48hr": 0.0279895074665546,
+   "max_composition_over_total": 1.4753953306954248,
+   "minmag": 0.1403640362923025
+  },
+  {
+   "regulator": "AHR",
+   "target": "MTDH",
+   "regulator_ensg": "ENSG00000106546",
+   "target_ensg": "ENSG00000147649",
+   "lfc_Rest": 0.1306998971538714,
+   "lfc_Stim48hr": -0.1906339548310288,
+   "weaker_endpoint": "Rest",
+   "flagged_endpoints": [
+    "Rest"
+   ],
+   "T_Rest": 0.0075976820662617,
+   "T_Stim48hr": -0.2836452896396319,
+   "C_Rest": 0.0136682716353485,
+   "C_Stim48hr": -0.008812276549482,
+   "W_Rest": -0.0060705902675787,
+   "W_Stim48hr": -0.274833017339309,
+   "A_Rest": 0.0154643483304729,
+   "A_Stim48hr": 0.0100596146075986,
+   "max_composition_over_total": 1.7990054751098217,
+   "minmag": 0.1306998971538714
+  }
+ ],
+ "n_flagged_edges_listed": 25
+}

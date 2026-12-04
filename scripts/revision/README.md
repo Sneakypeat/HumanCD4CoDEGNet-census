@@ -35,7 +35,7 @@ Each script's header states its inputs, outputs and the question it answers. The
 | `holdout_attrition.py` | Donor-pair holdout from discovery to recurrence, with matched stable edges | source |
 | `holdout_mixture_bound.py` | Upper bounds on the share of donor-pair reversal calls that do not recur like their matched stable edges, from the holdout's matched pairs | yes |
 | `guide_level_extract.py`, `.sbatch` | Per-guide statistics for the census regulators (250 MB output, not committed) | source |
-| `guide_level_holdout.py` | Sign agreement between the two guides of each regulator | source (needs the extract above) |
+| `guide_level_holdout.py` | Sign agreement between the two guides of each regulator, against stable edges matched within 0.25 SD of magnitude and standard error: `data/revision/guide_level_holdout_sdcaliper.json`, the result reported. `--legacy-unstandardised-caliper` reproduces the first-round files, `data/revision/guide_level_holdout.json` and its edge table, which matched within 0.25 natural-log units | source (needs the extract above) |
 | `interaction_mixed_model_extract.py`, `.sbatch` | Pseudobulks for the donor- and guide-aware mixed model, committed in `data/revision/interaction_mm/` | cluster |
 | `interaction_mixed_model_fit.R` | Per-edge negative-binomial mixed model, fitted to those pseudobulks | reads committed pseudobulks |
 | `interaction_mixed_model_verify.py` | Recounts the mixed-model result independently of the R script | yes |
@@ -64,7 +64,7 @@ Each script's header states its inputs, outputs and the question it answers. The
 | `fig_b8_alt_normalisation.py` | Supplementary Figure S9 | yes |
 | `atlas_cellcycle_viability.py`, `.sbatch` | Per-cell cell-cycle scores, cell recovery and control-cell detection across the raw atlas | cluster |
 | `proliferation_viability.py` | Reversal burden against each knockdown's effect on proliferation and viability | yes |
-| `reversal_covariates_b3.py` | Reversal rate against target baseline expression, sequencing depth and cell-cycle state | inputs committed; needs more than 6 GiB of memory, not rerun here |
+| `reversal_covariates_b3.py` | Reversal rate against target baseline expression, sequencing depth and cell-cycle state. With `--clustered`, standard errors clustered by regulator and a cluster bootstrap: `data/revision/reversal_covariates_b3_clustered.json` | inputs committed; needs more than 6 GiB of memory, not rerun here |
 | `verify_raw_atlas.py`, `atlas_var_gene_names.py` | Checks on the restored raw atlas, and its gene table | cluster |
 
 ## Targets, decomposition and degree distributions (Supplementary Note 2)
@@ -73,14 +73,17 @@ Each script's header states its inputs, outputs and the question it answers. The
 |---|---|---|
 | `target_adjusted_coherence.py` | Target-level directional coherence after adjustment for target properties | yes |
 | `orientation_asymmetry_regulator_level.py` | Orientation asymmetry of the high-magnitude reversals at the regulator level | yes |
-| `decomposition_attrition.py`, `decomposition_calibration.py` | Attrition and matched technical envelopes for the single-cell decomposition. They import the frozen Figure 4 response-shape builder, which is not in this repository; they are kept as the record of the computation | no |
+| `decomposition_attrition.py`, `decomposition_calibration.py` | Attrition and matched technical envelopes for the single-cell decomposition. They import the frozen Figure 4 response-shape builder, which is not in this repository; they are kept as the record of the computation. With `--clustered`, `decomposition_calibration.py` adds a joint cluster bootstrap over regulators: `data/revision/decomposition_calibration_clustered.json` | no |
+| `composition_both_endpoints.py`, `.sbatch` | Whether composition along the fitted activation axis could set the sign at either endpoint of each reversal, against matched stable edges and randomly assigned activation levels (Supplementary Note 5) | `analyse` step: yes; `extract` step: cluster |
 | `truncated_powerlaw_lrt.py` | Pure against exponentially truncated power law on the degree tails | yes, with one difference. The committed file was written with fewer replicates than the script's defaults: `--families regulator --boot 1000 --e2e 200`, then `--families target --boot 500 --e2e 0` and `--families reversal --boot 500 --e2e 0`. Rerun from a fresh copy with those settings (several hours per family, on a cluster), every bootstrap count, p-value and likelihood ratio is identical. The fitted cutoff parameters of the reversal family agree to 9 × 10⁻⁹ relative, which is the optimizer's precision but outside the 10⁻⁹ tolerance used for the other scripts |
 
 ## Other
 
 - `fig_null_model_workflow.py`: Supplementary Figure S10, the null and reference models of the study.
 - `test_*.py`: positive and negative controls for the cluster analyses, on synthetic data written
-  in the atlas's own file layout.
+  in the atlas's own file layout. `test_guide_caliper.py` runs from this repository;
+  `test_composition_both_endpoints.py` and `test_clustered_uncertainty.py` import the atlas
+  decomposition and Figure 4 builders, which are not in this repository.
 
 The mechanism tests M22 to M24 (Supplementary Figure S6, `scripts/figureS6.py`) are in
 `scripts/mechanism/`, and the comparison of state and donor variation in regulator maps

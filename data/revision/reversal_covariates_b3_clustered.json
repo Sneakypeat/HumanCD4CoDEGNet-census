@@ -1,0 +1,713 @@
+{
+ "_what": "A12: clustered uncertainty for the edge-level target-expression and cell-cycle-target models",
+ "_estimator": "binomial GLM with a separate intercept for each regulator (regulators with no or only reversals dropped); not conditional logistic regression. Odds ratios per SD of the covariate (cc_target: edges onto S/G2M signature genes against other edges). Covariances: model_based (published), cluster_regulator (primary), cluster_target, cluster_two_way (Cameron-Gelbach-Miller, statsmodels cov_cluster_2groups).",
+ "_reproduced_stored_edge_level_max_rel_diff": 0.0,
+ "models": {
+  "expr_rest": {
+   "expr_rest": {
+    "odds_ratio": 1.244403718039348,
+    "model_based": {
+     "se_log_or": 0.014086659501477219,
+     "ci": [
+      1.2105165006466865,
+      1.2792395747128484
+     ],
+     "p": 2.453446698492863e-54
+    },
+    "cluster_regulator": {
+     "se_log_or": 0.02027161713107353,
+     "ci": [
+      1.1959308478919468,
+      1.294841266282032
+     ],
+     "p": 3.993970804166659e-27
+    },
+    "cluster_target": {
+     "se_log_or": 0.022833114538992175,
+     "ci": [
+      1.1899417920727005,
+      1.3013582880998127
+     ],
+     "p": 1.0059581534491823e-21
+    },
+    "cluster_two_way": {
+     "se_log_or": 0.027349761166877908,
+     "ci": [
+      1.1794543626254628,
+      1.3129296584423198
+     ],
+     "p": 1.297611382647679e-15
+    },
+    "se_ratio_vs_model_based": {
+     "cluster_regulator": 1.4390648917827336,
+     "cluster_target": 1.6209034183439832,
+     "cluster_two_way": 1.94153632832609
+    }
+   },
+   "_n_edges": 72787,
+   "_n_regulators": 324,
+   "_n_targets": 9412
+  },
+  "census_baseMean": {
+   "log10_baseMean": {
+    "odds_ratio": 1.49068584903879,
+    "model_based": {
+     "se_log_or": 0.018749772263093795,
+     "ci": [
+      1.4368991692026076,
+      1.5464858969593904
+     ],
+     "p": 1.3220241364373283e-100
+    },
+    "cluster_regulator": {
+     "se_log_or": 0.024922194875604917,
+     "ci": [
+      1.4196206826685094,
+      1.5653084853254304
+     ],
+     "p": 9.368711027008246e-58
+    },
+    "cluster_target": {
+     "se_log_or": 0.028104315838221917,
+     "ci": [
+      1.410794285124161,
+      1.5751015750173183
+     ],
+     "p": 8.467633058545453e-46
+    },
+    "cluster_two_way": {
+     "se_log_or": 0.03292855633634355,
+     "ci": [
+      1.397517615445155,
+      1.5900653243763745
+     ],
+     "p": 7.851026701042104e-34
+    },
+    "se_ratio_vs_model_based": {
+     "cluster_regulator": 1.329199871118469,
+     "cluster_target": 1.4989150504799027,
+     "cluster_two_way": 1.7562110021548705
+    }
+   },
+   "_n_edges": 72744,
+   "_n_regulators": 323,
+   "_n_targets": 9411
+  },
+  "expr_rest_and_48h": {
+   "expr_rest": {
+    "odds_ratio": 0.8629652318263987,
+    "model_based": {
+     "se_log_or": 0.025477088650096458,
+     "ci": [
+      0.8209319559290265,
+      0.9071506913120749
+     ],
+     "p": 7.2581468416912595e-09
+    },
+    "cluster_regulator": {
+     "se_log_or": 0.038284135204935926,
+     "ci": [
+      0.8005819306312121,
+      0.9302095923574376
+     ],
+     "p": 0.00011828224705156785
+    },
+    "cluster_target": {
+     "se_log_or": 0.0501496093952259,
+     "ci": [
+      0.782178499280661,
+      0.9520959627835206
+     ],
+     "p": 0.003294600898591409
+    },
+    "cluster_two_way": {
+     "se_log_or": 0.05592849296356304,
+     "ci": [
+      0.7733692128037242,
+      0.9629410881787872
+     ],
+     "p": 0.008409608596788258
+    },
+    "se_ratio_vs_model_based": {
+     "cluster_regulator": 1.5026887777772433,
+     "cluster_target": 1.968419943266792,
+     "cluster_two_way": 2.195246628517395
+    }
+   },
+   "expr_48h": {
+    "odds_ratio": 1.5554411772927348,
+    "model_based": {
+     "se_log_or": 0.024404905835885424,
+     "ci": [
+      1.4827915360735677,
+      1.6316503009076875
+     ],
+     "p": 3.115360653422907e-73
+    },
+    "cluster_regulator": {
+     "se_log_or": 0.03748913937410913,
+     "ci": [
+      1.4452493362362997,
+      1.6740345041903795
+     ],
+     "p": 4.739047041931283e-32
+    },
+    "cluster_target": {
+     "se_log_or": 0.04587476087172302,
+     "ci": [
+      1.421690052293185,
+      1.7017754693544649
+     ],
+     "p": 5.991636427243998e-22
+    },
+    "cluster_two_way": {
+     "se_log_or": 0.052819483308331014,
+     "ci": [
+      1.4024699550010042,
+      1.7250973879266287
+     ],
+     "p": 6.085059874335754e-17
+    },
+    "se_ratio_vs_model_based": {
+     "cluster_regulator": 1.5361312854968858,
+     "cluster_target": 1.8797352130844087,
+     "cluster_two_way": 2.164297771256477
+    }
+   },
+   "_n_edges": 72787,
+   "_n_regulators": 324,
+   "_n_targets": 9412
+  },
+  "cc_target": {
+   "cc_target": {
+    "odds_ratio": 2.636190825046369,
+    "model_based": {
+     "se_log_or": 0.12237564017852177,
+     "ci": [
+      2.0740083971806054,
+      3.350758885791286
+     ],
+     "p": 2.356457286624334e-15
+    },
+    "cluster_regulator": {
+     "se_log_or": 0.2514544927889303,
+     "ci": [
+      1.6104171684995492,
+      4.315342758382051
+     ],
+     "p": 0.00011577114401723721
+    },
+    "cluster_target": {
+     "se_log_or": 0.16634697273482707,
+     "ci": [
+      1.9027513742739224,
+      3.6523437376102494
+     ],
+     "p": 5.6369257220910665e-09
+    },
+    "cluster_two_way": {
+     "se_log_or": 0.27491987888039715,
+     "ci": [
+      1.5380293354706887,
+      4.518445718677971
+     ],
+     "p": 0.00042207525271737567
+    },
+    "se_ratio_vs_model_based": {
+     "cluster_regulator": 2.0547757088102507,
+     "cluster_target": 1.3593144231332301,
+     "cluster_two_way": 2.2465245409898866
+    }
+   },
+   "_n_edges": 72787,
+   "_n_regulators": 324,
+   "_n_targets": 9412
+  }
+ },
+ "expression_bins": {
+  "edge_weighted_deciles_published": {
+   "bins": [
+    {
+     "decile": 1,
+     "n_edges": 8349,
+     "n_rev": 168,
+     "expected": 421.736690467313,
+     "n_targets": 1620,
+     "expr_median": 0.020676174999999998,
+     "rate": 0.02012217031979878,
+     "obs_over_expected": 0.39835282013012563,
+     "rate_ci": [
+      0.015457412180452596,
+      0.02490360765098272
+     ],
+     "obs_over_expected_ci": [
+      0.33899688088336166,
+      0.4750732113749193
+     ]
+    },
+    {
+     "decile": 2,
+     "n_edges": 8349,
+     "n_rev": 282,
+     "expected": 421.3294738851255,
+     "n_targets": 1265,
+     "expr_median": 0.09481582499999999,
+     "rate": 0.03377650017966224,
+     "obs_over_expected": 0.6693099284026985,
+     "rate_ci": [
+      0.02718587046333276,
+      0.04026502930049816
+     ],
+     "obs_over_expected_ci": [
+      0.5986674515614104,
+      0.7526295519256865
+     ]
+    },
+    {
+     "decile": 3,
+     "n_edges": 8349,
+     "n_rev": 390,
+     "expected": 442.0845134312712,
+     "n_targets": 1197,
+     "expr_median": 0.18341075,
+     "rate": 0.04671218109953288,
+     "obs_over_expected": 0.8821842614955827,
+     "rate_ci": [
+      0.037396023189824476,
+      0.05593700763163585
+     ],
+     "obs_over_expected_ci": [
+      0.8117749373467176,
+      0.9582757812895567
+     ]
+    },
+    {
+     "decile": 4,
+     "n_edges": 8349,
+     "n_rev": 419,
+     "expected": 425.75957177988937,
+     "n_targets": 1142,
+     "expr_median": 0.27399375000000004,
+     "rate": 0.05018565097616481,
+     "obs_over_expected": 0.9841235001443868,
+     "rate_ci": [
+      0.040468303706691994,
+      0.06003885587769904
+     ],
+     "obs_over_expected_ci": [
+      0.9035948148015827,
+      1.0658535737775154
+     ]
+    },
+    {
+     "decile": 5,
+     "n_edges": 8349,
+     "n_rev": 467,
+     "expected": 435.19279961099426,
+     "n_targets": 1057,
+     "expr_median": 0.37600350000000005,
+     "rate": 0.05593484249610732,
+     "obs_over_expected": 1.0730876071879802,
+     "rate_ci": [
+      0.04460222187567802,
+      0.0671386136552705
+     ],
+     "obs_over_expected_ci": [
+      0.9754899748973465,
+      1.1615535111362485
+     ]
+    },
+    {
+     "decile": 6,
+     "n_edges": 8348,
+     "n_rev": 489,
+     "expected": 440.4425599744304,
+     "n_targets": 912,
+     "expr_median": 0.4882095,
+     "rate": 0.05857690464781984,
+     "obs_over_expected": 1.1102469298797748,
+     "rate_ci": [
+      0.04701556803183237,
+      0.07108576470074235
+     ],
+     "obs_over_expected_ci": [
+      1.0203245610945606,
+      1.1954378493747653
+     ]
+    },
+    {
+     "decile": 7,
+     "n_edges": 8349,
+     "n_rev": 485,
+     "expected": 441.1406939518752,
+     "n_targets": 785,
+     "expr_median": 0.6294015,
+     "rate": 0.05809078931608576,
+     "obs_over_expected": 1.0994224895808624,
+     "rate_ci": [
+      0.046460206536893915,
+      0.07004965210387518
+     ],
+     "obs_over_expected_ci": [
+      0.9962824864962135,
+      1.1914300476738495
+     ]
+    },
+    {
+     "decile": 8,
+     "n_edges": 8349,
+     "n_rev": 513,
+     "expected": 434.766097545871,
+     "n_targets": 650,
+     "expr_median": 0.7955415,
+     "rate": 0.06144448436938556,
+     "obs_over_expected": 1.1799448091645985,
+     "rate_ci": [
+      0.05021784186495872,
+      0.07322214830507352
+     ],
+     "obs_over_expected_ci": [
+      1.0810936309811172,
+      1.2796204756702818
+     ]
+    },
+    {
+     "decile": 9,
+     "n_edges": 8349,
+     "n_rev": 532,
+     "expected": 447.4728189302774,
+     "n_targets": 546,
+     "expr_median": 1.03490175,
+     "rate": 0.06372020601269614,
+     "obs_over_expected": 1.1888990291562114,
+     "rate_ci": [
+      0.05031485873807666,
+      0.07737866168153329
+     ],
+     "obs_over_expected_ci": [
+      1.0695535204862632,
+      1.2988090262891943
+     ]
+    },
+    {
+     "decile": 10,
+     "n_edges": 8349,
+     "n_rev": 634,
+     "expected": 469.0747804229527,
+     "n_targets": 389,
+     "expr_median": 1.5979524999999999,
+     "rate": 0.07593723799257396,
+     "obs_over_expected": 1.3515968593074614,
+     "rate_ci": [
+      0.06636746566943538,
+      0.08588442425205493
+     ],
+     "obs_over_expected_ci": [
+      1.2433204873432084,
+      1.461804043853173
+     ]
+    }
+   ],
+   "trend_obs_over_expected": {
+    "rho": 0.9878787878787878,
+    "p": 9.307459988955518e-08,
+    "n": 10
+   },
+   "trend_rate": {
+    "rho": 0.9878787878787878,
+    "p": 9.307459988955518e-08,
+    "n": 10
+   },
+   "regulator_bootstrap": {
+    "n_regulators": 617,
+    "n_boot": 2000,
+    "rate_highest_minus_lowest_ci": [
+     0.047669091620554584,
+     0.0641177599022695
+    ],
+    "obs_over_expected_highest_minus_lowest_ci": [
+     0.8302473733231855,
+     1.0719378199856635
+    ],
+    "share_of_replicates_highest_rate_above_lowest": 1.0
+   }
+  },
+  "target_level_deciles": {
+   "bins": [
+    {
+     "target_decile": 1,
+     "n_targets": 956,
+     "n_edges": 4189,
+     "n_rev": 59,
+     "expected": 212.32662702549075,
+     "expr_median": 0.008024528749999999,
+     "target_weighted_rate": 0.015324475327090388,
+     "share_targets_with_reversal": 0.038702928870292884,
+     "rate": 0.014084507042253521,
+     "obs_over_expected": 0.2778737684789614,
+     "rate_ci": [
+      0.009860357363869187,
+      0.01869395100967788
+     ],
+     "obs_over_expected_ci": [
+      0.20805165992187652,
+      0.37680531657530664
+     ],
+     "target_weighted_rate_ci": [
+      0.010965377716465961,
+      0.020871810641988574
+     ]
+    },
+    {
+     "target_decile": 2,
+     "n_targets": 955,
+     "n_edges": 6003,
+     "n_rev": 148,
+     "expected": 298.2197284176951,
+     "expr_median": 0.042926875,
+     "target_weighted_rate": 0.028625305799296365,
+     "share_targets_with_reversal": 0.09424083769633508,
+     "rate": 0.02465433949691821,
+     "obs_over_expected": 0.49627836758239874,
+     "rate_ci": [
+      0.018988256067869354,
+      0.030500631729286753
+     ],
+     "obs_over_expected_ci": [
+      0.4170736507319326,
+      0.5861587447411974
+     ],
+     "target_weighted_rate_ci": [
+      0.021731759221468108,
+      0.03459404897912857
+     ]
+    },
+    {
+     "target_decile": 3,
+     "n_targets": 955,
+     "n_edges": 6382,
+     "n_rev": 234,
+     "expected": 326.7409928597835,
+     "expr_median": 0.103299075,
+     "target_weighted_rate": 0.051921810144193205,
+     "share_targets_with_reversal": 0.17172774869109947,
+     "rate": 0.03666562206204951,
+     "obs_over_expected": 0.7161635825120295,
+     "rate_ci": [
+      0.029239523775537984,
+      0.04387071299600606
+     ],
+     "obs_over_expected_ci": [
+      0.6328296030978247,
+      0.8103362783603391
+     ],
+     "target_weighted_rate_ci": [
+      0.03891834112926905,
+      0.05897703561621965
+     ]
+    },
+    {
+     "target_decile": 4,
+     "n_targets": 956,
+     "n_edges": 6470,
+     "n_rev": 305,
+     "expected": 343.17527071857114,
+     "expr_median": 0.1704215,
+     "target_weighted_rate": 0.06426206861148423,
+     "share_targets_with_reversal": 0.2175732217573222,
+     "rate": 0.04714064914992272,
+     "obs_over_expected": 0.8887586782152562,
+     "rate_ci": [
+      0.0376888678212251,
+      0.056228149433350284
+     ],
+     "obs_over_expected_ci": [
+      0.7972001000845766,
+      0.9890987334990147
+     ],
+     "target_weighted_rate_ci": [
+      0.048615696241139345,
+      0.07445772453816146
+     ]
+    },
+    {
+     "target_decile": 5,
+     "n_targets": 955,
+     "n_edges": 7009,
+     "n_rev": 336,
+     "expected": 360.77136857825894,
+     "expr_median": 0.24431524999999998,
+     "target_weighted_rate": 0.06497984532868921,
+     "share_targets_with_reversal": 0.22303664921465968,
+     "rate": 0.047938364959337995,
+     "obs_over_expected": 0.9313377647570015,
+     "rate_ci": [
+      0.0383656272947711,
+      0.0582104804020919
+     ],
+     "obs_over_expected_ci": [
+      0.8529104309058034,
+      1.0051016055486517
+     ],
+     "target_weighted_rate_ci": [
+      0.0504810187423272,
+      0.0752847830315157
+     ]
+    },
+    {
+     "target_decile": 6,
+     "n_targets": 955,
+     "n_edges": 7172,
+     "n_rev": 385,
+     "expected": 368.5323578349148,
+     "expr_median": 0.32486125,
+     "target_weighted_rate": 0.06806772427182485,
+     "share_targets_with_reversal": 0.2607329842931937,
+     "rate": 0.05368098159509203,
+     "obs_over_expected": 1.0446843860925283,
+     "rate_ci": [
+      0.043031489353249644,
+      0.06429493268536059
+     ],
+     "obs_over_expected_ci": [
+      0.9339296578475346,
+      1.1483971085417084
+     ],
+     "target_weighted_rate_ci": [
+      0.053046502827297094,
+      0.08063717513127285
+     ]
+    },
+    {
+     "target_decile": 7,
+     "n_targets": 956,
+     "n_edges": 8244,
+     "n_rev": 459,
+     "expected": 430.1204882440139,
+     "expr_median": 0.42355374999999995,
+     "target_weighted_rate": 0.06588441247480484,
+     "share_targets_with_reversal": 0.3169456066945607,
+     "rate": 0.055676855895196505,
+     "obs_over_expected": 1.0671428414719046,
+     "rate_ci": [
+      0.04406468982355147,
+      0.06779105713893027
+     ],
+     "obs_over_expected_ci": [
+      0.9743954208994844,
+      1.149476215623117
+     ],
+     "target_weighted_rate_ci": [
+      0.051024206161991804,
+      0.07895154112060968
+     ]
+    },
+    {
+     "target_decile": 8,
+     "n_targets": 955,
+     "n_edges": 9314,
+     "n_rev": 566,
+     "expected": 496.13124420961384,
+     "expr_median": 0.5525122499999999,
+     "target_weighted_rate": 0.06745229702306113,
+     "share_targets_with_reversal": 0.35602094240837695,
+     "rate": 0.060768735237277216,
+     "obs_over_expected": 1.1408271633883773,
+     "rate_ci": [
+      0.04927813838329764,
+      0.07313202747969431
+     ],
+     "obs_over_expected_ci": [
+      1.0612337696363867,
+      1.2183649857778662
+     ],
+     "target_weighted_rate_ci": [
+      0.05364812313835859,
+      0.07955361024945823
+     ]
+    },
+    {
+     "target_decile": 9,
+     "n_targets": 955,
+     "n_edges": 11680,
+     "n_rev": 703,
+     "expected": 609.4769765940999,
+     "expr_median": 0.75077375,
+     "target_weighted_rate": 0.07010907191854658,
+     "share_targets_with_reversal": 0.43036649214659684,
+     "rate": 0.06018835616438356,
+     "obs_over_expected": 1.1534480004946677,
+     "rate_ci": [
+      0.048881985728412125,
+      0.07193729654586427
+     ],
+     "obs_over_expected_ci": [
+      1.0628116803015615,
+      1.2343680968607063
+     ],
+     "target_weighted_rate_ci": [
+      0.05679543413174111,
+      0.08335305735293186
+     ]
+    },
+    {
+     "target_decile": 10,
+     "n_targets": 956,
+     "n_edges": 17026,
+     "n_rev": 1184,
+     "expected": 933.504945517558,
+     "expr_median": 1.1451514999999999,
+     "target_weighted_rate": 0.075284214405347,
+     "share_targets_with_reversal": 0.5878661087866108,
+     "rate": 0.06954070245506871,
+     "obs_over_expected": 1.268338218972757,
+     "rate_ci": [
+      0.0589288250330639,
+      0.0809185659989862
+     ],
+     "obs_over_expected_ci": [
+      1.185390711359692,
+      1.3488026101868444
+     ],
+     "target_weighted_rate_ci": [
+      0.06290748239330993,
+      0.0881752506201162
+     ]
+    }
+   ],
+   "trend_obs_over_expected": {
+    "rho": 0.9999999999999999,
+    "p": 6.646897422031862e-64,
+    "n": 10
+   },
+   "trend_rate": {
+    "rho": 0.9878787878787878,
+    "p": 9.307459988955518e-08,
+    "n": 10
+   },
+   "regulator_bootstrap": {
+    "n_regulators": 617,
+    "n_boot": 2000,
+    "rate_highest_minus_lowest_ci": [
+     0.045964792515303214,
+     0.06569547281944982
+    ],
+    "obs_over_expected_highest_minus_lowest_ci": [
+     0.8623700206126024,
+     1.0922157318673626
+    ],
+    "share_of_replicates_highest_rate_above_lowest": 1.0,
+    "target_weighted_rate_highest_minus_lowest_ci": [
+     0.04805172206402946,
+     0.07139858966092644
+    ]
+   },
+   "trend_target_weighted_rate": {
+    "rho": 0.9636363636363635,
+    "p": 7.32097480952992e-06,
+    "n": 10
+   }
+  },
+  "n_distinct_targets": 9554
+ }
+}

@@ -4,7 +4,7 @@
 All values come from stored revision results; nothing is re-estimated here.
   a  donor-pair holdout, reversals against matched stable edges (holdout_attrition.json)
   b  guide 1 against guide 2 change between states, per edge (guide_level_holdout_census_edges.csv.gz)
-  c  both-guide agreement by effect size, matched pairs only (guide_level_holdout.json)
+  c  both-guide agreement by effect size, matched pairs only (guide_level_holdout_sdcaliper.json)
   d  census interaction z against mixed-model interaction z, per edge (interaction_contrast_edges,
      interaction_mixed_model_edges)
   e  Arce recurrence by our effect size, matched pairs (arce_matched_recurrence.json)
@@ -115,7 +115,7 @@ def main() -> None:
                  rasterized=True, zorder=2)
     ax_b.axhline(0, color=MUTED, lw=0.5); ax_b.axvline(0, color=MUTED, lw=0.5)
     ax_b.set_xlim(-L, L); ax_b.set_ylim(-L, L); ax_b.set_aspect("equal", adjustable="box")
-    GJ = j("guide_level_holdout.json")["part1_census_anchored"]["strata"][">0.0"]
+    GJ = j("guide_level_holdout_sdcaliper.json")["part1_census_anchored"]["strata"][">0.0"]
     rho, agree = GJ["guide1_vs_guide2_delta_spearman_rev"]["rho"], GJ["guides_agree_on_delta_sign_rev"]
     ax_b.text(0.03, 0.97, f"3,595 reversals (blue)\nSpearman ρ = {rho:.2f}\nsame direction {agree * 100:.1f}%"
               f"\naxes clipped at ±{L:.1f}",
@@ -128,7 +128,7 @@ def main() -> None:
                     "same_direction_rev": agree, "clip": L}
 
     # ---- c: both-guide agreement by effect size, matched pairs
-    S = j("guide_level_holdout.json")["part1_census_anchored"]["strata"]
+    S = j("guide_level_holdout_sdcaliper.json")["part1_census_anchored"]["strata"]
     strata = [(">0.0", "all"), (">0.25", "> 0.25"), (">0.5", "> 0.5"), (">1.0", "> 1.0")]
     plotted["c"] = []
     for x, (key, lab) in enumerate(strata):

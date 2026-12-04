@@ -28,9 +28,29 @@ runs its full SHA-256 and custody chain first). Steps:
  4. Guide level: the same calls from each physical guide separately, and their agreement.
 
 Output: data/revision/decomposition_calibration.json, decomposition_calibration_strata.tsv
+
+A12 (--clustered). The published control interval resamples control rows within strata, but
+control rows are not independent: every CAL row of a regulator comes from that regulator's one
+pseudo-guide pair (two non-targeting guides fixed before outcomes, cal_pseudo_pairs_v5_1.tsv),
+so its rows across targets share the same guides and cells. With --clustered the script reruns
+everything above, asserts that the stored JSON reproduces exactly, and adds (written to
+decomposition_calibration_clustered.json; the original files are not rewritten):
+  * the denominators: 1,899 retained reversals, those with a positive oriented total, those in
+    strata with at least MIN_CTRL controls, and the reversals left out;
+  * the control interval from a cluster bootstrap over pseudo-guide pairs (technical controls)
+    or regulators (regulator-matched stable edges), reversal stratum sizes held fixed as in the
+    published design;
+  * a joint bootstrap over regulators, carrying each regulator's reversals and its control rows
+    together, for the observed rate, the expected rate and their difference;
+  * a sensitivity for the reuse of non-targeting guides across pairs (135 guides fill the 298
+    guide slots of 149 pairs, so pairs are linked into one large component and cannot be
+    resampled as independent blocks): a product-weight bootstrap over guides.
+The cluster bootstraps use the published seed and draw count (SEED, N_BOOT) through a fresh
+generator per interval, so the published draws are unchanged.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -79,7 +99,147 @@ def cluster_ci(df: pd.DataFrame, col: str) -> list[float]:
     return [round(float(x), 4) for x in np.percentile(s[pick].sum(1) / n[pick].sum(1), [2.5, 97.5])]
 
 
-def main() -> None:
+def row_boot_expected(size_rev: pd.Series, Cg: dict, rng: np.random.Generator) -> list[float]:
+    """The published control interval, moved out of main() unchanged (same draws, same order):
+    control rows resampled with replacement within each stratum, reversal stratum sizes fixed.
+    It treats control rows as independent, which they are not (A12); kept so the published
+    interval reproduces and as the naive comparator."""
+    bexp = []
+    for _ in range(N_BOOT):
+        num = 0.0
+        for s, n_rev in size_rev.items():
+            a = Cg[s]
+            num += n_rev * rng.choice(a, len(a)).mean()
+        bexp.append(num / size_rev.sum())
+    return bexp
+
+
+def boot_weights(n_clusters: int, rng: np.random.Generator) -> np.ndarray:
+    """N_BOOT x n_clusters multinomial counts: clusters drawn with replacement, as cluster_ci
+    draws regulators."""
+    pick = rng.integers(0, n_clusters, size=(N_BOOT, n_clusters))
+    return np.stack([np.bincount(p, minlength=n_clusters) for p in pick]).astype(float)
+
+
+def guide_product_weights(guide_a: np.ndarray, guide_b: np.ndarray, rng: np.random.Generator) -> np.ndarray:
+    """N_BOOT x n_pairs weights for pseudo-guide pairs that reuse non-targeting guides: draw the
+    distinct guides with replacement (counts c_g) and weight each pair by c_A x c_B, the
+    product-weight bootstrap for crossed factors (Owen 2007; Owen and Eckles 2012), which is
+    mildly conservative."""
+    codes, uniq = pd.factorize(np.concatenate([guide_a, guide_b]))
+    c = boot_weights(len(uniq), rng)
+    return c[:, codes[:len(guide_a)]] * c[:, codes[len(guide_a):]]
+
+
+def stratum_counts(cluster: pd.Series, stratum: pd.MultiIndex, agree: np.ndarray,
+                   clusters: pd.Index, strata: pd.MultiIndex) -> tuple[np.ndarray, np.ndarray]:
+    """Agreeing rows K and all rows N, clusters x strata; rows outside `strata` are ignored."""
+    ci, si = clusters.get_indexer(cluster), strata.get_indexer(stratum)
+    keep = si >= 0
+    assert (ci[keep] >= 0).all(), "a row's cluster is missing from the cluster index"
+    K, N = np.zeros((len(clusters), len(strata))), np.zeros((len(clusters), len(strata)))
+    np.add.at(K, (ci[keep], si[keep]), np.asarray(agree, float)[keep])
+    np.add.at(N, (ci[keep], si[keep]), 1.0)
+    return K, N
+
+
+def standardised_expected(WK: np.ndarray, WN: np.ndarray, n_rev: np.ndarray) -> np.ndarray:
+    """Control agreement standardised to the reversal stratum sizes: sum_s n_rev_s x rate_s /
+    sum_s n_rev_s. Inputs are (replicates x strata) or (strata,). NaN for a replicate in which
+    a stratum carrying reversals has no control rows (counted and reported, never filled)."""
+    n_rev = np.broadcast_to(n_rev, WK.shape)
+    with np.errstate(invalid="ignore", divide="ignore"):
+        rate = WK / WN
+    bad = ((n_rev > 0) & (WN == 0)).any(axis=-1)
+    val = np.where(n_rev > 0, n_rev * np.where(WN > 0, rate, 0.0), 0.0).sum(-1) / n_rev.sum(-1)
+    return np.where(bad, np.nan, val)
+
+
+def _ci(x: np.ndarray) -> list[float]:
+    x = np.asarray(x, float)
+    return [round(float(v), 4) for v in np.percentile(x[np.isfinite(x)], [2.5, 97.5])]
+
+
+MIN_VALID_SHARE = 0.95   # a cluster interval needs at least this share of usable replicates
+
+
+def clustered_agreement(Rf: pd.DataFrame, Cf: pd.DataFrame, cov: pd.DataFrame, rev_key: pd.Series,
+                        ctrl_key: pd.Series, bexp: list[float], pair_guides: pd.DataFrame | None) -> dict:
+    """A12 intervals for the agreement comparison over the covered strata (cov.index).
+
+    rev_key and ctrl_key give each reversal row and control row a cluster label in one key
+    space: the pseudo-guide pair for technical controls (a reversal takes the pair of its
+    regulator, so the two regulators that share one pair form one cluster) and the regulator
+    for regulator-matched stable edges.
+
+      control_only  resample control clusters; reversal stratum sizes fixed, as in the
+                    published row bootstrap, so the two intervals are directly comparable
+      joint         resample the clusters of both arms together; gives the observed rate,
+                    the expected rate and their difference (excess) under one draw
+      guide_product technical controls only: product weights over the reused guides"""
+    strata = cov.index
+    n_rev = cov.size_rev.to_numpy(float)
+    r_st = pd.MultiIndex.from_arrays([Rf.tbin, Rf.dbin])
+    c_st = pd.MultiIndex.from_arrays([Cf.tbin, Cf.dbin])
+    ctrl_clusters = pd.Index(pd.unique(ctrl_key[c_st.isin(strata)]))
+    Kc, Nc = stratum_counts(ctrl_key, c_st, Cf.agree.to_numpy(), ctrl_clusters, strata)
+    point = float(standardised_expected(Kc.sum(0), Nc.sum(0), n_rev))
+    out: dict = {"expected_point": round(point, 4), "n_boot": N_BOOT,
+                 "row_bootstrap_published": {"ci": _ci(bexp), "se": round(float(np.std(bexp, ddof=1)), 5)}}
+
+    W = boot_weights(len(ctrl_clusters), np.random.default_rng(SEED))
+    e = standardised_expected(W @ Kc, W @ Nc, n_rev)
+    valid = int(np.isfinite(e).sum())
+    assert valid >= MIN_VALID_SHARE * N_BOOT, f"control cluster bootstrap: only {valid} usable replicates"
+    out["control_only_cluster_bootstrap"] = {
+        "n_clusters": len(ctrl_clusters), "n_valid_replicates": valid, "ci": _ci(e),
+        "se": round(float(np.nanstd(e, ddof=1)), 5),
+        "se_ratio_vs_row_bootstrap": round(float(np.nanstd(e, ddof=1) / np.std(bexp, ddof=1)), 3)}
+
+    if pair_guides is not None:
+        g = pair_guides.reindex(ctrl_clusters)
+        assert g.notna().all().all()
+        rng_g = np.random.default_rng(SEED)
+        Wg = guide_product_weights(g.cal_guide_A.to_numpy(), g.cal_guide_B.to_numpy(), rng_g)
+        e = standardised_expected(Wg @ Kc, Wg @ Nc, n_rev)
+        valid = int(np.isfinite(e).sum())
+        assert valid >= MIN_VALID_SHARE * N_BOOT, f"guide product bootstrap: only {valid} usable replicates"
+        # excess under the guide weights: the reversal arm resampled by its own clusters with the
+        # next draws of the same generator, independently of the control arm. This ignores the
+        # positive covariance of the two arms through shared regulators, so it is conservative.
+        rev_clusters = pd.Index(pd.unique(rev_key[r_st.isin(strata)]))
+        Kr1, Nr1 = stratum_counts(rev_key, r_st, Rf.agree.to_numpy(), rev_clusters, strata)
+        Wr = boot_weights(len(rev_clusters), rng_g)
+        obs_g = (Wr @ Kr1).sum(1) / (Wr @ Nr1).sum(1)
+        exc_g = obs_g - e
+        out["control_only_guide_product_bootstrap"] = {
+            "n_guides": int(pd.unique(np.concatenate([g.cal_guide_A, g.cal_guide_B])).size),
+            "n_valid_replicates": valid, "ci": _ci(e), "se": round(float(np.nanstd(e, ddof=1)), 5),
+            "se_ratio_vs_row_bootstrap": round(float(np.nanstd(e, ddof=1) / np.std(bexp, ddof=1)), 3),
+            "excess_ci_with_reversals_resampled_independently": _ci(exc_g),
+            "share_of_replicates_excess_at_most_0": round(float((exc_g[np.isfinite(exc_g)] <= 0).mean()), 4)}
+
+    in_cov = r_st.isin(strata)
+    keys = pd.Index(pd.unique(pd.concat([rev_key[in_cov], ctrl_key[c_st.isin(strata)]])))
+    Kr, Nr = stratum_counts(rev_key, r_st, Rf.agree.to_numpy(), keys, strata)
+    Kc2, Nc2 = stratum_counts(ctrl_key, c_st, Cf.agree.to_numpy(), keys, strata)
+    assert np.array_equal(Nr.sum(0), n_rev)
+    W = boot_weights(len(keys), np.random.default_rng(SEED))
+    WNr = W @ Nr
+    obs = (W @ Kr).sum(1) / WNr.sum(1)
+    exp = standardised_expected(W @ Kc2, W @ Nc2, WNr)
+    exc = obs - exp
+    valid = int(np.isfinite(exc).sum())
+    assert valid >= MIN_VALID_SHARE * N_BOOT, f"joint cluster bootstrap: only {valid} usable replicates"
+    out["joint_cluster_bootstrap"] = {
+        "n_clusters": len(keys), "n_clusters_with_reversals": int((Nr.sum(1) > 0).sum()),
+        "n_valid_replicates": valid,
+        "observed_ci": _ci(obs[np.isfinite(exc)]), "expected_ci": _ci(exp), "excess_ci": _ci(exc),
+        "share_of_replicates_excess_at_most_0": round(float((exc[np.isfinite(exc)] <= 0).mean()), 4)}
+    return out
+
+
+def main(clustered: bool = False) -> None:
     bundle = P.load_production_bundle()
     S = bundle.edge_summary.copy()
 
@@ -170,6 +330,13 @@ def main() -> None:
     }
     out["agreement_conditional_on_total"] = {"reversals_with_nonpositive_total_excluded": n_nonpos,
                                              "t_bins": [str(b) for b in T_BINS], "min_controls_per_stratum": MIN_CTRL}
+    if clustered:   # A12: pseudo-guide pair of every regulator, from the hash-validated CAL map
+        assert P.sha256_file(P.DEFAULT_CAL_MAP) == bundle.manifest["cal_map_sha256"]
+        cmap = pd.read_csv(P.DEFAULT_CAL_MAP, sep="\t").set_index("regulator_ensg")
+        assert cmap.index.is_unique and len(cmap) == 149
+        reg2pair = cmap.apply(lambda r: "|".join(sorted((r.cal_guide_A, r.cal_guide_B))), axis=1)
+        pair_guides = cmap.assign(pair=reg2pair).drop_duplicates("pair").set_index("pair")[["cal_guide_A", "cal_guide_B"]]
+        clus: dict = {}
     strata_rows = []
     for name, Cdf in controls.items():
         Cf = frame(Cdf, False)
@@ -182,13 +349,7 @@ def main() -> None:
         exp = (cov.size_rev * cov.sum_ctrl / cov.size_ctrl).sum() / cov.size_rev.sum()
         # bootstrap the expected rate over control edges within strata (controls are the noisy arm)
         Cg = {s: g.agree.to_numpy() for s, g in Cf.groupby(["tbin", "dbin"])}
-        bexp = []
-        for _ in range(N_BOOT):
-            num = 0.0
-            for s, row in cov.iterrows():
-                a = Cg[s]
-                num += row.size_rev * rng.choice(a, len(a)).mean()
-            bexp.append(num / cov.size_rev.sum())
+        bexp = row_boot_expected(cov.size_rev, Cg, rng)
         per_t = []
         for tb in sorted(Rf.tbin.dropna().unique()):
             r_ = Rf[Rf.tbin == tb]
@@ -207,6 +368,40 @@ def main() -> None:
             "control_unconditional_agreement_signed_on_total": round(float(Cf.agree.mean()), 4),
             "per_abs_total_bin": per_t,
         }
+        if clustered:
+            if name == "technical_CAL":
+                rk, ck, pg = Rf.regulator_ensg.map(reg2pair), Cf.regulator_ensg.map(reg2pair), pair_guides
+            else:
+                rk, ck, pg = Rf.regulator_ensg, Cf.regulator_ensg, None
+            assert rk.notna().all() and ck.notna().all(), f"{name}: a row has no cluster"
+            in_cov = Rf.set_index(["tbin", "dbin"]).index.isin(cov.index)
+            unc = Rf[~in_cov]
+            c_all = Cf.groupby(["tbin", "dbin"]).size()
+            c_info = clustered_agreement(Rf, Cf, cov, rk, ck, bexp, pg)
+            assert abs(c_info["expected_point"] - round(float(exp), 4)) < 1e-12
+            clus[name] = {
+                "denominators": {
+                    "retained_reversals": int(len(R)), "excluded_nonpositive_oriented_total": n_nonpos,
+                    "reversals_with_positive_total": int(len(Rf)),
+                    "reversals_in_covered_strata": int(cov.size_rev.sum()),
+                    "reversals_in_strata_with_fewer_than_min_controls": int(len(unc)),
+                    "covered_share_of_retained": round(float(cov.size_rev.sum() / len(R)), 4),
+                    "min_controls_per_stratum": MIN_CTRL,
+                    "control_rows_in_covered_strata": int(cov.size_ctrl.sum()),
+                    "reversal_regulators_in_covered_strata": int(Rf[in_cov].regulator_ensg.nunique()),
+                    "observed_agreement_in_uncovered_strata": round(float(unc.agree.mean()), 4) if len(unc) else None,
+                    "uncovered_strata": [{"abs_total_bin": f"[{T_BINS[int(tb)]}, {T_BINS[int(tb) + 1]})",
+                                          "detection_tertile": int(db), "rev_n": int(len(g)),
+                                          "rev_agree": round(float(g.agree.mean()), 4),
+                                          "ctrl_n": int(c_all.get((tb, db), 0))}
+                                         for (tb, db), g in unc.groupby(["tbin", "dbin"])]},
+                "observed_reversal_agreement": round(float(obs), 4),
+                "observed_ci_regulator_cluster_published": out["agreement_conditional_on_total"][name]["observed_ci_regulator_cluster"],
+                "expected_from_controls": round(float(exp), 4),
+                "excess": round(float(obs - exp), 4),
+                **{k: v for k, v in c_info.items() if k != "expected_point"},
+                "cluster_unit": ("pseudo-guide pair (one per regulator; two regulators share one pair)"
+                                 if name == "technical_CAL" else "regulator")}
 
     # ---- 3. donor level ----
     U = bundle.unit_effects
@@ -264,10 +459,24 @@ def main() -> None:
                        "guides_give_same_dominant_component": round(float((domA == domB).mean()), 4)}
     out["guide_level"] = guide
 
+    if clustered:   # A12: the stored outputs must reproduce exactly; the new keys go to a new file
+        stored = json.loads((OUT / "decomposition_calibration.json").read_text())
+        assert json.loads(json.dumps(out, default=float)) == stored, "decomposition_calibration.json no longer reproduces"
+        res = {"_what": "A12: clustered uncertainty for the agreement-at-matched-total comparison",
+               "_reproduced_stored_json_exactly": True, "seed": SEED, "n_boot": N_BOOT,
+               "agreement_conditional_on_total": clus}
+        (OUT / "decomposition_calibration_clustered.json").write_text(json.dumps(res, indent=1, default=float))
+        print(json.dumps(res, indent=1, default=float))
+        return
+
     pd.DataFrame(strata_rows).to_csv(OUT / "decomposition_calibration_strata.tsv", sep="\t", index=False)
     (OUT / "decomposition_calibration.json").write_text(json.dumps(out, indent=1, default=float))
     print(json.dumps(out, indent=1, default=float))
 
 
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--clustered", action="store_true",
+                    help="A12: verify the stored JSON reproduces, add cluster-bootstrap intervals and denominators, "
+                         "write decomposition_calibration_clustered.json (original outputs not rewritten)")
+    main(clustered=ap.parse_args().clustered)

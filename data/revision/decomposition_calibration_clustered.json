@@ -1,0 +1,220 @@
+{
+ "_what": "A12: clustered uncertainty for the agreement-at-matched-total comparison",
+ "_reproduced_stored_json_exactly": true,
+ "seed": 20261124,
+ "n_boot": 2000,
+ "agreement_conditional_on_total": {
+  "technical_CAL": {
+   "denominators": {
+    "retained_reversals": 1899,
+    "excluded_nonpositive_oriented_total": 2,
+    "reversals_with_positive_total": 1897,
+    "reversals_in_covered_strata": 1433,
+    "reversals_in_strata_with_fewer_than_min_controls": 464,
+    "covered_share_of_retained": 0.7546,
+    "min_controls_per_stratum": 20,
+    "control_rows_in_covered_strata": 4534,
+    "reversal_regulators_in_covered_strata": 95,
+    "observed_agreement_in_uncovered_strata": 0.9828,
+    "uncovered_strata": [
+     {
+      "abs_total_bin": "[0.3, 0.5)",
+      "detection_tertile": 0,
+      "rev_n": 140,
+      "rev_agree": 0.9643,
+      "ctrl_n": 8
+     },
+     {
+      "abs_total_bin": "[0.5, 0.75)",
+      "detection_tertile": 0,
+      "rev_n": 48,
+      "rev_agree": 1.0,
+      "ctrl_n": 0
+     },
+     {
+      "abs_total_bin": "[0.5, 0.75)",
+      "detection_tertile": 1,
+      "rev_n": 133,
+      "rev_agree": 0.9774,
+      "ctrl_n": 7
+     },
+     {
+      "abs_total_bin": "[0.75, 1.0)",
+      "detection_tertile": 0,
+      "rev_n": 12,
+      "rev_agree": 1.0,
+      "ctrl_n": 0
+     },
+     {
+      "abs_total_bin": "[0.75, 1.0)",
+      "detection_tertile": 1,
+      "rev_n": 53,
+      "rev_agree": 1.0,
+      "ctrl_n": 2
+     },
+     {
+      "abs_total_bin": "[1.0, inf)",
+      "detection_tertile": 0,
+      "rev_n": 10,
+      "rev_agree": 1.0,
+      "ctrl_n": 1
+     },
+     {
+      "abs_total_bin": "[1.0, inf)",
+      "detection_tertile": 1,
+      "rev_n": 68,
+      "rev_agree": 1.0,
+      "ctrl_n": 7
+     }
+    ]
+   },
+   "observed_reversal_agreement": 0.8639,
+   "observed_ci_regulator_cluster_published": [
+    0.8198,
+    0.9009
+   ],
+   "expected_from_controls": 0.7408,
+   "excess": 0.1231,
+   "n_boot": 2000,
+   "row_bootstrap_published": {
+    "ci": [
+     0.6994,
+     0.7795
+    ],
+    "se": 0.02041
+   },
+   "control_only_cluster_bootstrap": {
+    "n_clusters": 107,
+    "n_valid_replicates": 2000,
+    "ci": [
+     0.6848,
+     0.7971
+    ],
+    "se": 0.02912,
+    "se_ratio_vs_row_bootstrap": 1.427
+   },
+   "control_only_guide_product_bootstrap": {
+    "n_guides": 106,
+    "n_valid_replicates": 1994,
+    "ci": [
+     0.6403,
+     0.8291
+    ],
+    "se": 0.04745,
+    "se_ratio_vs_row_bootstrap": 2.325,
+    "excess_ci_with_reversals_resampled_independently": [
+     0.0219,
+     0.2264
+    ],
+    "share_of_replicates_excess_at_most_0": 0.0125
+   },
+   "joint_cluster_bootstrap": {
+    "n_clusters": 115,
+    "n_clusters_with_reversals": 95,
+    "n_valid_replicates": 2000,
+    "observed_ci": [
+     0.8211,
+     0.9019
+    ],
+    "expected_ci": [
+     0.6843,
+     0.796
+    ],
+    "excess_ci": [
+     0.0563,
+     0.187
+    ],
+    "share_of_replicates_excess_at_most_0": 0.0005
+   },
+   "cluster_unit": "pseudo-guide pair (one per regulator; two regulators share one pair)"
+  },
+  "regulator_matched_stable": {
+   "denominators": {
+    "retained_reversals": 1899,
+    "excluded_nonpositive_oriented_total": 2,
+    "reversals_with_positive_total": 1897,
+    "reversals_in_covered_strata": 1759,
+    "reversals_in_strata_with_fewer_than_min_controls": 138,
+    "covered_share_of_retained": 0.9263,
+    "min_controls_per_stratum": 20,
+    "control_rows_in_covered_strata": 3560,
+    "reversal_regulators_in_covered_strata": 99,
+    "observed_agreement_in_uncovered_strata": 1.0,
+    "uncovered_strata": [
+     {
+      "abs_total_bin": "[0.5, 0.75)",
+      "detection_tertile": 0,
+      "rev_n": 48,
+      "rev_agree": 1.0,
+      "ctrl_n": 8
+     },
+     {
+      "abs_total_bin": "[0.75, 1.0)",
+      "detection_tertile": 0,
+      "rev_n": 12,
+      "rev_agree": 1.0,
+      "ctrl_n": 1
+     },
+     {
+      "abs_total_bin": "[1.0, inf)",
+      "detection_tertile": 0,
+      "rev_n": 10,
+      "rev_agree": 1.0,
+      "ctrl_n": 0
+     },
+     {
+      "abs_total_bin": "[1.0, inf)",
+      "detection_tertile": 1,
+      "rev_n": 68,
+      "rev_agree": 1.0,
+      "ctrl_n": 14
+     }
+    ]
+   },
+   "observed_reversal_agreement": 0.8846,
+   "observed_ci_regulator_cluster_published": [
+    0.8436,
+    0.9163
+   ],
+   "expected_from_controls": 0.6,
+   "excess": 0.2846,
+   "n_boot": 2000,
+   "row_bootstrap_published": {
+    "ci": [
+     0.5673,
+     0.6302
+    ],
+    "se": 0.01604
+   },
+   "control_only_cluster_bootstrap": {
+    "n_clusters": 103,
+    "n_valid_replicates": 2000,
+    "ci": [
+     0.5188,
+     0.6869
+    ],
+    "se": 0.04321,
+    "se_ratio_vs_row_bootstrap": 2.695
+   },
+   "joint_cluster_bootstrap": {
+    "n_clusters": 107,
+    "n_clusters_with_reversals": 99,
+    "n_valid_replicates": 2000,
+    "observed_ci": [
+     0.8451,
+     0.9178
+    ],
+    "expected_ci": [
+     0.5157,
+     0.688
+    ],
+    "excess_ci": [
+     0.207,
+     0.3498
+    ],
+    "share_of_replicates_excess_at_most_0": 0.0
+   },
+   "cluster_unit": "regulator"
+  }
+ }
+}

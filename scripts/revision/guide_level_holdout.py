@@ -31,11 +31,25 @@ Part 2  independent cells: discovery inside guide A at three thresholds (the pub
         never share a cell.
 
 All intervals are regulator-clustered bootstraps (edges of one regulator share its cells and
-its knockdown). Writes data/revision/guide_level_holdout.json and
-data/revision/guide_level_holdout_census_edges.csv.gz.
+its knockdown).
+
+Matching scale (A04, audit 3 Dec 2026). The A4 matcher applies its 0.25 caliper per axis and is
+documented to work on axes standardised over the matching population; the Arce matching
+(arce_matched_recurrence.py) and the donor-pair matching (holdout_attrition.py) z-score before
+calling it. Until 4 Dec 2026 this script passed the raw natural-log axes, so its caliper was 0.25
+log units, not 0.25 SD. Both call sites now standardise first: part 1 over every census edge
+evaluable in both guides (strata are cut from it without re-standardising, as A4 does), part 2
+over all discovery instances of a threshold, both folds pooled (as holdout_attrition.py). The
+SD uses ddof=0, as A4.
+
+Writes data/revision/guide_level_holdout_sdcaliper.json and
+data/revision/guide_level_holdout_sdcaliper_census_edges.csv.gz.
+--legacy-unstandardised-caliper reproduces the pre-A04 run and its original outputs,
+data/revision/guide_level_holdout.json and guide_level_holdout_census_edges.csv.gz.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -47,14 +61,18 @@ from scipy import stats
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts/analysis")]
 sys.path.insert(0, str(ROOT / "scripts/revision"))
-from arce_matched_recurrence import cluster_boot, match2d  # noqa: E402  reused, not reimplemented
+from arce_matched_recurrence import CALIPER_SD, cluster_boot, match2d  # noqa: E402  reused, not reimplemented
 
 EXTRACT = ROOT / "data/revision/guide_level_extract.npz"
 CENSUS = ROOT / "data/census/census_master_edges.csv.gz"
 PUBLISHED = ROOT / "data/holdout/holdout_guide_results.json"
 PUB_EDGES = ROOT / "data/holdout/holdout_guide_edges.csv.gz"
-OUT = ROOT / "data/revision/guide_level_holdout.json"
-OUT_EDGES = ROOT / "data/revision/guide_level_holdout_census_edges.csv.gz"
+OUT = ROOT / "data/revision/guide_level_holdout_sdcaliper.json"
+OUT_EDGES = ROOT / "data/revision/guide_level_holdout_sdcaliper_census_edges.csv.gz"
+LEGACY_OUT = ROOT / "data/revision/guide_level_holdout.json"
+LEGACY_OUT_EDGES = ROOT / "data/revision/guide_level_holdout_census_edges.csv.gz"
+RAW_AXES = ("log_minmag", "log_se_weak")          # natural log; pre-A04 matching ran on these
+Z_AXES = ("z_log_minmag", "z_log_se_weak")
 GUIDES = ("guide_1", "guide_2")
 STATES = ("Rest", "Stim48hr")
 N_BOOT = 2000
@@ -83,6 +101,30 @@ def load_extract() -> dict:
 
 def sgn(x: np.ndarray) -> np.ndarray:
     return np.sign(x).astype(int)
+
+
+def standardise_axes(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """Add z-scored copies of the two matching axes, over the rows where both are finite.
+
+    Rows with a non-finite axis get NaN z and cannot be matched. A zero or undefined SD fails
+    loudly instead of silently disabling the caliper.
+    """
+    out = df.copy()
+    fin = np.isfinite(out[list(RAW_AXES)].astype(float)).all(axis=1).to_numpy()
+    info = {"n_rows": int(len(out)), "n_rows_standardised": int(fin.sum()), "ddof": 0}
+    for raw, z in zip(RAW_AXES, Z_AXES):
+        v = out[raw].astype(float).to_numpy()
+        mu, sd = float(v[fin].mean()), float(v[fin].std(ddof=0))
+        if not (np.isfinite(sd) and sd > 0):
+            raise ValueError(f"cannot standardise {raw}: sd={sd} over {int(fin.sum())} rows")
+        out[z] = np.where(fin, (v - mu) / sd, np.nan)
+        info[raw] = {"mean": mu, "sd": sd, "caliper_in_log_units": CALIPER_SD * sd}
+    return out, info
+
+
+def matched(df: pd.DataFrame, legacy: bool, reg_col: str = "regulator") -> pd.DataFrame:
+    """The A4 matcher on standardised axes (0.25 SD), or on raw log axes if legacy (0.25 log units)."""
+    return match2d(df, cols=RAW_AXES if legacy else Z_AXES, reg_col=reg_col)
 
 
 # ---------------------------------------------------------------- part 0
@@ -194,7 +236,7 @@ def diff_ci(d: pd.DataFrame, col: str) -> dict:
     return {"diff": float(f(d)), "ci95": [float(np.percentile(b, 2.5)), float(np.percentile(b, 97.5))]}
 
 
-def part1_census(E: pd.DataFrame) -> dict:
+def part1_census(E: pd.DataFrame, legacy: bool = False, out_edges: Path | None = None) -> dict:
     A = E[E.both_avail].copy()
     A["bg"] = background_rate(A)
     res = {"n_census_edges": int(len(E)), "n_evaluable_both_guides": int(len(A)),
@@ -203,10 +245,12 @@ def part1_census(E: pd.DataFrame) -> dict:
            "n_rev_not_evaluable": int(((E.kind == "rev") & ~E.both_avail).sum()),
            "noise_baseline_per_guide": 0.25, "noise_baseline_both_guides": 0.0625,
            "strata": {}}
+    if not legacy:      # A04: standardise once over the evaluable set; strata reuse it, as A4
+        A, res["standardisation"] = standardise_axes(A)
     for lo in MAG_STRATA:
         S = A[A.minmag > lo]
         rev = S[S.kind == "rev"]
-        M = match2d(S)                                   # within regulator, magnitude AND SE
+        M = matched(S, legacy)                           # within regulator, magnitude AND SE
         Mr, Ms = M[M.kind == "rev"], M[M.kind == "stable"]
         st = {"n_rev": int(len(rev)), "n_rev_regulators": int(rev.regulator.nunique()),
               "n_matched_pairs": int(len(Mr))}
@@ -233,12 +277,14 @@ def part1_census(E: pd.DataFrame) -> dict:
         st["fail_share_top5_regulators"] = float(fail.regulator.value_counts().head(5).sum() / len(fail)) \
             if len(fail) else None
         res["strata"][f">{lo}"] = st
-    A.drop(columns=["bg"]).to_csv(OUT_EDGES, index=False)
+    if out_edges is None:
+        out_edges = LEGACY_OUT_EDGES if legacy else OUT_EDGES
+    A.drop(columns=["bg"] + [c for c in Z_AXES if c in A]).to_csv(out_edges, index=False)
     return res
 
 
 # ---------------------------------------------------------------- part 2
-def part2_independent(G: dict) -> dict:
+def part2_independent(G: dict, legacy: bool = False) -> dict:
     var = G["guide_1"]["var"]
     out = {}
     for name, layer, thr in (("adj_p<0.10", "adj_p_value", 0.10),
@@ -276,8 +322,11 @@ def part2_independent(G: dict) -> dict:
             res["rev_repro"] = rate_ci(rv, "repro")
             res["rev_background"] = float(rv.bg.mean())
             res["stable_repro"] = float(sb.repro.mean())
-            # stable edges matched within regulator and fold on discovery magnitude and SE
-            M = match2d(P, reg_col="reg_fold")
+            # stable edges matched within regulator and fold on discovery magnitude and SE;
+            # A04: standardised over all instances of this threshold, folds pooled
+            if not legacy:
+                P, res["standardisation"] = standardise_axes(P)
+            M = matched(P, legacy, reg_col="reg_fold")
             Mr, Ms = M[M.kind == "rev"], M[M.kind == "stable"]
             res["matched"] = {"n_pairs": int(len(Mr)), "rev": float(Mr.repro.mean()),
                               "stable": float(Ms.repro.mean()),
@@ -290,16 +339,35 @@ def part2_independent(G: dict) -> dict:
     return out
 
 
-def main() -> None:
+def main(argv: list[str] | None = None) -> None:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--legacy-unstandardised-caliper", action="store_true",
+                    help="pre-A04 behaviour: match on raw natural-log axes (0.25 log units)")
+    ap.add_argument("--out", type=Path, help="override the JSON output path")
+    ap.add_argument("--out-edges", type=Path, help="override the census-edge CSV output path")
+    a = ap.parse_args(argv)
+    legacy = a.legacy_unstandardised_caliper
+    out = a.out or (LEGACY_OUT if legacy else OUT)
+    out_edges = a.out_edges or (LEGACY_OUT_EDGES if legacy else OUT_EDGES)
+
     G = load_extract()
     res = {"_what": "B4 guide-level holdout across the census (R2.2, R3.2)",
            "n_regulators_both_states": {g: len(G[g]["rows"]) for g in GUIDES},
            "n_regulators_both_guides": len(set(G["guide_1"]["rows"]) & set(G["guide_2"]["rows"]))}
+    if not legacy:
+        res["matching"] = {
+            "_A04": ("stable edges matched on axes standardised over the matching population; "
+                     "caliper is 0.25 SD per axis, as documented for the A4 matcher. The pre-A04 "
+                     "run (guide_level_holdout.json) used 0.25 natural-log units."),
+            "axes": list(RAW_AXES), "caliper_sd_per_axis": CALIPER_SD,
+            "standardised_over": {
+                "part1": "census edges evaluable in both guides; strata reuse the z values",
+                "part2": "all discovery instances of the threshold, both folds pooled"}}
     res["part0_reproduce_published"] = part0_reproduce(G)
     E = census_frame(G)
-    res["part1_census_anchored"] = part1_census(E)
-    res["part2_independent_cells"] = part2_independent(G)
-    OUT.write_text(json.dumps(res, indent=1, default=float))
+    res["part1_census_anchored"] = part1_census(E, legacy=legacy, out_edges=out_edges)
+    res["part2_independent_cells"] = part2_independent(G, legacy=legacy)
+    out.write_text(json.dumps(res, indent=1, default=float))
     print(json.dumps(res, indent=1, default=float))
 
 
