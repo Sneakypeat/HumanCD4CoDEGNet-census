@@ -1,0 +1,55 @@
+{
+ "_what": "upper bound on non-reproducing share of donor-pair reversal calls, from matched held-out recurrence",
+ "input": "results_data/revision/holdout_attrition_matched_pairs.csv.gz",
+ "seed": 20261203,
+ "n_boot": 2000,
+ "n_pairs": 7995,
+ "n_regulators": 299,
+ "rates": {
+  "rev": {
+   "both": 0.5584740462789243,
+   "rest": 0.7344590368980612,
+   "stim": 0.7702313946216385
+  },
+  "stable": {
+   "both": 0.7468417761100687,
+   "rest": 0.8485303314571607,
+   "stim": 0.8502814258911819
+  }
+ },
+ "estimates": {
+  "nonrepro_both_endpoint_x025": 0.3791302158726163,
+  "nonrepro_both_endpoint_x0": 0.2522190587841233,
+  "nonrepro_per_endpoint_rest": 0.3272923021711826,
+  "nonrepro_per_endpoint_48h": 0.22853061953222642,
+  "nonrepro_per_endpoint_total": 0.555822921703409
+ },
+ "ci95_regulator_bootstrap": {
+  "nonrepro_both_endpoint_x025": [
+   0.2982837591313988,
+   0.46953686665947864
+  ],
+  "nonrepro_both_endpoint_x0": [
+   0.20099820497787338,
+   0.3031752376882812
+  ],
+  "nonrepro_per_endpoint_rest": [
+   0.23287083997964275,
+   0.45386707205413324
+  ],
+  "nonrepro_per_endpoint_48h": [
+   0.1565534905856335,
+   0.30053696417849324
+  ],
+  "nonrepro_per_endpoint_total": [
+   0.4295861463298547,
+   0.6984321864730368
+  ]
+ },
+ "assumptions": [
+  "genuine reversals re-occur like their matched stable edges (same weaker-endpoint size and SE)",
+  "both-endpoint reading: a mislabelled reversal shows both signs at x (0.25 = both random; 0 = never)",
+  "per-endpoint reading: a false reversal has one false call with a random sign; its other end is real",
+  "applies to calls made in one donor pair (two donors), not to census calls made on all four donors"
+ ]
+}

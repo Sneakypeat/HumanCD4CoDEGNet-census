@@ -24,6 +24,7 @@ Each script's header states its inputs, outputs and the question it answers. The
 | `interaction_contrast_census.py` | Test of the difference between the two endpoints for every census edge | yes |
 | `prevalence_interval_and_delta_sweep.py` | Regulator-clustered interval on the reversal rate; sweeps of the significance threshold and the minimum endpoint difference | yes |
 | `null_proportion_census.py` | Storey null proportions of each state's tests | source |
+| `donor_pair_noise_floor.py` | Opposite signs between disjoint donor pairs, within one state against across states, from the atlas's by-donor statistics. Shows excess disagreement across states; not a bound on false reversals | source |
 | `deposited_lfc_shrinkage_check.py` | Whether the deposited log2 fold changes are shrunk | source |
 | `ntc_sham_null.py`, `ntc_smoke.sbatch` | Sham regulators built from non-targeting cells. Only a smoke run was made, with 200 random regulators in the real arm: `data/revision/ntc_sham_null_SMOKE.json` | cluster |
 
@@ -32,6 +33,7 @@ Each script's header states its inputs, outputs and the question it answers. The
 | Script | What it does | Runs from this repository |
 |---|---|---|
 | `holdout_attrition.py` | Donor-pair holdout from discovery to recurrence, with matched stable edges | source |
+| `holdout_mixture_bound.py` | Upper bounds on the share of donor-pair reversal calls that do not recur like their matched stable edges, from the holdout's matched pairs | yes |
 | `guide_level_extract.py`, `.sbatch` | Per-guide statistics for the census regulators (250 MB output, not committed) | source |
 | `guide_level_holdout.py` | Sign agreement between the two guides of each regulator | source (needs the extract above) |
 | `interaction_mixed_model_extract.py`, `.sbatch` | Pseudobulks for the donor- and guide-aware mixed model, committed in `data/revision/interaction_mm/` | cluster |

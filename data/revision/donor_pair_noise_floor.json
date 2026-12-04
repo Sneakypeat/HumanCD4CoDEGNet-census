@@ -1,0 +1,104 @@
+{
+ "_what": "A1d: within-state (noise) vs cross-state opposite-sign rates between disjoint donor pairs",
+ "design": "DESIGN_A1c_local_fdr_noise_reversals_2026-12-03.md (A1d)",
+ "file": "GWCD4i.DE_stats.by_donors.h5mu",
+ "padj": 0.1,
+ "seed": 20261203,
+ "n_boot": 2000,
+ "splits": [
+  [
+   "CE0006864_CE0008162",
+   "CE0008678_CE0010866"
+  ],
+  [
+   "CE0006864_CE0008678",
+   "CE0008162_CE0010866"
+  ],
+  [
+   "CE0006864_CE0010866",
+   "CE0008162_CE0008678"
+  ]
+ ],
+ "n_regulators": 617,
+ "n_targets": 9550,
+ "n_census_targets": 9554,
+ "results": {
+  "overall": {
+   "within_state_rate": 0.004819331289677037,
+   "within_ci95": [
+    0.004012934963966273,
+    0.0059725149753342794
+   ],
+   "cross_state_rate": 0.047930322241723076,
+   "cross_ci95": [
+    0.03835839501152667,
+    0.06290274811472943
+   ],
+   "difference": 0.04311099095204604,
+   "difference_ci95": [
+    0.03388947565049008,
+    0.05778940447493504
+   ],
+   "within_both_significant": 266842,
+   "within_opposite": 1286,
+   "cross_both_significant": 167514,
+   "cross_opposite": 8029,
+   "same_pair_rate": 0.03968934587617589,
+   "same_pair_both_significant": 228550,
+   "same_pair_opposite": 9071
+  },
+  "by_weaker_lfc": {
+   "<=0.25": {
+    "within_rate": 0.008676726639582124,
+    "within_n": 34460,
+    "cross_rate": 0.07662647223780146,
+    "cross_n": 28528,
+    "difference": 0.06794974559821934,
+    "difference_ci95": [
+     0.04307369927602935,
+     0.11361400406334096
+    ]
+   },
+   "0.25-0.5": {
+    "within_rate": 0.004549774193277099,
+    "within_n": 118907,
+    "cross_rate": 0.049479366541305296,
+    "cross_n": 78174,
+    "difference": 0.044929592348028194,
+    "difference_ci95": [
+     0.03491169900651591,
+     0.06275445862386003
+    ]
+   },
+   "0.5-1": {
+    "within_rate": 0.0037725613965874346,
+    "within_n": 81112,
+    "cross_rate": 0.03629105016239625,
+    "cross_n": 44336,
+    "difference": 0.03251848876580881,
+    "difference_ci95": [
+     0.027503362470991284,
+     0.03969652739366614
+    ]
+   },
+   ">1": {
+    "within_rate": 0.004325927757006458,
+    "within_n": 32363,
+    "cross_rate": 0.02221412964311726,
+    "cross_n": 16476,
+    "difference": 0.017888201886110802,
+    "difference_ci95": [
+     0.012999475555709683,
+     0.023784998823332598
+    ]
+   }
+  },
+  "census_projection": {
+   "census_edges": 83489,
+   "census_reversals": 4379,
+   "projection_within_rate_x_census_edges_not_a_bound": 402.3611500438462,
+   "projection_bin_matched_not_a_bound": 467.8311665100078,
+   "note": "reference only, NOT bounds on false reversals: single false calls on edges real in one state are not represented"
+  }
+ }
+}
