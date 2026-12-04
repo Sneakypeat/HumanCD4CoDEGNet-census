@@ -9,6 +9,10 @@ The released census is provided as a signed, directed graph in `data/census/cens
 
 Supplementary Tables S1 to S7 are in [`docs/tables/`](docs/tables/). S4 Table gives, for each of the 4,379 reversals, whether both guides could be evaluated and agree in sign and whether the donor- and guide-aware mixed model gives interaction support, that is, a significant interaction in the reversal's direction. Interaction support does not require the model's fitted endpoints to have opposite signs, so `mixed_model_fitted_endpoints_opposite` records their sign agreement separately. `in_532_subset` and `in_100_subset` flag the two high-magnitude subsets (weaker endpoint above an absolute log2 fold change of 0.5 and 1.0); the 100 are contained in the 532. The table is built from `data/revision/high_magnitude_support_edges.csv.gz` and `data/revision/interaction_mixed_model_edges.csv.gz`.
 
+The Supplementary Notes of the revised manuscript (Notes 1 to 5) are in
+[`docs/Supplementary_Notes_R1.pdf`](docs/Supplementary_Notes_R1.pdf) (also as
+[`.docx`](docs/Supplementary_Notes_R1.docx)).
+
 The extended methods are provided in
 [`docs/Extended_Protocol_M1-M21.pdf`](docs/Extended_Protocol_M1-M21.pdf), and the
 extended results in [`docs/Extended_Analysis_R1-R7.pdf`](docs/Extended_Analysis_R1-R7.pdf).
