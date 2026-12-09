@@ -7,11 +7,12 @@ A regulator can raise a target's expression in one cellular state and lower it i
 ## Data Availability
 The released census is provided as a signed, directed graph in `data/census/census_master_edges.csv.gz`. It carries the per-state log2 fold change, standard error and adjusted p-value of every edge.
 
-Supplementary Tables S1 to S7 are in [`docs/tables/`](docs/tables/). S4 Table gives, for each of the 4,379 reversals, whether both guides could be evaluated and agree in sign and whether the donor- and guide-aware mixed model gives interaction support, that is, a significant interaction in the reversal's direction. Interaction support does not require the model's fitted endpoints to have opposite signs, so `mixed_model_fitted_endpoints_opposite` records their sign agreement separately. `in_532_subset` and `in_100_subset` flag the two high-magnitude subsets (weaker endpoint above an absolute log2 fold change of 0.5 and 1.0); the 100 are contained in the 532. The table is built from `data/revision/high_magnitude_support_edges.csv.gz` and `data/revision/interaction_mixed_model_edges.csv.gz`.
+Supplementary Tables S1 to S11 are in [`docs/tables/`](docs/tables/). S8 Table is the machine-readable edge catalogue of all 83,489 edges, with its columns defined in `S8_Table_columns.csv`; S9 Table lists the housekeeping genes of the alternative normalisation; S10 Table gives donor-specific effects for the S3 Table edges; S11 Table gives regulator enrichment and target convergence in stricter subsets. S4 Table gives, for each of the 4,379 reversals, whether both guides could be evaluated and agree in sign and whether the donor- and guide-aware mixed model gives interaction support, that is, a significant interaction in the reversal's direction. Interaction support does not require the model's fitted endpoints to have opposite signs, so `mixed_model_fitted_endpoints_opposite` records their sign agreement separately. `in_532_subset` and `in_100_subset` flag the two high-magnitude subsets (weaker endpoint above an absolute log2 fold change of 0.5 and 1.0); the 100 are contained in the 532. The table is built from `data/revision/high_magnitude_support_edges.csv.gz` and `data/revision/interaction_mixed_model_edges.csv.gz`.
 
-The Supplementary Notes of the revised manuscript (Notes 1 to 5) are in
-[`docs/Supplementary_Notes_R1.pdf`](docs/Supplementary_Notes_R1.pdf) (also as
-[`.docx`](docs/Supplementary_Notes_R1.docx)).
+The Supplementary Notes of the second revision (Notes 1 to 7) are in
+[`docs/Supplementary_Notes_R2.pdf`](docs/Supplementary_Notes_R2.pdf) (also as
+[`.docx`](docs/Supplementary_Notes_R2.docx)). The first-revision Notes (1 to 5) are kept in
+[`docs/Supplementary_Notes_R1.pdf`](docs/Supplementary_Notes_R1.pdf).
 
 The extended methods are provided in
 [`docs/Extended_Protocol_M1-M21.pdf`](docs/Extended_Protocol_M1-M21.pdf), and the

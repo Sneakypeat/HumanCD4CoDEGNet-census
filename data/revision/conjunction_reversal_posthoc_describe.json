@@ -1,0 +1,90 @@
+{
+ "_what": "A1f post hoc description: weaker endpoint |z| of census reversals versus stable edges",
+ "status": "post hoc, descriptive; computed after the A1f result was seen",
+ "largest_discovered_p_conj": 2.8841292212436403e-08,
+ "endpoint_abs_z_needed_at_that_threshold": 5.548328910640846,
+ "reversals": {
+  "n": 4379,
+  "quantiles": {
+   "0.1": 2.291426976939863,
+   "0.25": 2.467682368977167,
+   "0.5": 2.7061873917008548,
+   "0.75": 3.024286761803249,
+   "0.9": 3.382948771346862,
+   "0.99": 4.2514444073384245
+  },
+  "weaker_abs_z_gt_3.0": 1171,
+  "weaker_abs_z_gt_4.0": 89,
+  "weaker_abs_z_gt_5.0": 7,
+  "weaker_abs_z_ge_threshold": 4
+ },
+ "stable_edges": {
+  "n": 79110,
+  "quantiles": {
+   "0.1": 2.4962518791865764,
+   "0.25": 2.767918178995984,
+   "0.5": 3.185285254114169,
+   "0.75": 3.844733257870292,
+   "0.9": 4.881583750448301,
+   "0.99": 8.64940457793733
+  },
+  "weaker_abs_z_gt_3.0": 47860,
+  "weaker_abs_z_gt_4.0": 17068,
+  "weaker_abs_z_gt_5.0": 7188,
+  "weaker_abs_z_ge_threshold": 4719
+ },
+ "discovered_edges": [
+  {
+   "regulator": "CCNC",
+   "target": "KIF21B",
+   "direction": "lost_on_activation",
+   "lfc_Rest": 0.4331828893594486,
+   "lfc_Stim48": -0.6218751792705748,
+   "z_Rest": 5.548328910640846,
+   "z_Stim48hr": -9.226040536157566,
+   "q_BH": 0.0344626691640088,
+   "q_BY": 0.5499238878468077,
+   "in_532": false,
+   "in_100": false
+  },
+  {
+   "regulator": "NFRKB",
+   "target": "ATP5IF1",
+   "direction": "gained_on_activation",
+   "lfc_Rest": -0.3112631146318531,
+   "lfc_Stim48": 0.3810425135799423,
+   "z_Rest": -5.60100552880433,
+   "z_Stim48hr": 8.595000095006903,
+   "q_BH": 0.0339532001091815,
+   "q_BY": 0.5417942446658073,
+   "in_532": false,
+   "in_100": false
+  },
+  {
+   "regulator": "TADA2B",
+   "target": "RASSF3",
+   "direction": "gained_on_activation",
+   "lfc_Rest": -0.4046084439433857,
+   "lfc_Stim48": 0.3050142066015427,
+   "z_Rest": -6.099175430606877,
+   "z_Stim48hr": 5.6880111894600605,
+   "q_BH": 0.0307156651409499,
+   "q_BY": 0.4901326102086224,
+   "in_532": false,
+   "in_100": false
+  },
+  {
+   "regulator": "TADA2B",
+   "target": "SPSB1",
+   "direction": "gained_on_activation",
+   "lfc_Rest": -0.7711219799705188,
+   "lfc_Stim48": 0.826374714635187,
+   "z_Rest": -5.7055608923564565,
+   "z_Stim48hr": 5.998534857771497,
+   "q_BH": 0.0307156651409499,
+   "q_BY": 0.4901326102086224,
+   "in_532": true,
+   "in_100": false
+  }
+ ]
+}

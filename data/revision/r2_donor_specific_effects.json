@@ -1,0 +1,114 @@
+{
+ "_what": "donor-specific effects (control-rate offset, quasi-Poisson SE) for mixed-model edges",
+ "_caution": "same donors as the census: descriptive donor heterogeneity, not held-out replication",
+ "status_counts": {
+  "ok": 69377,
+  "zero_counts": 379,
+  "no_units": 284
+ },
+ "spearman_donor_mean_vs_census": {
+  "rest": 0.9636717240166891,
+  "stim48": 0.9623155364629217
+ },
+ "by_kind": {
+  "rev": {
+   "edges": 4379,
+   "all_four_donors_estimable": 4138,
+   "distribution_donors_both_signs_given_4": {
+    "0": 6,
+    "1": 49,
+    "2": 444,
+    "3": 1742,
+    "4": 1897
+   },
+   "share_ge3_of_4": 0.8794103431609473,
+   "share_4_of_4": 0.458434026099565
+  },
+  "stable": {
+   "edges": 4376,
+   "all_four_donors_estimable": 4192,
+   "distribution_donors_both_signs_given_4": {
+    "1": 28,
+    "2": 315,
+    "3": 1532,
+    "4": 2317
+   },
+   "share_ge3_of_4": 0.9181774809160306,
+   "share_4_of_4": 0.552719465648855
+  }
+ },
+ "s3_panel": [
+  {
+   "regulator": "CBFB",
+   "target": "IL2RA",
+   "donors_estimable": 4,
+   "donors_both_signs": 3
+  },
+  {
+   "regulator": "STAT5B",
+   "target": "GNLY",
+   "donors_estimable": 3,
+   "donors_both_signs": 1
+  },
+  {
+   "regulator": "MED24",
+   "target": "LTA",
+   "donors_estimable": 4,
+   "donors_both_signs": 3
+  },
+  {
+   "regulator": "MED12",
+   "target": "CD68",
+   "donors_estimable": 4,
+   "donors_both_signs": 3
+  },
+  {
+   "regulator": "BATF",
+   "target": "AHR",
+   "donors_estimable": 4,
+   "donors_both_signs": 3
+  },
+  {
+   "regulator": "CCNC",
+   "target": "CCR5",
+   "donors_estimable": 4,
+   "donors_both_signs": 4
+  },
+  {
+   "regulator": "CCNC",
+   "target": "CCR1",
+   "donors_estimable": 4,
+   "donors_both_signs": 4
+  },
+  {
+   "regulator": "TADA2B",
+   "target": "CCR7",
+   "donors_estimable": 4,
+   "donors_both_signs": 4
+  },
+  {
+   "regulator": "TAF6L",
+   "target": "CCR7",
+   "donors_estimable": 4,
+   "donors_both_signs": 4
+  },
+  {
+   "regulator": "VAV1",
+   "target": "CCR5",
+   "donors_estimable": 4,
+   "donors_both_signs": 4
+  },
+  {
+   "regulator": "ZAP70",
+   "target": "CCR5",
+   "donors_estimable": 3,
+   "donors_both_signs": 3
+  },
+  {
+   "regulator": "PNPT1",
+   "target": "IL2",
+   "donors_estimable": 2,
+   "donors_both_signs": 1
+  }
+ ]
+}

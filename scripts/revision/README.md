@@ -1,6 +1,6 @@
 # Revision analyses
 
-Analyses added during peer review of the manuscript (CSBJ, first revision). Every one is
+Analyses added during peer review of the manuscript (CSBJ, first and second revisions). Every one is
 exploratory (Supplementary Note 4). Outputs are committed under `data/revision/`, so the
 figures and tables that use them do not need the source atlas or a cluster.
 
@@ -76,6 +76,18 @@ Each script's header states its inputs, outputs and the question it answers. The
 | `decomposition_attrition.py`, `decomposition_calibration.py` | Attrition and matched technical envelopes for the single-cell decomposition. They import the frozen Figure 4 response-shape builder, which is not in this repository; they are kept as the record of the computation. With `--clustered`, `decomposition_calibration.py` adds a joint cluster bootstrap over regulators: `data/revision/decomposition_calibration_clustered.json` | no |
 | `composition_both_endpoints.py`, `.sbatch` | Whether composition along the fitted activation axis could set the sign at either endpoint of each reversal, against matched stable edges and randomly assigned activation levels (Supplementary Note 5) | `analyse` step: yes; `extract` step: cluster |
 | `truncated_powerlaw_lrt.py` | Pure against exponentially truncated power law on the degree tails | yes, with one difference. The committed file was written with fewer replicates than the script's defaults: `--families regulator --boot 1000 --e2e 200`, then `--families target --boot 500 --e2e 0` and `--families reversal --boot 500 --e2e 0`. Rerun from a fresh copy with those settings (several hours per family, on a cluster), every bootstrap count, p-value and likelihood ratio is identical. The fitted cutoff parameters of the reversal family agree to 9 × 10⁻⁹ relative, which is the optimizer's precision but outside the 10⁻⁹ tolerance used for the other scripts |
+
+## Second revision (Supplementary Notes 6 and 7, S10 and S11 Tables)
+
+| Script | What it does | Runs from this repository |
+|---|---|---|
+| `conjunction_reversal_test.py` | Conjunction (intersection-union) test for opposite true signs at the two endpoints, over the 4,779,629 pairs of census regulators and census targets with deposited statistics in both states. Known-truth simulations of the same procedure run first, and the script stops before reading real data if any of them fails (Supplementary Note 6). The design record named in its header is not part of this repository | source |
+| `conjunction_reversal_posthoc_describe.py` | Weaker-endpoint z of the reversals and of the stable edges against the threshold the conjunction test required; descriptive | yes |
+| `r2_arce_exact_orientation.py` | Share of reversals whose two Arce et al. endpoint signs equal the atlas signs, against matched stable edges, with a regulator-cluster bootstrap. Reuses `arce_matched_recurrence.py` and first reproduces its stored result | yes |
+| `r2_donor_specific_effects.py` | Donor-specific knockdown effects at rest and 48 h for every mixed-model edge, and for the S3 Table panel (S10 Table) | yes (reads the committed pseudobulks) |
+| `r2_stringent_subset_enrichment.py` | CCNC and SAGA enrichment and target-level directional convergence in stricter subsets, with both nulls refitted on each subset (Supplementary Note 7, S11 Table) | yes |
+| `r2_facts.py` | Counts quoted in the second revision: unique edges of the donor-pair holdout, mixed-model diagnostics, the CBFB–IL2RA values and the housekeeping-gene pool | yes |
+| `r2_activation_level_cells.py` | Knockdown and control cells in each activation level | cluster |
 
 ## Other
 

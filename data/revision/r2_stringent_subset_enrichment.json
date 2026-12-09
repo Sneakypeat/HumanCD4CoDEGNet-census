@@ -1,0 +1,667 @@
+{
+ "_what": "R2 Major 4: enrichment and convergence re-tested in stricter subsets, nulls refitted per subset",
+ "n_sim": 20000,
+ "seed_target_aware": 20260812,
+ "subsets": {
+  "full_census": {
+   "eligible_edges": 83489,
+   "reversals": 4379,
+   "reversal_rate": 0.0524500233563703,
+   "regulators": 617,
+   "targets": 9554,
+   "regulators_with_reversal": 324,
+   "coherence": {
+    "n_targets": 910,
+    "n_single_orientation": 631,
+    "observed": 0.6934065934065934,
+    "null_mean": 0.4667298410188349,
+    "excess": 0.22667675238775847,
+    "z": 15.807800008043444,
+    "p_exact_one_sided": 3.1707183559732205e-57,
+    "excess_boot95": [
+     0.19617247886678152,
+     0.2586547095986255
+    ]
+   },
+   "enrichment": {
+    "decile_enriched": 49,
+    "decile_depleted": 57,
+    "target_aware_enriched": 40,
+    "calibration": {
+     "expected_total": 4379.000000000042,
+     "observed_total": 4379,
+     "target_margin_r": 0.9576086278104202
+    },
+    "focal_and_modules": {
+     "SAGA (6 subunits)": {
+      "observed": 911,
+      "expected": 642.1042,
+      "obs_over_exp": 1.4187728409189662,
+      "simulated_95": [
+       596.0,
+       689.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "Mediator / CDK8": {
+      "observed": 454,
+      "expected": 234.117,
+      "obs_over_exp": 1.9392013395011896,
+      "simulated_95": [
+       206.0,
+       262.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "CCNC": {
+      "observed": 288,
+      "expected": 80.327,
+      "obs_over_exp": 3.585344902710172,
+      "simulated_95": [
+       64.0,
+       97.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "SGF29": {
+      "observed": 166,
+      "expected": 128.4455,
+      "obs_over_exp": 1.2923769225079897,
+      "simulated_95": [
+       108.0,
+       149.02499999999782
+      ],
+      "p_upper": 0.00039998000099995
+     },
+     "SUPT20H": {
+      "observed": 100,
+      "expected": 84.7757,
+      "obs_over_exp": 1.1795833004032996,
+      "simulated_95": [
+       68.0,
+       102.0
+      ],
+      "p_upper": 0.048347582620868954
+     },
+     "SUPT7L": {
+      "observed": 148,
+      "expected": 81.4874,
+      "obs_over_exp": 1.8162317118965632,
+      "simulated_95": [
+       65.0,
+       98.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "TADA1": {
+      "observed": 100,
+      "expected": 78.1721,
+      "obs_over_exp": 1.2792287785539853,
+      "simulated_95": [
+       62.0,
+       95.0
+      ],
+      "p_upper": 0.006199690015499225
+     },
+     "TADA2B": {
+      "observed": 268,
+      "expected": 177.90295,
+      "obs_over_exp": 1.506439325486171,
+      "simulated_95": [
+       154.0,
+       203.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "TAF6L": {
+      "observed": 129,
+      "expected": 91.32055,
+      "obs_over_exp": 1.4126064724752534,
+      "simulated_95": [
+       74.0,
+       110.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     }
+    },
+    "focal_q_target_aware": {
+     "CCNC": 0.0014689741703391023,
+     "SGF29": 0.008365683410744717,
+     "SUPT20H": 0.3776007402161537,
+     "SUPT7L": 0.0014689741703391023,
+     "TADA1": 0.07969184874089628,
+     "TADA2B": 0.0014689741703391023,
+     "TAF6L": 0.0014689741703391023
+    }
+   }
+  },
+  "padj_0.05": {
+   "eligible_edges": 54861,
+   "reversals": 1896,
+   "reversal_rate": 0.03456006999507847,
+   "regulators": 609,
+   "targets": 8923,
+   "regulators_with_reversal": 208,
+   "coherence": {
+    "n_targets": 317,
+    "n_single_orientation": 262,
+    "observed": 0.8264984227129337,
+    "null_mean": 0.5126659446110117,
+    "excess": 0.31383247810192205,
+    "z": 13.522093018637511,
+    "p_exact_one_sided": 3.103730335031412e-43,
+    "excess_boot95": [
+     0.2669671332211837,
+     0.36171083620470385
+    ]
+   },
+   "enrichment": {
+    "decile_enriched": 28,
+    "decile_depleted": 19,
+    "target_aware_enriched": 21,
+    "calibration": {
+     "expected_total": 1896.0000000003317,
+     "observed_total": 1896,
+     "target_margin_r": 0.9441933811689954
+    },
+    "focal_and_modules": {
+     "SAGA (6 subunits)": {
+      "observed": 511,
+      "expected": 327.02215,
+      "obs_over_exp": 1.5625852866541303,
+      "simulated_95": [
+       294.0,
+       361.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "Mediator / CDK8": {
+      "observed": 237,
+      "expected": 102.9282,
+      "obs_over_exp": 2.3025759704337587,
+      "simulated_95": [
+       85.0,
+       122.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "CCNC": {
+      "observed": 162,
+      "expected": 36.44505,
+      "obs_over_exp": 4.445048092950894,
+      "simulated_95": [
+       26.0,
+       48.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "SGF29": {
+      "observed": 98,
+      "expected": 66.5733,
+      "obs_over_exp": 1.472061622302034,
+      "simulated_95": [
+       52.0,
+       82.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "SUPT20H": {
+      "observed": 50,
+      "expected": 43.082,
+      "obs_over_exp": 1.1605775033656747,
+      "simulated_95": [
+       31.0,
+       56.0
+      ],
+      "p_upper": 0.14919254037298135
+     },
+     "SUPT7L": {
+      "observed": 69,
+      "expected": 36.28485,
+      "obs_over_exp": 1.901620097644058,
+      "simulated_95": [
+       26.0,
+       47.02499999999782
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "TADA1": {
+      "observed": 49,
+      "expected": 37.7416,
+      "obs_over_exp": 1.2983021387540539,
+      "simulated_95": [
+       27.0,
+       49.0
+      ],
+      "p_upper": 0.03304834758262087
+     },
+     "TADA2B": {
+      "observed": 173,
+      "expected": 96.8743,
+      "obs_over_exp": 1.7858193555979243,
+      "simulated_95": [
+       79.0,
+       115.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "TAF6L": {
+      "observed": 72,
+      "expected": 46.4661,
+      "obs_over_exp": 1.54951674446532,
+      "simulated_95": [
+       34.0,
+       59.0
+      ],
+      "p_upper": 9.99950002499875e-05
+     }
+    },
+    "focal_q_target_aware": {
+     "CCNC": 0.003044847757612119,
+     "SGF29": 0.003044847757612119,
+     "SUPT20H": 1.0,
+     "SUPT7L": 0.003044847757612119,
+     "TADA1": 0.5564146450211735,
+     "TADA2B": 0.003044847757612119,
+     "TAF6L": 0.005074746262686865
+    }
+   }
+  },
+  "padj_0.01": {
+   "eligible_edges": 26943,
+   "reversals": 415,
+   "reversal_rate": 0.01540288757747838,
+   "regulators": 548,
+   "targets": 7231,
+   "regulators_with_reversal": 78,
+   "coherence": {
+    "n_targets": 56,
+    "n_single_orientation": 54,
+    "observed": 0.9642857142857143,
+    "null_mean": 0.6038029430886575,
+    "excess": 0.3604827711970569,
+    "z": 7.447918615042423,
+    "p_exact_one_sided": 1.3499677537975364e-14,
+    "excess_boot95": [
+     0.26568061155114725,
+     0.4551076651523079
+    ]
+   },
+   "enrichment": {
+    "decile_enriched": 6,
+    "decile_depleted": 1,
+    "target_aware_enriched": 4,
+    "calibration": {
+     "expected_total": 415.000000002834,
+     "observed_total": 415,
+     "target_margin_r": 0.9049062511410696
+    },
+    "focal_and_modules": {
+     "SAGA (6 subunits)": {
+      "observed": 184,
+      "expected": 94.19575,
+      "obs_over_exp": 1.9533790006449334,
+      "simulated_95": [
+       77.0,
+       113.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "Mediator / CDK8": {
+      "observed": 59,
+      "expected": 21.1539,
+      "obs_over_exp": 2.7890838096048483,
+      "simulated_95": [
+       13.0,
+       30.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "CCNC": {
+      "observed": 44,
+      "expected": 8.3019,
+      "obs_over_exp": 5.2999915681952325,
+      "simulated_95": [
+       3.0,
+       14.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "SGF29": {
+      "observed": 31,
+      "expected": 18.4104,
+      "obs_over_exp": 1.6838308781992788,
+      "simulated_95": [
+       11.0,
+       27.0
+      ],
+      "p_upper": 0.0031498425078746064
+     },
+     "SUPT20H": {
+      "observed": 14,
+      "expected": 11.48675,
+      "obs_over_exp": 1.2187955688075391,
+      "simulated_95": [
+       6.0,
+       18.0
+      ],
+      "p_upper": 0.25478726063696816
+     },
+     "SUPT7L": {
+      "observed": 22,
+      "expected": 8.789,
+      "obs_over_exp": 2.5031289111389237,
+      "simulated_95": [
+       4.0,
+       15.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "TADA1": {
+      "observed": 16,
+      "expected": 9.9912,
+      "obs_over_exp": 1.6014092401313156,
+      "simulated_95": [
+       5.0,
+       16.0
+      ],
+      "p_upper": 0.038698065096745164
+     },
+     "TADA2B": {
+      "observed": 76,
+      "expected": 32.90975,
+      "obs_over_exp": 2.3093460144789915,
+      "simulated_95": [
+       23.0,
+       44.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "TAF6L": {
+      "observed": 25,
+      "expected": 12.60865,
+      "obs_over_exp": 1.9827657996692745,
+      "simulated_95": [
+       7.0,
+       20.0
+      ],
+      "p_upper": 0.00044997750112494374
+     }
+    },
+    "focal_q_target_aware": {
+     "CCNC": 0.01095945202739863,
+     "SGF29": 0.287685615719214,
+     "SUPT20H": 1.0,
+     "SUPT7L": 0.01095945202739863,
+     "TADA1": 1.0,
+     "TADA2B": 0.01095945202739863,
+     "TAF6L": 0.054797260136993146
+    }
+   }
+  },
+  "both_abs_lfc_gt_0.5": {
+   "eligible_edges": 25641,
+   "reversals": 532,
+   "reversal_rate": 0.02074802074802075,
+   "regulators": 580,
+   "targets": 5952,
+   "regulators_with_reversal": 170,
+   "coherence": {
+    "n_targets": 81,
+    "n_single_orientation": 74,
+    "observed": 0.9135802469135802,
+    "null_mean": 0.5437000630519843,
+    "excess": 0.36988018386159605,
+    "z": 8.276047832802272,
+    "p_exact_one_sided": 7.464051045811306e-18,
+    "excess_boot95": [
+     0.2789288550476837,
+     0.4509871527533034
+    ]
+   },
+   "enrichment": {
+    "decile_enriched": 9,
+    "decile_depleted": 1,
+    "target_aware_enriched": 4,
+    "calibration": {
+     "expected_total": 532.0000000004422,
+     "observed_total": 532,
+     "target_margin_r": 0.9318756578930413
+    },
+    "focal_and_modules": {
+     "SAGA (6 subunits)": {
+      "observed": 78,
+      "expected": 44.92655,
+      "obs_over_exp": 1.7361671439271433,
+      "simulated_95": [
+       33.0,
+       58.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "Mediator / CDK8": {
+      "observed": 34,
+      "expected": 21.9507,
+      "obs_over_exp": 1.5489255467934961,
+      "simulated_95": [
+       14.0,
+       31.0
+      ],
+      "p_upper": 0.00679966001699915
+     },
+     "CCNC": {
+      "observed": 22,
+      "expected": 6.5356,
+      "obs_over_exp": 3.366179080727095,
+      "simulated_95": [
+       2.0,
+       12.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "SGF29": {
+      "observed": 13,
+      "expected": 8.5352,
+      "obs_over_exp": 1.5231043209297968,
+      "simulated_95": [
+       4.0,
+       14.0
+      ],
+      "p_upper": 0.07744612769361532
+     },
+     "SUPT20H": {
+      "observed": 7,
+      "expected": 4.34875,
+      "obs_over_exp": 1.6096579476861168,
+      "simulated_95": [
+       1.0,
+       9.0
+      ],
+      "p_upper": 0.14039298035098244
+     },
+     "SUPT7L": {
+      "observed": 9,
+      "expected": 3.61535,
+      "obs_over_exp": 2.489385536670032,
+      "simulated_95": [
+       1.0,
+       7.0
+      ],
+      "p_upper": 0.008199590020498975
+     },
+     "TADA1": {
+      "observed": 11,
+      "expected": 7.00805,
+      "obs_over_exp": 1.5696235043985132,
+      "simulated_95": [
+       3.0,
+       12.0
+      ],
+      "p_upper": 0.08844557772111394
+     },
+     "TADA2B": {
+      "observed": 27,
+      "expected": 15.22665,
+      "obs_over_exp": 1.7732068445784201,
+      "simulated_95": [
+       8.0,
+       23.0
+      ],
+      "p_upper": 0.002599870006499675
+     },
+     "TAF6L": {
+      "observed": 11,
+      "expected": 6.19255,
+      "obs_over_exp": 1.7763280070407184,
+      "simulated_95": [
+       2.0,
+       11.0
+      ],
+      "p_upper": 0.044197790110494475
+     }
+    },
+    "focal_q_target_aware": {
+     "CCNC": 0.014499275036248187,
+     "SGF29": 1.0,
+     "SUPT20H": 1.0,
+     "SUPT7L": 0.5284180235432673,
+     "TADA1": 1.0,
+     "TADA2B": 0.27065313400996616,
+     "TAF6L": 1.0
+    }
+   }
+  },
+  "mm_two_endpoint": {
+   "eligible_edges": 81575,
+   "reversals": 2465,
+   "reversal_rate": 0.030217591173766472,
+   "regulators": 617,
+   "targets": 9539,
+   "regulators_with_reversal": 258,
+   "coherence": {
+    "n_targets": 452,
+    "n_single_orientation": 337,
+    "observed": 0.745575221238938,
+    "null_mean": 0.5052275731412417,
+    "excess": 0.24034764809769632,
+    "z": 11.503484414030172,
+    "p_exact_one_sided": 8.068689630962698e-32,
+    "excess_boot95": [
+     0.19719024119948053,
+     0.28256324191811943
+    ]
+   },
+   "enrichment": {
+    "decile_enriched": 39,
+    "decile_depleted": 26,
+    "target_aware_enriched": 32,
+    "calibration": {
+     "expected_total": 2465.00000000015,
+     "observed_total": 2465,
+     "target_margin_r": 0.9315335710206613
+    },
+    "focal_and_modules": {
+     "SAGA (6 subunits)": {
+      "observed": 584,
+      "expected": 365.34015,
+      "obs_over_exp": 1.5985103197663877,
+      "simulated_95": [
+       330.0,
+       401.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "Mediator / CDK8": {
+      "observed": 210,
+      "expected": 122.7159,
+      "obs_over_exp": 1.711269688768937,
+      "simulated_95": [
+       103.0,
+       144.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "CCNC": {
+      "observed": 112,
+      "expected": 38.8792,
+      "obs_over_exp": 2.8807177102409516,
+      "simulated_95": [
+       28.0,
+       51.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "SGF29": {
+      "observed": 108,
+      "expected": 74.1045,
+      "obs_over_exp": 1.4574013723862922,
+      "simulated_95": [
+       58.0,
+       91.0
+      ],
+      "p_upper": 0.00014999250037498125
+     },
+     "SUPT20H": {
+      "observed": 58,
+      "expected": 47.86485,
+      "obs_over_exp": 1.211745153280539,
+      "simulated_95": [
+       35.0,
+       61.0
+      ],
+      "p_upper": 0.07699615019249037
+     },
+     "SUPT7L": {
+      "observed": 77,
+      "expected": 43.5068,
+      "obs_over_exp": 1.7698382781542197,
+      "simulated_95": [
+       31.0,
+       57.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "TADA1": {
+      "observed": 68,
+      "expected": 44.5263,
+      "obs_over_exp": 1.5271873027850955,
+      "simulated_95": [
+       33.0,
+       57.0
+      ],
+      "p_upper": 0.0002999850007499625
+     },
+     "TADA2B": {
+      "observed": 179,
+      "expected": 102.13515,
+      "obs_over_exp": 1.7525797925591728,
+      "simulated_95": [
+       83.0,
+       122.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     },
+     "TAF6L": {
+      "observed": 94,
+      "expected": 53.20255,
+      "obs_over_exp": 1.766832604828152,
+      "simulated_95": [
+       40.0,
+       67.0
+      ],
+      "p_upper": 4.999750012499375e-05
+     }
+    },
+    "focal_q_target_aware": {
+     "CCNC": 0.0019902230694916864,
+     "SGF29": 0.004870809091124391,
+     "SUPT20H": 0.698626833364214,
+     "SUPT7L": 0.0019902230694916864,
+     "TADA1": 0.008608871881987296,
+     "TADA2B": 0.0019902230694916864,
+     "TAF6L": 0.0019902230694916864
+    }
+   }
+  }
+ }
+}

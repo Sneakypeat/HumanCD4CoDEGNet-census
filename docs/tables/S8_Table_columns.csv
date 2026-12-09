@@ -1,0 +1,59 @@
+column,description
+regulator,knocked-down gene (symbol)
+regulator_ensg,Ensembl ID of the regulator
+target,downstream gene (symbol)
+target_ensg,Ensembl ID of the target
+kind,reversal (opposite endpoint signs) or stable (same sign); both states adjusted p < 0.10
+orientation,"positive_to_negative, negative_to_positive (knockdown response at rest -> 48 h) or same_sign"
+log2FC_Rest,"DESeq2 log2 fold change, knockdown vs non-targeting, rest (deposited, unshrunk)"
+SE_Rest,its standard error
+adj_p_Rest,deposited adjusted p (per-regulator Benjamini-Hochberg)
+log2FC_Stim48,"as log2FC_Rest, 48 h"
+SE_Stim48,its standard error
+adj_p_Stim48,"adjusted p, 48 h"
+log2FC_Stim8,log2 fold change at 8 h
+z_Stim8,Wald z at 8 h
+adj_p_Stim8,adjusted p at 8 h
+baseMean_Rest,"DESeq2 baseMean, rest"
+baseMean_Stim48hr,"DESeq2 baseMean, 48 h"
+z_Rest,"Wald z = log2FC / SE, rest"
+z_Stim48,"Wald z, 48 h"
+weaker_abs_log2FC,smaller absolute endpoint log2 fold change
+high_magnitude_subset_gt_0.5,both endpoints |log2FC| > 0.5
+high_magnitude_subset_gt_1.0,both > 1.0
+endpoint_difference_z,(log2FC_Rest - log2FC_Stim48) / sqrt(SE_Rest^2 + SE_Stim48^2)
+endpoint_difference_q,Benjamini-Hochberg q of that contrast over the census (approximation: shared donors)
+guide_check,both guides evaluable and both reproduce both endpoint signs (discovery data)
+mixed_model_status,negative-binomial mixed model: ok / not_estimable (reversals and matched stable edges only)
+mixed_model_family,"nbinom2, or poisson at the overdispersion boundary"
+mixed_model_rest,fitted knockdown effect at rest (log2)
+mixed_model_rest_se,its SE
+mixed_model_stim,fitted effect at 48 h (log2)
+mixed_model_stim_se,its SE
+mixed_model_inter,perturbation-by-activation interaction (log2)
+mixed_model_inter_se,its SE
+mixed_model_q_inter,BH q of the Wald interaction test over tested edges
+mixed_model_q_inter_t3,the same referred to t with 3 df (four donors)
+mixed_model_right_sign,interaction has the sign of the census endpoint difference
+donors_estimable,donors (of 4) with estimable donor-specific effects at both endpoints
+donors_with_both_atlas_signs,donors whose two donor-specific effects carry the census signs (same data)
+holdout_discovery_directions,"of the six donor-pair directions (four donors), those calling the edge a reversal"
+holdout_both_signs_recur,"of those, directions in which both signs recur in the held-out pair"
+holdout_testable,directions with both endpoints significant in the held-out pair
+holdout_testable_reproduced,"of those, directions reproducing both signs"
+arce_effect_rest,Arce et al. Perturb-CITE-seq Teff effect at rest (covered edges)
+arce_effect_stim,Arce effect at 48 h
+arce_padj_rest,Arce adjusted p at rest
+arce_padj_stim,Arce adjusted p at 48 h
+arce_opposite_signs,Arce endpoints have opposite signs
+arce_both_atlas_signs,Arce endpoint signs both equal the census signs (exact orientation)
+housekeeping_norm_lfc_Rest,re-estimated with housekeeping-gene size factors (37 regulators)
+housekeeping_norm_lfc_Stim48,"as above, 48 h"
+raw_count_lfc_Rest,re-estimated on raw counts per cell
+raw_count_lfc_Stim48,"as above, 48 h"
+weaker_endpoint_abs_z,smaller absolute Wald z of the two endpoints
+conjunction_p,intersection-union p-value for opposite true signs in the census orientation (reversals)
+conjunction_q_BH,"its Benjamini-Hochberg q over the 4,779,629 pairs of the census universe (reversals)"
+conjunction_rank,"rank of the reversal by conjunction_p among the 4,379 (1 = strongest weaker endpoint)"
+both_adj_p_below_0.01,adjusted p < 0.01 at both endpoints
+mm_two_endpoint_support,"mixed model fits opposite signs in the census orientation, each endpoint p < 0.05"

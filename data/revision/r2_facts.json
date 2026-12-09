@@ -1,0 +1,59 @@
+{
+ "holdout": {
+  "matched_reversal_instances": 7995,
+  "directions": 6,
+  "donors_in_all_directions": 4,
+  "unique_edges": 6164,
+  "edges_in_more_than_one_direction": 1254,
+  "max_directions_per_edge": 6,
+  "unconditional_both_signs_rev": 0.5584740462789243,
+  "unconditional_both_signs_stable": 0.7468417761100687
+ },
+ "mixed_model": {
+  "model": "guide units of the regulator; y ~ 1 + S + offset(log(lib) + log(control rate, same donor and lane)) + (1|guide) + (0+S|guide) + (1|donor) + (0+S|donor); nbinom2, dispformula ~ log(n_cells)",
+  "batch_structure": "every lane carries one activation state; lane crossed with donor within state; state main effect not separable from lane",
+  "glmmTMB_version": "1.1.14",
+  "reversals_tested": 4379,
+  "reversals_not_estimable": 22,
+  "reversals_poisson_boundary": 181,
+  "reversals_all_four_variances_free": 3964,
+  "reversals_fitted_any_variance_at_zero": 393,
+  "single_guide_reversals": 7,
+  "single_guide_reversals_guide_variances_at_zero": 3,
+  "single_guide_reversal_status": {
+   "ok": 7
+  },
+  "stable_tested": 4376,
+  "stable_not_estimable": 26,
+  "reversals_opposite_fitted_endpoints_both_p05": 2465,
+  "stable_opposite_fitted_endpoints_both_p05": 0,
+  "reversals_interaction_q05_right_sign": 4067,
+  "reversals_interaction_q05_t3": 0
+ },
+ "cbfb_il2ra": {
+  "lfc_Rest": 2.683368775028389,
+  "se_Rest": 0.2567238529958997,
+  "adjp_Rest": 3.82377968796642e-22,
+  "lfc_Stim48": -0.5014075050693492,
+  "se_Stim48": 0.098098315593412,
+  "adjp_Stim48": 5.77914263659656e-05,
+  "abs_lfc_Stim48_gt_0.5": true,
+  "stim48_95ci": [
+   -0.6936766720930754,
+   -0.30913833804562296
+  ]
+ },
+ "housekeeping": {
+  "eligible": 1695,
+  "pool": 500,
+  "max_abs_log2_stim_over_rest": 0.19657423842565358,
+  "per_regulator_min": 351,
+  "per_regulator_max": 500,
+  "n_regulators": 37,
+  "groups": {
+   "rna_shift": 15,
+   "random": 15,
+   "focal": 7
+  }
+ }
+}

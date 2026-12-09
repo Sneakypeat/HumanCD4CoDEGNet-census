@@ -1,0 +1,112 @@
+{
+ "_what": "exact endpoint-sign (orientation) reproduction of atlas reversals in Arce et al.",
+ "_inference": "regulator-cluster bootstrap, 10,000 resamples",
+ "datasets": {
+  "perturbseq": {
+   "n_edges": 3497,
+   "n_regulators": 11,
+   "reproduced_R1_matched": {
+    "n_rev": 234,
+    "rev_opposite_rate": 0.47435897435897434,
+    "stable_opposite_rate": 0.21367521367521367
+   },
+   "all_edges": {
+    "n_rev": 241,
+    "rev_opposite_signs": 116,
+    "rev_exact_orientation": 104,
+    "rev_exact_orientation_rate": 0.4315352697095436,
+    "rev_flips_in_atlas_orientation_share": 0.896551724137931,
+    "rev_flips_orientation_binom_p_vs_0.5": 1.8667049442323873e-19,
+    "n_stable": 3256,
+    "stable_exact_signs_rate": 0.7346437346437347,
+    "positive_to_negative": {
+     "n": 101,
+     "exact": 53
+    },
+    "negative_to_positive": {
+     "n": 140,
+     "exact": 51
+    },
+    "rev_exact_orientation_rate_ci": [
+     0.3793103448275862,
+     0.4961832061068702
+    ],
+    "rev_flips_in_atlas_orientation_share_ci": [
+     0.8333333333333334,
+     0.9620277138473341
+    ]
+   },
+   "matched": {
+    "n_rev": 234,
+    "rev_opposite_signs": 111,
+    "rev_exact_orientation": 101,
+    "rev_exact_orientation_rate": 0.43162393162393164,
+    "rev_flips_in_atlas_orientation_share": 0.9099099099099099,
+    "rev_flips_orientation_binom_p_vs_0.5": 4.396658681450787e-20,
+    "n_stable": 234,
+    "stable_exact_signs_rate": 0.7649572649572649,
+    "positive_to_negative": {
+     "n": 100,
+     "exact": 53
+    },
+    "negative_to_positive": {
+     "n": 134,
+     "exact": 48
+    },
+    "rev_exact_orientation_rate_ci": [
+     0.37951672762478483,
+     0.5027639916346724
+    ],
+    "rev_flips_in_atlas_orientation_share_ci": [
+     0.8531468531468531,
+     0.9767441860465116
+    ]
+   }
+  },
+  "bulk": {
+   "n_edges": 1379,
+   "n_regulators": 2,
+   "reproduced_R1_matched": {
+    "n_rev": 107,
+    "rev_opposite_rate": 0.4205607476635514,
+    "stable_opposite_rate": 0.21495327102803738
+   },
+   "all_edges": {
+    "n_rev": 108,
+    "rev_opposite_signs": 45,
+    "rev_exact_orientation": 39,
+    "rev_exact_orientation_rate": 0.3611111111111111,
+    "rev_flips_in_atlas_orientation_share": 0.8666666666666667,
+    "rev_flips_orientation_binom_p_vs_0.5": 5.417768988991156e-07,
+    "n_stable": 1271,
+    "stable_exact_signs_rate": 0.7380015735641228,
+    "positive_to_negative": {
+     "n": 51,
+     "exact": 21
+    },
+    "negative_to_positive": {
+     "n": 57,
+     "exact": 18
+    }
+   },
+   "matched": {
+    "n_rev": 107,
+    "rev_opposite_signs": 45,
+    "rev_exact_orientation": 39,
+    "rev_exact_orientation_rate": 0.3644859813084112,
+    "rev_flips_in_atlas_orientation_share": 0.8666666666666667,
+    "rev_flips_orientation_binom_p_vs_0.5": 5.417768988991156e-07,
+    "n_stable": 107,
+    "stable_exact_signs_rate": 0.7009345794392523,
+    "positive_to_negative": {
+     "n": 51,
+     "exact": 21
+    },
+    "negative_to_positive": {
+     "n": 56,
+     "exact": 18
+    }
+   }
+  }
+ }
+}

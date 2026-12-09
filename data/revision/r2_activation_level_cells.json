@@ -1,0 +1,68 @@
+{
+ "_what": "knockdown and control cells per activation level, census regulators",
+ "units_sha256": "b5150a297222c135069b9c85b153b0343381dfafe376c68e9e7772d9c6223cdc",
+ "n_units": 9227,
+ "regulators": 617,
+ "by_condition": {
+  "Rest": {
+   "knockdown_cells_total": {
+    "least activated": 124267,
+    "middle": 124070,
+    "most activated": 124591
+   },
+   "knockdown_cells_per_regulator_median": {
+    "least activated": 148.0,
+    "middle": 145.0,
+    "most activated": 140.0
+   },
+   "knockdown_cells_per_regulator_min": {
+    "least activated": 3.0,
+    "middle": 7.0,
+    "most activated": 8.0
+   },
+   "regulators_ge10_cells_every_level_all_donors": 255,
+   "regulators": 617,
+   "control_cells_total": 313989,
+   "control_fraction_per_level": {
+    "least activated": 0.3333367078432186,
+    "middle": 0.33332388254706735,
+    "most activated": 0.333339409609714
+   },
+   "control_cells_per_level_approx": {
+    "least activated": 104664,
+    "middle": 104660,
+    "most activated": 104665
+   }
+  },
+  "Stim48hr": {
+   "knockdown_cells_total": {
+    "least activated": 117610,
+    "middle": 109460,
+    "most activated": 107686
+   },
+   "knockdown_cells_per_regulator_median": {
+    "least activated": 137.0,
+    "middle": 127.99999999999999,
+    "most activated": 120.99999999999999
+   },
+   "knockdown_cells_per_regulator_min": {
+    "least activated": 10.999999999999998,
+    "middle": 5.999999999999998,
+    "most activated": 4.999999999999998
+   },
+   "regulators_ge10_cells_every_level_all_donors": 223,
+   "regulators": 617,
+   "control_cells_total": 322089,
+   "control_fraction_per_level": {
+    "least activated": 0.3333334193273312,
+    "middle": 0.33333058939479726,
+    "most activated": 0.3333359912778716
+   },
+   "control_cells_per_level_approx": {
+    "least activated": 107363,
+    "middle": 107362,
+    "most activated": 107364
+   }
+  }
+ }
+}
