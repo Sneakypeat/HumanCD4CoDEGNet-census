@@ -87,7 +87,7 @@ Each script's header states its inputs, outputs and the question it answers. The
 | `r2_donor_specific_effects.py` | Donor-specific knockdown effects at rest and 48 h for every mixed-model edge, and for the S3 Table panel (S10 Table) | yes (reads the committed pseudobulks) |
 | `r2_stringent_subset_enrichment.py` | CCNC and SAGA enrichment and target-level directional convergence in stricter subsets, with both nulls refitted on each subset (Supplementary Note 7, S11 Table) | yes |
 | `r2_facts.py` | Counts quoted in the second revision: unique edges of the donor-pair holdout, mixed-model diagnostics, the CBFB–IL2RA values and the housekeeping-gene pool | yes |
-| `r2_activation_level_cells.py` | Knockdown and control cells in each activation level | cluster |
+| `r2_activation_level_cells.py` | Knockdown and control cells in each activation level | yes (reads the committed copy of the cluster table of the state decomposition, `data/revision/cluster/atlas_decomposition_units.csv.gz`) |
 
 ## Other
 
