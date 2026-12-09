@@ -99,7 +99,7 @@ GROUPS = [
          "Reversal counts and eligible target pools",
          "Gene sets shift toward high network-adjusted reversal burden", "Fig. 3d; Fig. S4; S2 Table", False),
         ("Donor AUC against 0.5", "Each donor's 0–48 h target responses",
-         "Positive-to-negative targets rise more on activation than negative-to-positive targets",
+         "Targets carrying lost effects rise more on activation than targets carrying gained effects",
          "Fig. 2g,h", False),
         ("Target-conditioned hypergeometric null (B = 100,000); reassignment within regulator and resting sign (B = 10,000)",
          "Each target's reversal count; groups of edges sharing a regulator and a resting sign",

@@ -4,7 +4,7 @@ regulator_ensg,Ensembl ID of the regulator
 target,downstream gene (symbol)
 target_ensg,Ensembl ID of the target
 kind,reversal (opposite endpoint signs) or stable (same sign); both states adjusted p < 0.10
-orientation,"positive_to_negative, negative_to_positive (knockdown response at rest -> 48 h) or same_sign"
+orientation,"lost_on_activation (knockdown response positive at rest, negative at 48 h), gained_on_activation (the reverse) or same_sign"
 log2FC_Rest,"DESeq2 log2 fold change, knockdown vs non-targeting, rest (deposited, unshrunk)"
 SE_Rest,its standard error
 adj_p_Rest,deposited adjusted p (per-regulator Benjamini-Hochberg)
