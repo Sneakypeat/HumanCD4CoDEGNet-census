@@ -1,0 +1,28 @@
+{
+ "n_estimable_edges": 8707,
+ "n_stable_estimable": 4350,
+ "q_threshold": 0.05,
+ "t3_interaction_support": {
+  "reversals": 0,
+  "stable_matched": 0,
+  "reproduced_from_z": true
+ },
+ "abs_z_needed_for_one_bh_discovery": {
+  "normal": 4.535654726009499,
+  "t3": 72.67043676104035
+ },
+ "max_abs_z_interaction": 36.9882782694402,
+ "stable_endpoints_significant_census_sign": {
+  "normal": {
+   "stable_rest": 3676,
+   "stable_stim48": 2873,
+   "stable_both": 2687
+  },
+  "t3": {
+   "stable_rest": 0,
+   "stable_stim48": 0,
+   "stable_both": 0
+  }
+ },
+ "note": "endpoint coefficients of the same mixed-model fits; BH over the 8,707 estimable edges per endpoint"
+}
